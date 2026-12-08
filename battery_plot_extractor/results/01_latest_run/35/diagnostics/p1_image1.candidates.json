@@ -1,0 +1,110 @@
+{
+  "page": 1,
+  "image_index": 1,
+  "image": "p1_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1253,
+        217,
+        1536,
+        429
+      ],
+      "x_label_ocr": "oem\n\"l \\AAAAAANAAAAN™",
+      "y_label_ocr": "Capacity /mAh g?\n. 8 8 8 & Sf",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1255,
+        490,
+        1556,
+        608
+      ],
+      "x_label_ocr": "Time/h\npt ee Aen rth",
+      "y_label_ocr": "4\nPotential Force\necooh iki",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.1240086517664019,
+        "offset": -148.15573179524094,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1255,
+        552,
+        1556,
+        669
+      ],
+      "x_label_ocr": "Time/h\npt ee Aen rth",
+      "y_label_ocr": "Current Potential\nepeccboces",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.1240086517664019,
+        "offset": -148.15573179524094,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        239,
+        804,
+        413,
+        1023
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        750,
+        804,
+        924,
+        1016
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

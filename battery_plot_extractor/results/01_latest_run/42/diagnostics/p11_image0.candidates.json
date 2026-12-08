@@ -1,0 +1,209 @@
+{
+  "page": 11,
+  "image_index": 0,
+  "image": "p11_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1003,
+        68,
+        1732,
+        639
+      ],
+      "x_label_ocr": "<“— °° oS a ee\n2 3 4 5 6 7 8\nCycle No.",
+      "y_label_ocr": "Qiage (Ab)\n> w S c",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.008254948518372609,
+        "offset": -6.357465421595671,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1003,
+          79,
+          1281,
+          311
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        120,
+        86,
+        845,
+        640
+      ],
+      "x_label_ocr": "a\n0 0.2 0.4 0.6 0.8 1\nDimensionless thickness 5_",
+      "y_label_ocr": "Li 3\n| irinting | (Acom)\n- NR le 4 wn an ~ 9\n2S ms Ow we",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.001382169346788868,
+        "offset": -0.16689670982562888,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          537,
+          180,
+          807,
+          432
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1020,
+        89,
+        1273,
+        246
+      ],
+      "x_label_ocr": "A? A Ee: 2",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        602,
+        190,
+        799,
+        367
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1011,
+        825,
+        1740,
+        1056
+      ],
+      "x_label_ocr": ":CtC:*~=“‘=‘i=™SC a ee\n2 3 4 5 6 7 8\nCycle No.",
+      "y_label_ocr": "Ae\ne\nie)\n: =.",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.008254948518372609,
+        "offset": -6.357465421595671,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        155,
+        839,
+        444,
+        1390
+      ],
+      "x_label_ocr": "0 02 04 06 08 1\nDimensionless thickness 6",
+      "y_label_ocr": "AR pacing)\n> cs es £€ 45 f f& ¢\n| Re Ss = & & &",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0035087494309182883,
+        "offset": -0.5520393964848379,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.0002563675108174988,
+        "offset": 0.375829521987688,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        567,
+        839,
+        856,
+        1390
+      ],
+      "x_label_ocr": "— se ae a ee ee ee\n0 02 04 06 08 1\nDimensionless thickness 5",
+      "y_label_ocr": "AR pacing)\n> cs es £€ 45 f f& ¢\n| Re Ss = & & &",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.03388849789581892,
+        "offset": -19.082158473252996,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.0002563675108174988,
+        "offset": 0.375829521987688,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        1011,
+        1157,
+        1740,
+        1389
+      ],
+      "x_label_ocr": ":CtC:*~=“‘=‘i=™SC a ee\n2 3 4 5 6 7 8\nCycle No.",
+      "y_label_ocr": "AR, (mQ)\nos © ¢\n> ‘ues i] +> °",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.008254948518372609,
+        "offset": -6.357465421595671,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0025973660908797094,
+        "offset": 3.61337474876668,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

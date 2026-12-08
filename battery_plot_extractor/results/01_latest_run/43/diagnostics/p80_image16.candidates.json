@@ -1,0 +1,26 @@
+{
+  "page": 80,
+  "image_index": 16,
+  "image": "p80_image16.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        14,
+        372,
+        422
+      ],
+      "x_label_ocr": "EPREEPERESTLS SESE SSEE STS STLSSSES OSES ET LSSEESSSEESTSSPELSSEEESTSSPTLSSEEESSEETSSSESSSS!",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

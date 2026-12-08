@@ -1,0 +1,127 @@
+{
+  "page": 1,
+  "image_index": -1,
+  "image": "p1_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        112,
+        1362,
+        1672,
+        2374
+      ],
+      "x_label_ocr": "This content was downloaded from IP address 120.61.67.224 on 30/09/2026 at 17:54",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1239,
+          1559,
+          1581,
+          1836
+        ],
+        [
+          1237,
+          1819,
+          1599,
+          2063
+        ],
+        [
+          273,
+          2120,
+          513,
+          2374
+        ],
+        [
+          757,
+          2123,
+          1000,
+          2374
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1304,
+        1569,
+        1573,
+        1771
+      ],
+      "x_label_ocr": "“| \\AAAAAANAANA AS",
+      "y_label_ocr": "=\nCapacity /mah g*\n. 8 8 8 & BY",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1302,
+        1829,
+        1591,
+        1998
+      ],
+      "x_label_ocr": "ee ee\nTime/h\nmoult a netted tiaxedia nal",
+      "y_label_ocr": "g\nCurrent Potential Force\npeoocssoook SEI",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        338,
+        2130,
+        505,
+        2332
+      ],
+      "x_label_ocr": "ee\nThis cor",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        822,
+        2133,
+        992,
+        2334
+      ],
+      "x_label_ocr": "| IP address 120.61",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        132,
+        3,
+        1470,
+        778
+      ],
+      "x_label_ocr": "I\nglo \\o sie o\n& ® & Ss cS S s s ee\nrt trp ef nuc © es NCA &",
+      "y_label_ocr": "BP WY OV 10 YWaAPaUhy\n=\nnN b fo2) ao i=]\ni=} i=} i=} [=] i=]\ni=} i=} i=} [=] [=]\n> o oO oO oO oO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -14.169312746923039,
+        "offset": 11055.610035216232,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          741,
+          203,
+          1419,
+          655
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        806,
+        213,
+        1411,
+        590
+      ],
+      "x_label_ocr": "a\nge ge se seg? le\nSs £ SS & SF\nss? mc vs se ca\n+\nlomo §",
+      "y_label_ocr": "g 8 8 8 8 §",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -7.930144295924567,
+        "offset": 4699.022410046949,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        126,
+        936,
+        1475,
+        1694
+      ],
+      "x_label_ocr": "a RC\nglo \\o sie o\n& ® & Ss cS S s s ee\nrt trp ef nuc © es NCA &",
+      "y_label_ocr": "Discharge Energy to 80% Capacity (kWh)\n= = nN nN io) Y\n> a Oo a i=) a oO as",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.04613151728528349,
+        "offset": 78.24609434615799,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        136,
+        1694,
+        1469,
+        2611
+      ],
+      "x_label_ocr": "ee ee ee eee\nglo \\o sie o\n\n& ® & Ss cS S s s ee\n\nrt trp ef nuc © es NCA &",
+      "y_label_ocr": "HWNtal ROUNQ TP EMICIeNnCy (INTE), 7/0 o\n=\nD pl ~ oo soe} oO Ke} i=} c\nn Oo a o a o a o zg. ;",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0461233889294243,
+        "offset": 185.4531695140912,
+        "ticks": 8
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

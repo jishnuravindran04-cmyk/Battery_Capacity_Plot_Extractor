@@ -1,0 +1,207 @@
+{
+  "page": 11,
+  "image_index": -1,
+  "image": "p11_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        385,
+        303,
+        660,
+        879
+      ],
+      "x_label_ocr": "0 5000 10000 1500\nTime [s]\nativan WN Tamprnesntiien inner",
+      "y_label_ocr": "Increase in temperature [%]\n= = Np nN wo oO e:\n> oa oO oa oO a oO a Cc",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06958243621527667,
+        "offset": 61.17789665792847,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          385,
+          303,
+          660,
+          539
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        767,
+        303,
+        1041,
+        879
+      ],
+      "x_label_ocr": "0 5000 10000 1500\nTime [s]\nCth nell 1 at OF OP nnd OL",
+      "y_label_ocr": "Increase in temperature [%]\n= = Np nN wo oO e:\n> oa oO oa oO a oO a Cc",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06958243621527667,
+        "offset": 61.17789665792847,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          767,
+          303,
+          1041,
+          539
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1149,
+        303,
+        1424,
+        879
+      ],
+      "x_label_ocr": "0 5000 10000 1500\nTime [s]\nOak crawatiie sptivwant watac",
+      "y_label_ocr": "Increase in temperature [%]\n= = Np nN wo oO e:\n> oa oO oa oO a oO a Cc",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06958243621527667,
+        "offset": 61.17789665792847,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1149,
+          303,
+          1424,
+          538
+        ]
+      ]
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        412,
+        309,
+        655,
+        474
+      ],
+      "x_label_ocr": "|",
+      "y_label_ocr": "6]\nw w :\n5 a c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        794,
+        309,
+        1037,
+        474
+      ],
+      "x_label_ocr": "po",
+      "y_label_ocr": "6]\nw w :\n5 a c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1177,
+        309,
+        1420,
+        473
+      ],
+      "x_label_ocr": "fo",
+      "y_label_ocr": "0]\nw w :\n5 a c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        458,
+        1544,
+        1383,
+        2040
+      ],
+      "x_label_ocr": "0 5 10 15 20 25\nDischarge capacity [Ah]",
+      "y_label_ocr": "Voltage [V]\nwo wo wo wo 4\n> hy nN oO co s N",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.02709282135657154,
+        "offset": -12.474820228376833,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.002419479240417217,
+        "offset": 7.936753183056937,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1034,
+          1544,
+          1383,
+          1806
+        ]
+      ]
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        1099,
+        1550,
+        1378,
+        1741
+      ],
+      "x_label_ocr": ". /",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "auto_4",
+  "box": [
+    125,
+    515,
+    672,
+    973
+  ],
+  "x_label_ocr": "0 100 200 300 400 500 600 700\nTime (days)",
+  "y_label_ocr": "Cumulative reversible Capacity loss\nduring storage, relative to initial capacity\ni=) Oo Oo i=) Oo c\nfo} o o fo} ° an u\ni=) Ny BB o ioe) ati Ny +",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 1.2838102656749502,
+    "offset": -159.8331517561642,
+    "ticks": 8
+  },
+  "y_fit": {
+    "slope": -0.0003272923031518656,
+    "offset": 0.309642306704341,
+    "ticks": 7
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      125,
+      0.6431314532045747
+    ],
+    [
+      672,
+      702.8873467774023
+    ]
+  ],
+  "y_calibration": [
+    [
+      515,
+      0.14108677058113023
+    ],
+    [
+      973,
+      -0.00881310426242421
+    ]
+  ],
+  "exclude": [
+    [
+      362,
+      515,
+      658,
+      798
+    ]
+  ],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        100,
+        33,
+        16
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        187,
+        142,
+        78
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        52,
+        159,
+        80
+      ],
+      "segments": 13,
+      "steep_points": 8,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        70,
+        129,
+        176
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 534,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.2838102656749502,
+    "capacity_per_pixel_at_top": 0.0003272923031518715
+  }
+}

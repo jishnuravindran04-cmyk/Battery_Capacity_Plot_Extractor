@@ -1,0 +1,53 @@
+{
+  "page": 1,
+  "image_index": -1,
+  "image": "p1_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        332,
+        185,
+        1420,
+        374
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "™ DE &= BeAmwyee\nS ie Avior",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        645,
+        1042,
+        997,
+        1318
+      ],
+      "x_label_ocr": "0 = 200 400» 600800 1000-1200\nCharge throughput in equivalent full cycles",
+      "y_label_ocr": "pikPa",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 3.850889899292158,
+        "offset": -2538.3931763353785,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.21747497378838382,
+        "offset": 396.9622154576746,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "page": 33,
+  "image_index": -1,
+  "image": "p33_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        276,
+        213,
+        596,
+        645
+      ],
+      "x_label_ocr": "0 85 «61001520\nCapacity in Ah",
+      "y_label_ocr": "Voltage in V\n> nN oS o foo} b ON",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.06906024648021669,
+        "offset": -19.14342401465144,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.002767010961470615,
+        "offset": 4.790354392496078,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        696,
+        213,
+        1016,
+        645
+      ],
+      "x_label_ocr": "0 50 100\nState of Charge in %",
+      "y_label_ocr": "Voltage in V\n> nN oS o foo} b ON",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.002767010961470615,
+        "offset": 4.790354392496078,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

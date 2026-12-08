@@ -1,0 +1,45 @@
+{
+  "page": 106,
+  "image_index": 17,
+  "image": "p106_image17.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        339,
+        224
+      ],
+      "x_label_ocr": "(SAI",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        29,
+        260,
+        91,
+        334
+      ],
+      "x_label_ocr": "Ce",
+      "y_label_ocr": "me\n—_—",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

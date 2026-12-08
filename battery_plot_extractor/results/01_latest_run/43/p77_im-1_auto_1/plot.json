@@ -1,0 +1,79 @@
+{
+  "id": "auto_1",
+  "box": [
+    230,
+    215,
+    449,
+    665
+  ],
+  "x_label_ocr": "0 200 400\nStorage Time in Days",
+  "y_label_ocr": "Relative Capacity in %\noO i=}\n2 es eg gs seg B",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 1.8348623853211001,
+    "offset": -422.9357798165135,
+    "ticks": 3
+  },
+  "y_fit": {
+    "slope": -0.018867924528301883,
+    "offset": 107.56603773584902,
+    "ticks": 7
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      230,
+      -0.9174311926604446
+    ],
+    [
+      449,
+      400.91743119266044
+    ]
+  ],
+  "y_calibration": [
+    [
+      215,
+      103.50943396226411
+    ],
+    [
+      665,
+      95.01886792452827
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "orange",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 12,
+      "steep_points": 9,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 10,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 770,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.8348623853211,
+    "capacity_per_pixel_at_top": 0.018867924528308322
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "page": 65,
+  "image_index": 12,
+  "image": "p65_image12.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        339,
+        245
+      ],
+      "x_label_ocr": "sw alaye",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        136,
+        248,
+        228,
+        370
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "C4\n-—s",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        231,
+        248,
+        322,
+        370
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "C4\n-—s",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

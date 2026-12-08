@@ -1,0 +1,126 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        163,
+        134,
+        664,
+        528
+      ],
+      "x_label_ocr": "a\n0 200 400 600 80C\nStorage Time / Days",
+      "y_label_ocr": "Retyme / MQ\n» oO Oo 8 — =\n) —, OQ co => DS) +",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.5974410321612595,
+        "offset": -262.29905193405807,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.003058381403826002,
+        "offset": 1.8144003152589636,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        933,
+        172,
+        1273,
+        304
+      ],
+      "x_label_ocr": "Cyclic Aging",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        910,
+        413,
+        1296,
+        541
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        164,
+        742,
+        664,
+        1136
+      ],
+      "x_label_ocr": "0 200 400 600 80C\nStorage Time / Days",
+      "y_label_ocr": "Toru / ms\na a\na fo} a\nSe ro) ro) ro)",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.5974410321612595,
+        "offset": -262.29905193405807,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.406495108839341,
+        "offset": 462.72913545430504,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        863,
+        742,
+        1363,
+        1136
+      ],
+      "x_label_ocr": "0 200 400 600 80C\nStorage Time / Days",
+      "y_label_ocr": "Toru / ms\na a\na fo} a\nSe ro) ro) ro)",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.5999979520026202,
+        "offset": -1382.2377187357176,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.406495108839341,
+        "offset": 462.72913545430504,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

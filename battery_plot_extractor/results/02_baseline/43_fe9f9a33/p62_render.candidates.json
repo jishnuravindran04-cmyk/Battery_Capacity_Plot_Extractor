@@ -1,0 +1,101 @@
+{
+  "page": 62,
+  "image_index": -1,
+  "image": "p62_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        227,
+        310,
+        595,
+        757
+      ],
+      "x_label_ocr": "0 500 1000 1500\nFull Cycle Equivalents in #\nme fin Fan tin Lfk nied the malin mx.",
+      "y_label_ocr": "Relative Capacity in %\n3 3\n> gs ¢g g g 8 8",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.618929432429931,
+        "offset": -1050.0348464268159,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.029045549387226286,
+        "offset": 112.01031960649911,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          227,
+          -1.537865265221626
+        ],
+        [
+          595,
+          1698.2281658689926
+        ]
+      ],
+      "y_calibration": [
+        [
+          310,
+          103.00619929645896
+        ],
+        [
+          757,
+          90.02283872036881
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        710,
+        310,
+        1079,
+        757
+      ],
+      "x_label_ocr": "0 200 400 600 800 1000\nStorage Time in Days\noe of el et ODEO RM ow! ENG AAr",
+      "y_label_ocr": "Relative Capacity in %\n3 3\n> gs ¢g g g 8 8",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 2.7110647561581724,
+        "offset": -1925.4992685095121,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.029045549387226286,
+        "offset": 112.01031960649911,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          710,
+          -0.6432916372098134
+        ],
+        [
+          1079,
+          999.739603385156
+        ]
+      ],
+      "y_calibration": [
+        [
+          310,
+          103.00619929645896
+        ],
+        [
+          757,
+          90.02283872036881
+        ]
+      ],
+      "exclude": []
+    }
+  ]
+}

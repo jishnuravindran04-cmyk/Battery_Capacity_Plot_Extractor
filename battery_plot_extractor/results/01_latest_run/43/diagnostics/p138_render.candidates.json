@@ -1,0 +1,34 @@
+{
+  "page": 138,
+  "image_index": -1,
+  "image": "p138_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        228,
+        1100,
+        1070,
+        1331
+      ],
+      "x_label_ocr": "“0 10 20 30 40 50 60 70 80 90 100\nCell SOC in %\non a RR ee",
+      "y_label_ocr": "Cathode Weight in g\n5 s g\n4 8 og",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.11889300949244537,
+        "offset": -27.183180071413855,
+        "ticks": 11
+      },
+      "y_fit": {
+        "slope": -0.04254677127338519,
+        "offset": 241.80778515389193,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

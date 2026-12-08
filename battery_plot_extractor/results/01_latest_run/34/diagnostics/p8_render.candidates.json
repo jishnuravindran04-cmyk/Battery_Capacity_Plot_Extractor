@@ -1,0 +1,117 @@
+{
+  "page": 8,
+  "image_index": -1,
+  "image": "p8_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        377,
+        295,
+        1435,
+        971
+      ],
+      "x_label_ocr": "srepared cross section of an aged anode (80% SOH, 20 °C, 1 C) at different magnifications (a—c). White frame indicates the m\nfae the erace cartinn unth avudgan and carhan cianale marked in sreean and red reacnactivel (Bar intearnretatian af the roeferear",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          542,
+          601,
+          899,
+          852
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        607,
+        611,
+        891,
+        787
+      ],
+      "x_label_ocr": "ee an,",
+      "y_label_ocr": "a =",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        746,
+        1176,
+        1143,
+        1506
+      ],
+      "x_label_ocr": "3 4 5 6 7 8\nRet. Time / min\n-h cell (a) and cnomnaricone of frech and aged ele",
+      "y_label_ocr": "Intensity / cps.\nEA g g 3\n3 a 5 ¢",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.012674128713889172,
+        "offset": -6.468807828724167,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1185,
+        1176,
+        1581,
+        1506
+      ],
+      "x_label_ocr": "9 10 WwW 12\nRet. Time / min\ntrolvtes at cnecific retention times in (h) and (c)",
+      "y_label_ocr": "Intensity / cps.\nEA g g 3\n3 a 5 ¢",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        306,
+        1178,
+        703,
+        1512
+      ],
+      "x_label_ocr": "- 4 6 8 10 12\nRet. Time / min\nC-MS investigations: extracted electrolyte of a fre",
+      "y_label_ocr": "Intensity / cps.\n2 © gf\n> a Ss 3 <",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.026917705365245702,
+        "offset": -5.935296067587697,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

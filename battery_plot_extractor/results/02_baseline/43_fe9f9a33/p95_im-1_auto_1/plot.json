@@ -1,0 +1,65 @@
+{
+  "id": "auto_1",
+  "box": [
+    806,
+    1055,
+    1087,
+    1381
+  ],
+  "x_label_ocr": "I\n3000 3200 3400 3600\nFull Cycle Equivalents in #\nAo. oko yp",
+  "y_label_ocr": "Relative Capacity in %\n1A D2ReA NAH oO ' ‘\n5 F&F SKS AS EG SS",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 2.1310565731940456,
+    "offset": 1282.688571400187,
+    "ticks": 4
+  },
+  "y_fit": {
+    "slope": -0.13807244975772026,
+    "offset": 240.7483202536282,
+    "ticks": 5
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      806,
+      3000.3201693945875
+    ],
+    [
+      1087,
+      3599.1470664621147
+    ]
+  ],
+  "y_calibration": [
+    [
+      1055,
+      95.08188575923333
+    ],
+    [
+      1381,
+      50.070267138216536
+    ]
+  ],
+  "exclude": [],
+  "extracted_groups": [
+    {
+      "group": "blue",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 7,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 236,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 2.1310565731942006,
+    "capacity_per_pixel_at_top": 0.13807244975771482
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "page": 8,
+  "image_index": 1,
+  "image": "p8_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        587,
+        5,
+        1188,
+        891
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "a —- J\n5 2\nPe ~ y £ ¥ p nN eg ro\n> ee sf uw ©\n¥ ° e >a\noO\n-% ~~",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        9,
+        6,
+        1168,
+        443
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        9,
+        450,
+        577,
+        954
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

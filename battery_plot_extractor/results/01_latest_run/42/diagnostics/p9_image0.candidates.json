@@ -1,0 +1,75 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        119,
+        100,
+        818,
+        1386
+      ],
+      "x_label_ocr": "0 10 20 30 40 50\nCapacity (Ah)",
+      "y_label_ocr": "cr\nVoltage (V) 2 Volta\n(V)\nx4 2 - 2 2 F\nfe tos wv — ws _ in ts is ya ~ u",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.07165349604490162,
+        "offset": -8.683114265774185,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          443,
+          114,
+          802,
+          395
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1119,
+        107,
+        1759,
+        1363
+      ],
+      "x_label_ocr": "0 10 «6200 30's\nCanarity (Ah)",
+      "y_label_ocr": "2 S : S S\n> — S > S _ = =\n2 rn _ a co io tn _ a <",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        508,
+        124,
+        794,
+        330
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "a ia\nEO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "auto_4",
+  "box": [
+    797,
+    353,
+    1441,
+    871
+  ],
+  "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+  "y_label_ocr": "Relative discharge capacity\n> ° ° ° °\n» FP NIN SP wow LF © c\n1 ~N a @ oa Oo a me C",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 4.6861390449441425,
+    "offset": -3741.11179755253,
+    "ticks": 7
+  },
+  "y_fit": {
+    "slope": -0.0007710903138893087,
+    "offset": 1.3229315701940212,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      797,
+      -6.25897873204849
+    ],
+    [
+      1441,
+      3011.6145662119793
+    ]
+  ],
+  "y_calibration": [
+    [
+      353,
+      1.0507366893910952
+    ],
+    [
+      871,
+      0.6513119067964332
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        123,
+        63,
+        44
+      ],
+      "segments": 4,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        193,
+        144,
+        89
+      ],
+      "segments": 1,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        83,
+        122,
+        176
+      ],
+      "segments": 5,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "purple",
+      "rgb": [
+        173,
+        24,
+        133
+      ],
+      "segments": 25,
+      "steep_points": 21,
+      "identity": "colour family only"
+    },
+    {
+      "group": "pink",
+      "rgb": [
+        248,
+        128,
+        170
+      ],
+      "segments": 22,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "grayscale",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "segments": 2,
+      "steep_points": 0,
+      "identity": "dark gray or black traces; individual curves unresolved"
+    }
+  ],
+  "points": 2483,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 4.6861390449441425,
+    "capacity_per_pixel_at_top": 0.0007710903138893332
+  }
+}

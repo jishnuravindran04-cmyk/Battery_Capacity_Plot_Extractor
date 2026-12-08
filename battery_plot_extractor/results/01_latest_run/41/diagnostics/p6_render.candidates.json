@@ -1,0 +1,142 @@
+{
+  "page": 6,
+  "image_index": -1,
+  "image": "p6_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1016,
+        211,
+        1592,
+        527
+      ],
+      "x_label_ocr": "a\n100 90 80 70\nC/4 capacity retention (%)",
+      "y_label_ocr": "Normalized DCiR (%)\ns 2 8 BE 3\n> oO o o o c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.05160330694837675,
+        "offset": 152.36627696310825,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.158226659690006,
+        "offset": 183.67040785925835,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        304,
+        212,
+        878,
+        633
+      ],
+      "x_label_ocr": ", ee _ Ls\n100 90 80 70\nC/4 capacity retention (%)",
+      "y_label_ocr": "~\n\n& Normalized DCiR (%)\n\" Ss 2S 8 B B\n> ao Oo i=) o Oo c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.05190758348508964,
+        "offset": 115.93043130917779,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.15873015873015875,
+        "offset": 183.8888888888889,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        305,
+        527,
+        885,
+        1381
+      ],
+      "x_label_ocr": "— ee _ Ls\n100 90 80 70\nC/4 capacity retention (%)",
+      "y_label_ocr": "; ; ~ ; ; ~\nNormalized DCiR (%) & Normalized DCiR (%) cS\n> 2 8 BB BF GB Ss = 8 B B® GB ¢\n> Oo o Oo Oo Oo ad Oo Oo Oo Oo Oo uc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.05190758348508964,
+        "offset": 115.93043130917779,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.1571865142471872,
+        "offset": 249.81075639859256,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1020,
+        527,
+        1602,
+        954
+      ],
+      "x_label_ocr": "100 90 80 70\nC/4 capacity retention (%)",
+      "y_label_ocr": "~\n\nNormalized DCiR (%) &\n> > 8 B FB GB ¢\n> lo} oOo oO Oo oO ac\nSs =*",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.051755922513443686,
+        "offset": 152.59508596170832,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.15727895704496117,
+        "offset": 250.36302858097972,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1016,
+        1063,
+        1594,
+        1380
+      ],
+      "x_label_ocr": "a\n100 90 80 70\nC/4 capacity retention (%)",
+      "y_label_ocr": "Normalized DCiR (%)\n5 oS SN GB BF Gg\n> Oo o Oo Oo c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.05160330694837675,
+        "offset": 152.36627696310825,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.1576037767776616,
+        "offset": 317.7257986142923,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

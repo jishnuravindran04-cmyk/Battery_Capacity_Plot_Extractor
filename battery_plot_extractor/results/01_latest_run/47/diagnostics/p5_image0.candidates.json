@@ -1,0 +1,130 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        91,
+        4,
+        483,
+        764
+      ],
+      "x_label_ocr": "15 30\nZ’ (mQ)\nPay i",
+      "y_label_ocr": "-Z\" (mQ) >\n= w aN o ~~\n) a 56 a fo)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.09213755737374013,
+        "offset": 70.41614237176867,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        588,
+        8,
+        1054,
+        763
+      ],
+      "x_label_ocr": "15 30 45 60 90\nZ’ (mQ)",
+      "y_label_ocr": "-Z\" (mQ) >\n= w aN o ~~\n> a 56 a fo)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.19769415551235428,
+        "offset": -116.58038446403489,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.09213755737374013,
+        "offset": 70.41614237176867,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1158,
+        408,
+        1607,
+        773
+      ],
+      "x_label_ocr": "“0 20 #40 #460 80 ~ 100\nSOC (%)",
+      "y_label_ocr": "_————E EEE\nRsei (MQ) a\n= nN on\n> oO oO (=)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.22385522072325223,
+        "offset": -259.7036978706195,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1159,
+        858,
+        1609,
+        1222
+      ],
+      "x_label_ocr": "a) 20 #40 #4260 #80 100\nSOC (%)",
+      "y_label_ocr": "et\nRa(mQ) oO\n= N Qo =\n\n> oO oO oO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.22385522072325223,
+        "offset": -259.7036978706195,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0990099009900989,
+        "offset": 121.03960396039588,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        390,
+        939,
+        1051,
+        1220
+      ],
+      "x_label_ocr": "a a yy\n200 400 600 800 100\nCycles",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.3922718734307105,
+        "offset": -466.06264617673367,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

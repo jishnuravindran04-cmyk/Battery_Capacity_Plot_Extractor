@@ -1,0 +1,260 @@
+{
+  "page": 18,
+  "image_index": -1,
+  "image": "p18_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        364,
+        293,
+        659,
+        541
+      ],
+      "x_label_ocr": "a\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "Temperature [°C]\n> ao ao PS +\nS oa foe) oO nN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.03219311550980538,
+        "offset": 51.48354987935685,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        766,
+        293,
+        1061,
+        541
+      ],
+      "x_label_ocr": "Se\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "Temperature [°C]\n> ao ao PS +\nS oa foe) oO nN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.03219311550980538,
+        "offset": 51.48354987935685,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1168,
+        293,
+        1464,
+        541
+      ],
+      "x_label_ocr": "rT _\n0 1000 200(\nTime [s]",
+      "y_label_ocr": "Temperature [°C]\n> ao ao PS +\nS oa foe) oO nN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.03219311550980538,
+        "offset": 51.48354987935685,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        364,
+        647,
+        659,
+        895
+      ],
+      "x_label_ocr": "a\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "mperature deviation] |\n° =\n> Oo — oa n",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008022914731818544,
+        "offset": 7.2034326121138985,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        766,
+        647,
+        1061,
+        895
+      ],
+      "x_label_ocr": "Se\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "mperature deviation] |\n° =\n> Oo — oa n",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008022914731818544,
+        "offset": 7.2034326121138985,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1168,
+        647,
+        1464,
+        895
+      ],
+      "x_label_ocr": "rT _\n0 1000 200(\nTime [s]",
+      "y_label_ocr": "mperature deviation] |\n° =\n> Oo — oa n",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008022914731818544,
+        "offset": 7.2034326121138985,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        364,
+        1180,
+        659,
+        1427
+      ],
+      "x_label_ocr": "a\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "Temperature [°C]\n> i) iw) ao G\nS oO ao Oo nN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.03245962772652785,
+        "offset": 70.3751107732775,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        766,
+        1180,
+        1061,
+        1427
+      ],
+      "x_label_ocr": "Se\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "Temperature [°C]\n> i) iw) ao G\nS oO ao Oo nN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.03245962772652785,
+        "offset": 70.3751107732775,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        1168,
+        1180,
+        1464,
+        1427
+      ],
+      "x_label_ocr": "rT _\n0 1000 200(\nTime [s]",
+      "y_label_ocr": "Temperature [°C]\n> i) iw) ao G\nS oO ao Oo nN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.03245962772652785,
+        "offset": 70.3751107732775,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        364,
+        1534,
+        659,
+        1782
+      ],
+      "x_label_ocr": "a\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "mperature deviation] |\n° =\n> Oo — oa n",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.00805472392410577,
+        "offset": 14.372588912473224,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_11",
+      "box": [
+        766,
+        1534,
+        1061,
+        1782
+      ],
+      "x_label_ocr": "Se\n0 1000 2006\nTime [s]",
+      "y_label_ocr": "mperature deviation] |\n° =\n> Oo — oa n",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.00805472392410577,
+        "offset": 14.372588912473224,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

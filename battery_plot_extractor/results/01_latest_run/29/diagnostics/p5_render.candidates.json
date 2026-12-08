@@ -1,0 +1,130 @@
+{
+  "page": 5,
+  "image_index": -1,
+  "image": "p5_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        352,
+        187,
+        886,
+        614
+      ],
+      "x_label_ocr": "0.3 0.6 0.9 1.2 1.5",
+      "y_label_ocr": "S\n\nIntensity (a.u.) =\n\neS f= © £ f 2\nOo = Ny wo E oa",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.002253939313544803,
+        "offset": -0.4974423743977769,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0013333333333333329,
+        "offset": 0.7986666666666661,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        997,
+        187,
+        1530,
+        615
+      ],
+      "x_label_ocr": "0.3 0.6 0.9 1.2 1.5",
+      "y_label_ocr": "S\n\nIntensity (a.u.) =\n\neS f= © £ f 2\nOo = Ny wo E oa",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.002255636547417551,
+        "offset": -1.9520268505547522,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0013333333333333329,
+        "offset": 0.7986666666666661,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        340,
+        719,
+        820,
+        1118
+      ],
+      "x_label_ocr": "0.75M 1.00M 1.25M 1.50M 1.75M\nRietveld refinement results for NMC622 samples after |",
+      "y_label_ocr": "a (A)\nNo ooN ON zs\n& 8 & ~",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0001253914387914213,
+        "offset": 2.985349641645157,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1054,
+        719,
+        1533,
+        1117
+      ],
+      "x_label_ocr": "0.75M 1.00M 1.25M 1.50M 1.75M\nles with electrolyte concentration of 1.00 M and 1.75",
+      "y_label_ocr": "a (A)\nNo ooN ON zs\n& 8 & ~",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0001253914387914213,
+        "offset": 2.985349641645157,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        150,
+        1298,
+        846,
+        1844
+      ],
+      "x_label_ocr": "1.2 1.0 0.8 0.6 0.4\nd spacing/A",
+      "y_label_ocr": "Intensity/(.a.u.)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.0012974371513111357,
+        "offset": 1.497631956259998,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "page": 106,
+  "image_index": 59,
+  "image": "p106_image59.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        702,
+        56
+      ],
+      "x_label_ocr": "LGeU CSIIUC",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,978 @@
+[
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/30.pdf",
+    "sha256": "bbc3fbad6b213955aaedc28f9f6eca495fd950915a5bbd50ff2cb862abfd726e",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/32.pdf",
+    "sha256": "434f5b605c3387a3a7252e6930cfbfc906a9a8b96b5b545c3ee89ba21ce09b54",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/33.pdf",
+    "sha256": "a571426d8aa768289a3c09108a92f4f8687b8fd7074698a1597a72ab75573751",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/34.pdf",
+    "sha256": "d5fd71d46336938e1148e375b740a8891c2f8d072e1316642aa965945fbfa205",
+    "selected_plots": 3,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 1,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2298,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              177,
+              32,
+              32
+            ],
+            "segments": 13,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              117,
+              161,
+              42
+            ],
+            "segments": 34,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              43,
+              53,
+              133
+            ],
+            "segments": 4,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              178,
+              31,
+              36
+            ],
+            "segments": 9,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1954,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              203,
+              26,
+              26
+            ],
+            "segments": 26,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              39,
+              1,
+              247
+            ],
+            "segments": 3,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              203,
+              24,
+              27
+            ],
+            "segments": 26,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2376,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              204,
+              58,
+              54
+            ],
+            "segments": 27,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              152,
+              117,
+              51
+            ],
+            "segments": 3,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              254,
+              65
+            ],
+            "segments": 26,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              206,
+              52,
+              59
+            ],
+            "segments": 23,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/35.pdf",
+    "sha256": "9899110b685387c0b30e9af0fa8df49809a0c6558e821cfe415105096fd48b6e",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/37.pdf",
+    "sha256": "d7f896382e01751d373b277b51d0fa180c3bf45d543a00bec001d355c554d924",
+    "selected_plots": 1,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 6,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2699,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              221,
+              101,
+              54
+            ],
+            "segments": 19,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              239,
+              190,
+              78
+            ],
+            "segments": 13,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              124,
+              175,
+              56
+            ],
+            "segments": 3,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              80,
+              187,
+              235
+            ],
+            "segments": 6,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              248,
+              44,
+              247
+            ],
+            "segments": 10,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              168,
+              36,
+              62
+            ],
+            "segments": 20,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/38.pdf",
+    "sha256": "01b87fe5d43fbad7d5f55a3a14089df99cf850db35074faae06fff3673c6872e",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/39.pdf",
+    "sha256": "b590d1815822f91aff30c9ae4a7f99c9dfa60ab3f835382a3b3abd764dd67449",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/40.pdf",
+    "sha256": "01ebb10eeb7944cd835c348df89e8b0791507acd9cc38729392689a3cf71bbe8",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/41.pdf",
+    "sha256": "a5fb0306bd1a3556e87db3125fcede97a36a9a5a15e2ec707c6a320f811bcc13",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/42.pdf",
+    "sha256": "8de17f0851acb79588bf30c15061431eac8764d27b226264543c56c4a68f6309",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/43.pdf",
+    "sha256": "fe9f9a33070800322650a99ac1befb484a491b089ce78d169123abf37eb2871f",
+    "selected_plots": 13,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 53,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1320,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 20,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 22,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 58,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1262,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 18,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              99,
+              145,
+              118
+            ],
+            "segments": 10,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 12,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 61,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 699,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 2,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 3,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 7,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 2,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 4,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 61,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1364,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              187,
+              107,
+              85
+            ],
+            "segments": 7,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 5,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 5,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 11,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 14,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 9,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 696,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              192,
+              101,
+              84
+            ],
+            "segments": 7,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 7,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 9,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 9,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 810,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              192,
+              103,
+              86
+            ],
+            "segments": 6,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 4,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 9,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 63,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 3014,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              185,
+              109,
+              85
+            ],
+            "segments": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 15,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              208,
+              216,
+              91
+            ],
+            "segments": 6,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              49,
+              127,
+              132
+            ],
+            "segments": 19,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 13,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 3,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 66,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2021,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 23,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 30,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 69,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 3460,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              193,
+              103,
+              84
+            ],
+            "segments": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 11,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 7,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              162
+            ],
+            "segments": 35,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 11,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 13,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 79,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2312,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              191,
+              108,
+              84
+            ],
+            "segments": 6,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              208,
+              216,
+              91
+            ],
+            "segments": 11,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              144
+            ],
+            "segments": 17,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 5,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 82,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2719,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              198,
+              120,
+              93
+            ],
+            "segments": 10,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 5,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 7,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              143
+            ],
+            "segments": 20,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 6,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 9,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 92,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      },
+      {
+        "page": 95,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 236,
+        "groups": [
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 7,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/46.pdf",
+    "status": "error",
+    "error": "cannot write empty image"
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/47.pdf",
+    "sha256": "29e4b00f239747b176735b540ad8911747c50d2aea6c2c0e4018e17d65e9a72e",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "/tmp/tmp.iRgiGoy96G/48.pdf",
+    "sha256": "5e77e735fba87008d36e7da5add9fdaf33a9e0d185da48335cae9d76d72401e7",
+    "selected_plots": 1,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 252,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              254,
+              47,
+              47
+            ],
+            "segments": 4,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              109,
+              109,
+              254
+            ],
+            "segments": 5,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              197,
+              113,
+              169
+            ],
+            "segments": 0,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  }
+]

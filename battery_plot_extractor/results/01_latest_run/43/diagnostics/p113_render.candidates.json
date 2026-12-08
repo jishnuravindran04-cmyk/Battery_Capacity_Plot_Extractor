@@ -1,0 +1,45 @@
+{
+  "page": 113,
+  "image_index": -1,
+  "image": "p113_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        154,
+        512,
+        623,
+        1257
+      ],
+      "x_label_ocr": "Figure 69: EDX spectra of the fresh sample\nthe right (b).",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        623,
+        513,
+        1073,
+        1257
+      ],
+      "x_label_ocr": "ple on the left (a) and the aged sample on",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

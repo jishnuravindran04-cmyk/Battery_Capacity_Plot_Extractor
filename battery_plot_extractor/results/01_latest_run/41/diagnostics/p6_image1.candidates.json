@@ -1,0 +1,30 @@
+{
+  "page": 6,
+  "image_index": 1,
+  "image": "p6_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        124,
+        13,
+        929,
+        366
+      ],
+      "x_label_ocr": "a “~~~ ~F\n, WO\nSe 7 2 A",
+      "y_label_ocr": "malized DCiR (%)\n- N ®@ BR G\n> oO oO fo} Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.11347510120208487,
+        "offset": 151.71156936333227,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

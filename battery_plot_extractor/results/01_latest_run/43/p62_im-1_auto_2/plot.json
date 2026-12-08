@@ -1,0 +1,115 @@
+{
+  "id": "auto_2",
+  "box": [
+    710,
+    310,
+    1079,
+    757
+  ],
+  "x_label_ocr": "0 200 400 600 800 1000\nStorage Time in Days\noe of el et ODEO RM ow! ENG AAr",
+  "y_label_ocr": "Relative Capacity in %\n3 3\n> gs ¢g g g 8 8",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 2.7110647561581724,
+    "offset": -1925.4992685095121,
+    "ticks": 6
+  },
+  "y_fit": {
+    "slope": -0.029045549387226286,
+    "offset": 112.01031960649911,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      710,
+      -0.6432916372098134
+    ],
+    [
+      1079,
+      999.739603385156
+    ]
+  ],
+  "y_calibration": [
+    [
+      310,
+      103.00619929645896
+    ],
+    [
+      757,
+      90.02283872036881
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [
+    [
+      710,
+      680,
+      841,
+      703
+    ],
+    [
+      710,
+      700,
+      841,
+      723
+    ],
+    [
+      710,
+      721,
+      841,
+      744
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "legend_01",
+      "rgb": [
+        140,
+        191,
+        95
+      ],
+      "segments": 1,
+      "points": 24,
+      "label_ocr": "-65% SOC|",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    },
+    {
+      "group": "legend_02",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 1,
+      "points": 17,
+      "label_ocr": "-50% SOC)",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    },
+    {
+      "group": "legend_03",
+      "rgb": [
+        182,
+        82,
+        85
+      ],
+      "segments": 1,
+      "points": 24,
+      "label_ocr": "-35% SOC|",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    }
+  ],
+  "points": 65,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 2.711064756158173,
+    "capacity_per_pixel_at_top": 0.02904554938722015
+  }
+}

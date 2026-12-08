@@ -1,0 +1,99 @@
+{
+  "page": 15,
+  "image_index": -1,
+  "image": "p15_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        354,
+        382,
+        1467,
+        638
+      ],
+      "x_label_ocr": "J wee Soo _— oo -~ “ _\n0 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "Cell voltage [V]\n~@\n> a zn",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.7963986336058269,
+        "offset": -636.385559691002,
+        "ticks": 9
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        354,
+        737,
+        1467,
+        993
+      ],
+      "x_label_ocr": "J wee Soo _— oo -~ “ _\n0 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "|Voltage deviation| [%]\n> —- MO oO BF CG",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.7963986336058269,
+        "offset": -636.385559691002,
+        "ticks": 9
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        354,
+        1238,
+        1467,
+        1493
+      ],
+      "x_label_ocr": "J wee Soo _— oo -~ “ _\n0 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "Cell voltage [V]\n2\n> a zn",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.7963986336058269,
+        "offset": -636.385559691002,
+        "ticks": 9
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        354,
+        1593,
+        1467,
+        1844
+      ],
+      "x_label_ocr": "J wee Soo _— oo -~ “ _\n0 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "|Voltage deviation| [%]\n= i) wo os C",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.7963986336058269,
+        "offset": -636.385559691002,
+        "ticks": 9
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

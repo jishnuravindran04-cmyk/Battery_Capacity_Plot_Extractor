@@ -1,0 +1,26 @@
+{
+  "page": 119,
+  "image_index": 22,
+  "image": "p119_image22.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        308,
+        224
+      ],
+      "x_label_ocr": "QY()()",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        19,
+        51,
+        1468,
+        2115
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "3, Va; aa mos .4 _ -» Be RR Bd AR og eee See T 4 ™— =",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          736,
+          55,
+          1461,
+          653
+        ],
+        [
+          263,
+          250,
+          1412,
+          1397
+        ],
+        [
+          438,
+          613,
+          821,
+          1240
+        ],
+        [
+          665,
+          1196,
+          1085,
+          1533
+        ],
+        [
+          259,
+          1322,
+          1412,
+          2024
+        ],
+        [
+          668,
+          1489,
+          1004,
+          1689
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        801,
+        65,
+        1453,
+        588
+      ],
+      "x_label_ocr": "CYCIES tee Ser |",
+      "y_label_ocr": "PN a NS ages Be ee eS (\nil P re. |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        328,
+        260,
+        1404,
+        1332
+      ],
+      "x_label_ocr": "We © > sae Se 4 Y a Od",
+      "y_label_ocr": "Tete oh! VES 4 ~~\nBy . opel MAIR CRG ger ar PEs OP ec) ET ae Lud 4\nNn), oe Oe Geet oe ae ED), Tees Se OA VA See SH €",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          438,
+          613,
+          821,
+          1240
+        ]
+      ]
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        503,
+        623,
+        813,
+        1175
+      ],
+      "x_label_ocr": "at ee BRC",
+      "y_label_ocr": "eRe) aes Myf acta’\nee fue gh ay.\n«i, Pe ee or 7s",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        730,
+        1206,
+        1077,
+        1468
+      ],
+      "x_label_ocr": ") Te ah 2 ee %\nee 3) Lae",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        324,
+        1332,
+        1404,
+        1959
+      ],
+      "x_label_ocr": "SIENA SA AD Ob) ROLE ee eee? OMG Cos eB",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          668,
+          1489,
+          1004,
+          1689
+        ]
+      ]
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        733,
+        1499,
+        996,
+        1624
+      ],
+      "x_label_ocr": "snc eS\nno -Cnu",
+      "y_label_ocr": "ey \"",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

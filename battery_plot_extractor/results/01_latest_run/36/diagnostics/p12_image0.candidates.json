@@ -1,0 +1,102 @@
+{
+  "page": 12,
+  "image_index": 0,
+  "image": "p12_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        520,
+        23,
+        891,
+        864
+      ],
+      "x_label_ocr": "BIeceerVverrernnicaily Ud!",
+      "y_label_ocr": "= —_=\nw\n&\na\n—",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        898,
+        25,
+        1789,
+        520
+      ],
+      "x_label_ocr": "a ee CICUlIUUelsS LVTILACL\nAMpe) (Ro T, Rp 1) I (Ro Vv)\nRA) Sate T",
+      "y_label_ocr": "ba sg > PHO I~|F\n> aos ag |o\n3 a5 6 4 I>\nta OO fa\n5 > @ r a\n> — i",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1080,
+        227,
+        1797,
+        864
+      ],
+      "x_label_ocr": "CCECUIIG CEH JUICE",
+      "y_label_ocr": "J =, a wel\n\ni => 2c es rf \\\nEOS p om\n, 0 ae ge + oO\npo a8\n} —~ @ Va a «| MO co",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        520,
+        259,
+        1137,
+        730
+      ],
+      "x_label_ocr": "HEther iia pe ertetarterie | pertain = J\n+H\nshort (LLI) (Rp T)",
+      "y_label_ocr": "= —_=\nw\n&\na\n—",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        505,
+        472,
+        1776,
+        860
+      ],
+      "x_label_ocr": "EIECLFOCNEMICAHY ODSEMVadle€ Preceaging Cel faOlure",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "page": 54,
+  "image_index": 58,
+  "image": "p54_image58.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        617,
+        98
+      ],
+      "x_label_ocr": "LOOX’ 2OC",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        515,
+        104,
+        613,
+        201
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "LU\nco",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

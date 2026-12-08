@@ -1,0 +1,84 @@
+{
+  "page": 79,
+  "image_index": -1,
+  "image": "p79_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        266,
+        1020,
+        1051,
+        1376
+      ],
+      "x_label_ocr": "PO\n0 250 500 1000 150C\nFull Cycle Equivalents in #",
+      "y_label_ocr": "Relative Capacity in %\n> o © 0S S568 =\n9 © © © SS Ss Ss EK\n> a Oo a fo} a oO a c",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.9114881764677756,
+        "offset": -510.0108820936411,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.011219090074734473,
+        "offset": 113.45028661334726,
+        "ticks": 8
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          266,
+          -1.5550271532127908
+        ],
+        [
+          1051,
+          1498.9631913739909
+        ]
+      ],
+      "y_calibration": [
+        [
+          1020,
+          102.00681473711809
+        ],
+        [
+          1376,
+          98.01281867051263
+        ]
+      ],
+      "exclude": [
+        [
+          266,
+          1209,
+          432,
+          1376
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        281,
+        1219,
+        424,
+        1361
+      ],
+      "x_label_ocr": "a\n) 250",
+      "y_label_ocr": "Relative (\n& 8 8\na on\n>",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.011235482242046686,
+        "offset": 113.46942854738245,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

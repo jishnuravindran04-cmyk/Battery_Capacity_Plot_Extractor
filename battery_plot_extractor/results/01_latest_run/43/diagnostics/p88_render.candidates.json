@@ -1,0 +1,77 @@
+{
+  "page": 88,
+  "image_index": -1,
+  "image": "p88_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        141,
+        386,
+        1120,
+        587
+      ],
+      "x_label_ocr": "The ageing rate is calculated for each degradation condition so that a dependency",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          330,
+          454,
+          541,
+          587
+        ],
+        [
+          620,
+          454,
+          831,
+          587
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        395,
+        464,
+        533,
+        576
+      ],
+      "x_label_ocr": "_t____\ncalculated for e:",
+      "y_label_ocr": "i)\n©\ni)\n=",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        685,
+        464,
+        823,
+        576
+      ],
+      "x_label_ocr": "1H 1\nJation condition",
+      "y_label_ocr": "i)\n©\ni)\n=",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

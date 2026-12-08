@@ -1,0 +1,64 @@
+{
+  "page": 17,
+  "image_index": -1,
+  "image": "p17_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        177,
+        174,
+        358,
+        412
+      ],
+      "x_label_ocr": "‘igure 4: The thre\nibove. On the left c\\",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        361,
+        176,
+        690,
+        377
+      ],
+      "x_label_ocr": "ree common housing types of",
+      "y_label_ocr": "\\",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        696,
+        181,
+        1068,
+        409
+      ],
+      "x_label_ocr": "of lithium-ion batteries are displaye\n| 18650, from a Tesla battery pack al",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

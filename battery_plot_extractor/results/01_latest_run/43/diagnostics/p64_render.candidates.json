@@ -1,0 +1,26 @@
+{
+  "page": 64,
+  "image_index": -1,
+  "image": "p64_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        141,
+        247,
+        1087,
+        449
+      ],
+      "x_label_ocr": "Pics ok se le eee",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

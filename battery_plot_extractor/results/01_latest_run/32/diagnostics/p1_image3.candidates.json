@@ -1,0 +1,60 @@
+{
+  "page": 1,
+  "image_index": 3,
+  "image": "p1_image3.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        56,
+        6,
+        542,
+        388
+      ],
+      "x_label_ocr": "I\nt0) 200 400 600 800 1000 1200\nCharge throughput in equivalent full cycles",
+      "y_label_ocr": "plkPa\n: x ry S a a 5\n, 8 8 ry 3 3 P",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 2.7826033711227494,
+        "offset": -208.14752192750674,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.15712632898907689,
+        "offset": 171.3018093964668,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          179,
+          172,
+          504,
+          353
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        244,
+        182,
+        496,
+        288
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "N\n—_, =",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "page": 115,
+  "image_index": -1,
+  "image": "p115_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        849,
+        221,
+        1071,
+        434
+      ],
+      "x_label_ocr": "0 500 1000\nAgeing Time in days",
+      "y_label_ocr": "Pah LOY\narized Capacity loss i\n> an oS ae",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        226,
+        523,
+        449,
+        736
+      ],
+      "x_label_ocr": "0 500 1000\nAgeing Time in days",
+      "y_label_ocr": "Li @ Anode in %\n> >= NY DR\n> a oO a Oo é",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        537,
+        523,
+        760,
+        735
+      ],
+      "x_label_ocr": "0 500 1000\nAgeing Time in days",
+      "y_label_ocr": "Li @ Anode in %\n> >= NY DR\n> a oO a Oo é",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        849,
+        523,
+        1071,
+        736
+      ],
+      "x_label_ocr": "0 500 1000\nAgeing Time in days",
+      "y_label_ocr": "Li @ Anode in %\n> >= NY DR\n> a oO a Oo é",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        226,
+        824,
+        449,
+        1038
+      ],
+      "x_label_ocr": "0 500 1000\nAgeing Time in days",
+      "y_label_ocr": "NMC @ Anode in %",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        537,
+        824,
+        760,
+        1038
+      ],
+      "x_label_ocr": "0 500 1000\nAgeing Time in days",
+      "y_label_ocr": "NMC @ Anode in %",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        849,
+        824,
+        1071,
+        1038
+      ],
+      "x_label_ocr": "0 500 1000\nAgeing Time in days",
+      "y_label_ocr": "NMC @ Anode in %",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

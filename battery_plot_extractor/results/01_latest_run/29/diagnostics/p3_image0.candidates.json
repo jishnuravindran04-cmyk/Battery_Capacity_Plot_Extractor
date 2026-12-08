@@ -1,0 +1,109 @@
+{
+  "page": 3,
+  "image_index": 0,
+  "image": "p3_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        141,
+        15,
+        1030,
+        606
+      ],
+      "x_label_ocr": "0 50 100 150 200\nCycle Number",
+      "y_label_ocr": "fitiee! wiheaiemiiain’ 2 Be CWE PUENTE \\ cid J o\n(compared toC/10) —\n» N“ ™“N fo) fos) q\ni o a o _ oa ¢",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.24172040422289123,
+        "offset": -34.44482163552464,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.04237282049293246,
+        "offset": 90.74574009517372,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          310,
+          15,
+          980,
+          208
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        375,
+        25,
+        972,
+        143
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        154,
+        764,
+        998,
+        1324
+      ],
+      "x_label_ocr": "0 50 100 150 200\nCycle Number",
+      "y_label_ocr": "Voltage (V) 2\n\np a f\n\ni=) So -\n>» pS © N",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.25412890037811275,
+        "offset": -39.160985847054555,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          340,
+          1147,
+          980,
+          1324
+        ]
+      ]
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        405,
+        1157,
+        972,
+        1269
+      ],
+      "x_label_ocr": "ee ee ee a ee\n400 150 900",
+      "y_label_ocr": "Oo\n¢\n¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

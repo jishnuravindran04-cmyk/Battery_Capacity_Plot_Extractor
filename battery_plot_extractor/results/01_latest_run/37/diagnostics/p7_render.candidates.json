@@ -1,0 +1,111 @@
+{
+  "page": 7,
+  "image_index": -1,
+  "image": "p7_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        471,
+        202,
+        1368,
+        372
+      ],
+      "x_label_ocr": "0 2000 4000 6000 8000 10000 12000 14000 16000 1800\ntime (cs)\nent profile derived from (a) light-duty vehicle (WLTC). (b) heavy-duty vehicle with a dual batte",
+      "y_label_ocr": "ny Ny a\ni=) o oOo c",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 20.05237872806655,
+        "offset": -9446.585810884828,
+        "ticks": 10
+      },
+      "y_fit": {
+        "slope": -0.41358665770664066,
+        "offset": 125.55317979106847,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        471,
+        462,
+        1368,
+        632
+      ],
+      "x_label_ocr": "0 2000 4000 6000 8000 10000 12000 14000 16000 1800\ntime (cs)\nent profile derived from (a) light-duty vehicle (WLTC). (b) heavy-duty vehicle with a dual batte",
+      "y_label_ocr": "Current (A)",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 20.05237872806655,
+        "offset": -9446.585810884828,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        471,
+        722,
+        1368,
+        892
+      ],
+      "x_label_ocr": "0 2000 4000 6000 8000 10000 12000 14000 16000 1800\ntime (cs)\nent profile derived from (a) light-duty vehicle (WLTC). (b) heavy-duty vehicle with a dual batte",
+      "y_label_ocr": "cn a ¢\nSo S &",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 20.05237872806655,
+        "offset": -9446.585810884828,
+        "ticks": 10
+      },
+      "y_fit": {
+        "slope": -0.9383175689273482,
+        "offset": 779.6085731535508,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        473,
+        1589,
+        1389,
+        2106
+      ],
+      "x_label_ocr": "0 0.5 1 1.5 2 2.5 3 3.5 4\nTime (sec) x104",
+      "y_label_ocr": "Rel. error (%) Voltage (V)\n‘ wwe 4\nLa _—) - a i) BO",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.0043699817441775835,
+        "offset": -2.0679674503022,
+        "ticks": 9
+      },
+      "y_fit": {
+        "slope": -0.003053197894614216,
+        "offset": 9.04946491347338,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

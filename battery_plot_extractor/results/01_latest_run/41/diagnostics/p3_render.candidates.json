@@ -1,0 +1,45 @@
+{
+  "page": 3,
+  "image_index": -1,
+  "image": "p3_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1034,
+        324,
+        1523,
+        1847
+      ],
+      "x_label_ocr": "SE",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        996,
+        1524,
+        1490,
+        2006
+      ],
+      "x_label_ocr": "1. X-ray images (front, side, and top views) of cell |\n(c) C.",
+      "y_label_ocr": "a 1 — 7 ont\n2Beeak ea BeMarvaea\naw =",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

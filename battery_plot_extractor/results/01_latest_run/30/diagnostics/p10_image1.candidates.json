@@ -1,0 +1,34 @@
+{
+  "page": 10,
+  "image_index": 1,
+  "image": "p10_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        147,
+        15,
+        985,
+        697
+      ],
+      "x_label_ocr": "a a a a a a\n0 500 1000 1500\nPe a | Peers ic",
+      "y_label_ocr": "INC OISLAIING [ae VIE 7\niN) b o ror) C\n\n> ° r=) ry ° r\nas t x t Ps 4 tas 1, as 4",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.9047596011977599,
+        "offset": -333.96664070549804,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.146504197661084,
+        "offset": 102.21206620591532,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

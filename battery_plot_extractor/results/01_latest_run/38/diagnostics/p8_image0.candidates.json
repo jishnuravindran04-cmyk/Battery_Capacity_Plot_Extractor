@@ -1,0 +1,273 @@
+{
+  "page": 8,
+  "image_index": 0,
+  "image": "p8_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        5,
+        4,
+        1065,
+        1433
+      ],
+      "x_label_ocr": "Pe i ae JE",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          482,
+          25,
+          1026,
+          209
+        ],
+        [
+          61,
+          104,
+          1045,
+          1433
+        ],
+        [
+          131,
+          424,
+          1032,
+          1062
+        ],
+        [
+          337,
+          664,
+          1032,
+          1372
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        547,
+        35,
+        1018,
+        144
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1065,
+        36,
+        1617,
+        168
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "ai",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1037,
+        89,
+        2083,
+        1553
+      ],
+      "x_label_ocr": "OE A a i Ee Ba PR GS OS",
+      "y_label_ocr": "fe, a capes eV hae Zs Cao AKO cs ~~",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1308,
+          139,
+          2079,
+          756
+        ],
+        [
+          1043,
+          535,
+          2070,
+          878
+        ],
+        [
+          1112,
+          878,
+          2076,
+          1553
+        ]
+      ]
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        126,
+        114,
+        1037,
+        1399
+      ],
+      "x_label_ocr": "Re Pa ee i! \\ i er |\nms enc meen 5:1 3 2 3 a.",
+      "y_label_ocr": "oe : ~ in ye ce \\ is ee Pec i ot,",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          131,
+          424,
+          1032,
+          1062
+        ],
+        [
+          337,
+          664,
+          1032,
+          1372
+        ]
+      ]
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1373,
+        149,
+        2071,
+        691
+      ],
+      "x_label_ocr": "ya”, ee",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        196,
+        434,
+        1024,
+        997
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        1108,
+        545,
+        2062,
+        813
+      ],
+      "x_label_ocr": "As ee Cea tG. Seer Sait el SO St Se a\nTop view - detail [7 We cag By cg Waa BP ea",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        402,
+        674,
+        1024,
+        1307
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        1177,
+        888,
+        2068,
+        1517
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_11",
+      "box": [
+        0,
+        1280,
+        519,
+        1557
+      ],
+      "x_label_ocr": "« SS = Peet ae.",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

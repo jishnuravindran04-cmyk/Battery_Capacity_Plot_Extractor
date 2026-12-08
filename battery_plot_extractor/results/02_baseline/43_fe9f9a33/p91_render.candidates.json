@@ -1,0 +1,49 @@
+{
+  "page": 91,
+  "image_index": -1,
+  "image": "p91_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        234,
+        870,
+        595,
+        1242
+      ],
+      "x_label_ocr": "0 50 100\nDepth of Discharge in %",
+      "y_label_ocr": "Ageing Rate in (mAh FEC)\"\n> Ls} cS o fe",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        708,
+        870,
+        1068,
+        1242
+      ],
+      "x_label_ocr": "3.1 3.2 3.3 3.4\nTemperature”! in °K 1x 10°",
+      "y_label_ocr": "Ageing Rate in (mAh FEC)\"\n> Ls} cS o fe",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0008302122831096245,
+        "offset": 2.51308282220482,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

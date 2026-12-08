@@ -1,0 +1,99 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        90,
+        34,
+        1372,
+        302
+      ],
+      "x_label_ocr": "eee ee ee,\n10 20 30 40 50 60 70 80 90\nDegrees (20)\nc)",
+      "y_label_ocr": "Intensity (counts)\n. & =« iF w.",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.06281312180346416,
+        "offset": 4.053696224366771,
+        "ticks": 8
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        239,
+        227,
+        514,
+        301
+      ],
+      "x_label_ocr": "20 30",
+      "y_label_ocr": "iL",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        819,
+        411,
+        1372,
+        683
+      ],
+      "x_label_ocr": "a a a aaa lla a = a\nAs-Received 35°C 25°C 15°C",
+      "y_label_ocr": "Intensity (counts)\n2 Ss a\n3 8 8\n3 s s\n> 8 Ss 8",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -71.68428084479544,
+        "offset": 48661.72213562636,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        90,
+        412,
+        644,
+        683
+      ],
+      "x_label_ocr": "84 36 38 40 42 44 46\nDegrees (20)",
+      "y_label_ocr": "Intensity (counts)\n2 Ss a\n3 8 8\n3 s s\n> 8 Ss 8",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.026064641246153094,
+        "offset": 30.5683233890706,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -71.68428084479544,
+        "offset": 48661.72213562636,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

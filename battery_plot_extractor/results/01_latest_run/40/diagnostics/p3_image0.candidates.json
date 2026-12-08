@@ -1,0 +1,83 @@
+{
+  "page": 3,
+  "image_index": 0,
+  "image": "p3_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        271,
+        3,
+        578,
+        89
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        726,
+        100,
+        896,
+        667
+      ],
+      "x_label_ocr": "Voltage\nEfficiency",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        116,
+        264,
+        286,
+        670
+      ],
+      "x_label_ocr": "Discharge\nCapacity",
+      "y_label_ocr": "Discharge Capac\n> = nN w\n> iv B ®\nee a a ee oe",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        523,
+        300,
+        693,
+        664
+      ],
+      "x_label_ocr": "—\nEnergy\nEfficiency",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

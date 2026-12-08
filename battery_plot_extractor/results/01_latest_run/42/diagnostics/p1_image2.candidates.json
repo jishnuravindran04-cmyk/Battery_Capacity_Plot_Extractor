@@ -1,0 +1,26 @@
+{
+  "page": 1,
+  "image_index": 2,
+  "image": "p1_image2.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        199,
+        2,
+        839,
+        288
+      ],
+      "x_label_ocr": "DES SNS a oo",
+      "y_label_ocr": "“i > Oo\n2g ge\na ane\n\nio}\n3 = 8",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

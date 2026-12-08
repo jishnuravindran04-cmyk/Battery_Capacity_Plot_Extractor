@@ -1,0 +1,107 @@
+{
+  "page": 5,
+  "image_index": 1,
+  "image": "p5_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        167,
+        29,
+        907,
+        623
+      ],
+      "x_label_ocr": ").3 0.6 0.9 1.2 1.",
+      "y_label_ocr": "Intensity (a.u.) —\nge Ff SF F¢ fF F\nSo = No io) aS oa",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0016313011112185436,
+        "offset": 0.021218091386570954,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0009599545035276437,
+        "offset": 0.5771844932856716,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1062,
+        30,
+        1802,
+        623
+      ],
+      "x_label_ocr": ").3 0.6 0.9 1.2 1.6",
+      "y_label_ocr": "Intensity (a.u.) —\nge Ff SF F¢ fF F\nSo = No io) aS oa",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0016255740542349792,
+        "offset": -1.4287972359515628,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.0009599545035276437,
+        "offset": 0.5771844932856716,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        150,
+        768,
+        816,
+        1321
+      ],
+      "x_label_ocr": "0.75M 1.00M 1.25M 1.50M 1.75M",
+      "y_label_ocr": "bral) lia’ A\nNo oN N z\no ©\na oo N ~",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.009029330035940792,
+        "offset": 96.44843973992283,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1141,
+        768,
+        1807,
+        1321
+      ],
+      "x_label_ocr": "0.75M 1.00M 1.25M 1.50M 1.75M",
+      "y_label_ocr": "bral) lia’ A\nNo oN N z\no ©\na oo N ~",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.009029330035940792,
+        "offset": 96.44843973992283,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

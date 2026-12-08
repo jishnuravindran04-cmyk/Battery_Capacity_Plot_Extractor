@@ -1,0 +1,52 @@
+{
+  "page": 11,
+  "image_index": 1,
+  "image": "p11_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        358,
+        88,
+        4761,
+        2447
+      ],
+      "x_label_ocr": "a RB A) AR 9) i",
+      "y_label_ocr": ") No iN fe) foe) iN N",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          3343,
+          108,
+          4744,
+          1091
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        3408,
+        118,
+        4736,
+        1026
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

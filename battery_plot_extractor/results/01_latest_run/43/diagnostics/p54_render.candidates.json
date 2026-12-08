@@ -1,0 +1,106 @@
+{
+  "page": 54,
+  "image_index": -1,
+  "image": "p54_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        227,
+        219,
+        449,
+        712
+      ],
+      "x_label_ocr": "0 500 1000\nStorage Time in Days",
+      "y_label_ocr": "Relative Resistance in %\nSS 32528 8 BBE RB SG\nPSS SEERRSRSEB?",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 4.494374457140164,
+        "offset": -1020.596691332422,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.11162699904283215,
+        "offset": 174.58145312056666,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        538,
+        219,
+        760,
+        712
+      ],
+      "x_label_ocr": "i A aaa\n(0) 500 1000\nStorage Time in Days",
+      "y_label_ocr": "Relative Resistance in %\nSS 32528 8 BBE RB SG\nPSS SEERRSRSEB?",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.11162699904283215,
+        "offset": 174.58145312056666,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          538,
+          223,
+          688,
+          426
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        849,
+        219,
+        1071,
+        712
+      ],
+      "x_label_ocr": "(e) 500 100€\nStorage Time in Days",
+      "y_label_ocr": "Relative Resistance in %\nSS 32528 8 BBE RB SG\nPSS SEERRSRSEB?",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.11162699904283215,
+        "offset": 174.58145312056666,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        551,
+        233,
+        680,
+        361
+      ],
+      "x_label_ocr": "ft",
+      "y_label_ocr": "fo\n\n2 N\n=) S\n=] Ss",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

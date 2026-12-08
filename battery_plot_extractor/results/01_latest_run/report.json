@@ -1,0 +1,2763 @@
+[
+  {
+    "pdf": "Reference Papers/29.pdf",
+    "sha256": "a60bdc45eecd86999281fb84885f62307d4331dc9d4d4141046057d15213524e",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "Reference Papers/30.pdf",
+    "sha256": "bbc3fbad6b213955aaedc28f9f6eca495fd950915a5bbd50ff2cb862abfd726e",
+    "selected_plots": 2,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 6,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 605,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              255,
+              0,
+              0
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "grayscale",
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "segments": 2,
+            "steep_points": 0,
+            "identity": "dark gray or black traces; individual curves unresolved"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "plot": "auto_3",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/32.pdf",
+    "sha256": "434f5b605c3387a3a7252e6930cfbfc906a9a8b96b5b545c3ee89ba21ce09b54",
+    "selected_plots": 1,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 8,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 470,
+        "groups": [
+          {
+            "group": "blue",
+            "rgb": [
+              107,
+              164,
+              214
+            ],
+            "segments": 12,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "grayscale",
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "dark gray or black traces; individual curves unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/33.pdf",
+    "sha256": "a571426d8aa768289a3c09108a92f4f8687b8fd7074698a1597a72ab75573751",
+    "selected_plots": 1,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 5,
+        "plot": "auto_4",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/34.pdf",
+    "sha256": "d5fd71d46336938e1148e375b740a8891c2f8d072e1316642aa965945fbfa205",
+    "selected_plots": 3,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 1,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 535,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              178,
+              32,
+              34
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              43,
+              53,
+              133
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 603,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              203,
+              24,
+              27
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              39,
+              1,
+              247
+            ],
+            "segments": 8,
+            "steep_points": 91,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1014,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              205,
+              55,
+              57
+            ],
+            "segments": 12,
+            "steep_points": 0,
+            "identity": "square capacity legend swatch"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              254,
+              65
+            ],
+            "segments": 7,
+            "steep_points": 57,
+            "identity": "square capacity legend swatch"
+          },
+          {
+            "group": "grayscale",
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "segments": 9,
+            "steep_points": 0,
+            "identity": "square capacity legend swatch"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/35.pdf",
+    "sha256": "9899110b685387c0b30e9af0fa8df49809a0c6558e821cfe415105096fd48b6e",
+    "selected_plots": 1,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 3836,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              234,
+              10,
+              12
+            ],
+            "segments": 46,
+            "steep_points": 728,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              23,
+              67,
+              246
+            ],
+            "segments": 60,
+            "steep_points": 11,
+            "identity": "colour family only"
+          },
+          {
+            "group": "grayscale",
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "segments": 52,
+            "steep_points": 172,
+            "identity": "dark gray or black traces; individual curves unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/36.pdf",
+    "sha256": "18f6307bf059b24d9f3d2672f96c7cd4bc5aab679442268c2c09e919c318d73a",
+    "selected_plots": 5,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 5,
+        "plot": "auto_3",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 864,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              118,
+              62,
+              38
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              202,
+              156,
+              97
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              63,
+              167,
+              92
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              71,
+              129,
+              173
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              90,
+              17,
+              34
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_4",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2483,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              123,
+              63,
+              44
+            ],
+            "segments": 4,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              193,
+              144,
+              89
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              83,
+              122,
+              176
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              173,
+              24,
+              133
+            ],
+            "segments": 25,
+            "steep_points": 21,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              248,
+              128,
+              170
+            ],
+            "segments": 22,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "grayscale",
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "segments": 2,
+            "steep_points": 0,
+            "identity": "dark gray or black traces; individual curves unresolved"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_5",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 461,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              205,
+              76,
+              4
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              254,
+              174,
+              98
+            ],
+            "segments": 11,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              78,
+              123,
+              179
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 504,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              125,
+              52,
+              16
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              194,
+              147,
+              78
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              54,
+              159,
+              81
+            ],
+            "segments": 11,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              79,
+              122,
+              184
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "plot": "auto_4",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 534,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              100,
+              33,
+              16
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              187,
+              142,
+              78
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              52,
+              159,
+              80
+            ],
+            "segments": 13,
+            "steep_points": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              70,
+              129,
+              176
+            ],
+            "segments": 0,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/37.pdf",
+    "sha256": "d7f896382e01751d373b277b51d0fa180c3bf45d543a00bec001d355c554d924",
+    "selected_plots": 3,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 5,
+        "plot": "auto_3",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      },
+      {
+        "page": 6,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2549,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              221,
+              100,
+              53
+            ],
+            "segments": 14,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              239,
+              190,
+              80
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              125,
+              175,
+              58
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              80,
+              187,
+              235
+            ],
+            "segments": 4,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              249,
+              44,
+              247
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              168,
+              37,
+              63
+            ],
+            "segments": 15,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "plot": "auto_5",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/38.pdf",
+    "sha256": "01b87fe5d43fbad7d5f55a3a14089df99cf850db35074faae06fff3673c6872e",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "Reference Papers/39.pdf",
+    "sha256": "b590d1815822f91aff30c9ae4a7f99c9dfa60ab3f835382a3b3abd764dd67449",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "Reference Papers/40.pdf",
+    "sha256": "01ebb10eeb7944cd835c348df89e8b0791507acd9cc38729392689a3cf71bbe8",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "Reference Papers/41.pdf",
+    "sha256": "a5fb0306bd1a3556e87db3125fcede97a36a9a5a15e2ec707c6a320f811bcc13",
+    "selected_plots": 7,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 68,
+        "groups": [
+          {
+            "group": "legend_01",
+            "rgb": [
+              250,
+              2,
+              0
+            ],
+            "segments": 1,
+            "points": 21,
+            "label_ocr": "Cell A01 1C",
+            "identity": "legend marker and line style",
+            "line_style": "solid"
+          },
+          {
+            "group": "legend_02",
+            "rgb": [
+              0,
+              2,
+              249
+            ],
+            "segments": 1,
+            "points": 13,
+            "label_ocr": "Cell BO1 1C",
+            "identity": "legend marker and line style",
+            "line_style": "solid"
+          },
+          {
+            "group": "legend_03",
+            "rgb": [
+              4,
+              253,
+              0
+            ],
+            "segments": 1,
+            "points": 17,
+            "label_ocr": "Cell CO1 1C",
+            "identity": "legend marker and line style",
+            "line_style": "solid"
+          },
+          {
+            "group": "legend_04",
+            "rgb": [
+              253,
+              2,
+              0
+            ],
+            "segments": 1,
+            "points": 7,
+            "label_ocr": "Cell A03 3C",
+            "identity": "legend marker and line style",
+            "line_style": "dashed"
+          },
+          {
+            "group": "legend_05",
+            "rgb": [
+              1,
+              1,
+              246
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "Cell BO3 3C",
+            "identity": "legend marker and line style",
+            "line_style": "dashed"
+          },
+          {
+            "group": "legend_06",
+            "rgb": [
+              3,
+              253,
+              2
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "‘Cell CO3 3C",
+            "identity": "legend marker and line style",
+            "line_style": "dashed"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 168,
+        "groups": [
+          {
+            "group": "green",
+            "rgb": [
+              0,
+              255,
+              0
+            ],
+            "segments": 11,
+            "steep_points": 29,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 416,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              255,
+              0,
+              0
+            ],
+            "segments": 14,
+            "steep_points": 16,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 439,
+        "groups": [
+          {
+            "group": "blue",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "segments": 13,
+            "steep_points": 8,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 259,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              255,
+              0,
+              0
+            ],
+            "segments": 19,
+            "steep_points": 53,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 338,
+        "groups": [
+          {
+            "group": "green",
+            "rgb": [
+              1,
+              255,
+              1
+            ],
+            "segments": 12,
+            "steep_points": 19,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 271,
+        "groups": [
+          {
+            "group": "blue",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "segments": 12,
+            "steep_points": 92,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/42.pdf",
+    "sha256": "8de17f0851acb79588bf30c15061431eac8764d27b226264543c56c4a68f6309",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "Reference Papers/43.pdf",
+    "sha256": "fe9f9a33070800322650a99ac1befb484a491b089ce78d169123abf37eb2871f",
+    "selected_plots": 33,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 52,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 457,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 52,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1539,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 8,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 4,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 8,
+            "steep_points": 10,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 18,
+            "steep_points": 91,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 14,
+            "steep_points": 52,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 52,
+        "plot": "auto_3",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 714,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 19,
+            "steep_points": 101,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 22,
+            "steep_points": 141,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 53,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 44,
+        "groups": [
+          {
+            "group": "legend_01",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 1,
+            "points": 20,
+            "label_ocr": "-65 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_02",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 1,
+            "points": 24,
+            "label_ocr": "-50 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          }
+        ]
+      },
+      {
+        "page": 58,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1396,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 17,
+            "steep_points": 113,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              99,
+              145,
+              118
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 12,
+            "steep_points": 89,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 60,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1104,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 24,
+            "steep_points": 133,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 11,
+            "steep_points": 140,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 9,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 60,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      },
+      {
+        "page": 61,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 760,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 3,
+            "steep_points": 16,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 3,
+            "steep_points": 43,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 4,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 61,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1199,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 10,
+            "steep_points": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 4,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 12,
+            "steep_points": 36,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 33,
+        "groups": [
+          {
+            "group": "legend_01",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 1,
+            "points": 14,
+            "label_ocr": "-65% mid. SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_02",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 1,
+            "points": 6,
+            "label_ocr": "~50% mid. SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_03",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 1,
+            "points": 13,
+            "label_ocr": "-35% mid. SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 65,
+        "groups": [
+          {
+            "group": "legend_01",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 1,
+            "points": 24,
+            "label_ocr": "-65% SOC|",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_02",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 1,
+            "points": 17,
+            "label_ocr": "-50% SOC)",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_03",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 1,
+            "points": 24,
+            "label_ocr": "-35% SOC|",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          }
+        ]
+      },
+      {
+        "page": 63,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 3649,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 13,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              208,
+              216,
+              91
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 21,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 14,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 20,
+            "steep_points": 21,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 65,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1057,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              214,
+              91,
+              63
+            ],
+            "segments": 29,
+            "steep_points": 281,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 39,
+            "steep_points": 273,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 65,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "needs_review",
+        "reason": "Two y-axis scales detected; curve-to-axis assignment is ambiguous"
+      },
+      {
+        "page": 65,
+        "plot": "auto_3",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1080,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              175,
+              121,
+              103
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 24,
+            "steep_points": 26,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              0,
+              84,
+              159
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 21,
+            "steep_points": 279,
+            "identity": "colour family only"
+          },
+          {
+            "group": "pink",
+            "rgb": [
+              147,
+              96,
+              112
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 66,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 59,
+        "groups": [
+          {
+            "group": "legend_01",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 1,
+            "points": 33,
+            "label_ocr": "-80 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_02",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 1,
+            "points": 26,
+            "label_ocr": "-50 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          }
+        ]
+      },
+      {
+        "page": 69,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 3233,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 12,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 10,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 10,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 14,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 12,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 20,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 76,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 679,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 9,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 11,
+            "steep_points": 30,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 76,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1690,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 10,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 9,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 9,
+            "steep_points": 10,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 10,
+            "steep_points": 16,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 76,
+        "plot": "auto_3",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 565,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 8,
+            "steep_points": 19,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 15,
+            "steep_points": 101,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 77,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 770,
+        "groups": [
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 12,
+            "steep_points": 9,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 10,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 77,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2040,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 8,
+            "steep_points": 14,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 9,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 13,
+            "steep_points": 8,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 12,
+            "steep_points": 56,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 11,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 77,
+        "plot": "auto_3",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      },
+      {
+        "page": 79,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 2146,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 4,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 10,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              208,
+              216,
+              91
+            ],
+            "segments": 9,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 13,
+            "steep_points": 28,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 82,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 32,
+        "groups": [
+          {
+            "group": "legend_01",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 1,
+            "points": 4,
+            "label_ocr": "-100 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_02",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "-80 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_03",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "-65 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_04",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 1,
+            "points": 6,
+            "label_ocr": "-50 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_05",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "-35 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_06",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 1,
+            "points": 7,
+            "label_ocr": "= 20 % SOC",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          }
+        ]
+      },
+      {
+        "page": 87,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1314,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 7,
+            "steep_points": 17,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 13,
+            "steep_points": 31,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 9,
+            "steep_points": 13,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 87,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1050,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              82,
+              85
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              247,
+              189,
+              78
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              140,
+              191,
+              95
+            ],
+            "segments": 9,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              64,
+              127,
+              183
+            ],
+            "segments": 7,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 10,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 92,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      },
+      {
+        "page": 95,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 15,
+        "groups": [
+          {
+            "group": "legend_01",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "-Cell 064",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_02",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "=Cell 065",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          },
+          {
+            "group": "legend_03",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 1,
+            "points": 5,
+            "label_ocr": "=Cell 066",
+            "identity": "experimental marker matched to legend",
+            "marker": "cross"
+          }
+        ]
+      },
+      {
+        "page": 95,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 298,
+        "groups": [
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 8,
+            "steep_points": 52,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 115,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "needs_calibration"
+      },
+      {
+        "page": 120,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 361,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              214,
+              91,
+              63
+            ],
+            "segments": 2,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              71,
+              120,
+              117
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              44,
+              127,
+              129
+            ],
+            "segments": 2,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 120,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 128,
+        "groups": [
+          {
+            "group": "purple",
+            "rgb": [
+              129,
+              77,
+              116
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/44.pdf",
+    "sha256": "600aedc2f34af4b25a4e73d019e00f176bd6114442be504927087e340508fed0",
+    "selected_plots": 2,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 1031,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              182,
+              36,
+              39
+            ],
+            "segments": 13,
+            "steep_points": 28,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              199,
+              164,
+              67
+            ],
+            "segments": 3,
+            "steep_points": 110,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              144,
+              246,
+              78
+            ],
+            "segments": 18,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              40,
+              18,
+              214
+            ],
+            "segments": 10,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "purple",
+            "rgb": [
+              107,
+              17,
+              108
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 552,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              187,
+              34,
+              37
+            ],
+            "segments": 3,
+            "steep_points": 19,
+            "identity": "colour family only"
+          },
+          {
+            "group": "orange",
+            "rgb": [
+              198,
+              163,
+              70
+            ],
+            "segments": 1,
+            "steep_points": 73,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              143,
+              247,
+              74
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              39,
+              15,
+              215
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/46.pdf",
+    "sha256": "13873dacb5e1fca6b166e25ad347b71a04c27fcbe5930ae2fc87d5c9f85ffea7",
+    "selected_plots": 4,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 4,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 65,
+        "groups": [
+          {
+            "group": "measured_01",
+            "rgb": [
+              79,
+              129,
+              189
+            ],
+            "segments": 1,
+            "points": 18,
+            "label_ocr": "25°C, each cell",
+            "identity": "experimental marker matched to legend",
+            "marker": "isolated swatch"
+          },
+          {
+            "group": "measured_02",
+            "rgb": [
+              165,
+              0,
+              33
+            ],
+            "segments": 1,
+            "points": 20,
+            "label_ocr": "40°C, each cell",
+            "identity": "experimental marker matched to legend",
+            "marker": "isolated swatch"
+          },
+          {
+            "group": "measured_03",
+            "rgb": [
+              123,
+              150,
+              66
+            ],
+            "segments": 1,
+            "points": 6,
+            "label_ocr": "50°C, each cell",
+            "identity": "experimental marker matched to legend",
+            "marker": "isolated swatch"
+          },
+          {
+            "group": "measured_04",
+            "rgb": [
+              96,
+              74,
+              123
+            ],
+            "segments": 1,
+            "points": 21,
+            "label_ocr": "60°C, each cell",
+            "identity": "experimental marker matched to legend",
+            "marker": "isolated swatch"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "plot": "auto_2",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 721,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              191,
+              83,
+              80
+            ],
+            "segments": 5,
+            "steep_points": 38,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              155,
+              185,
+              95
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              113,
+              126,
+              183
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "teal",
+            "rgb": [
+              79,
+              171,
+              196
+            ],
+            "segments": 1,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 650,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              181,
+              82,
+              79
+            ],
+            "segments": 2,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              120,
+              148,
+              64
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              80,
+              129,
+              178
+            ],
+            "segments": 3,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 711,
+        "groups": [
+          {
+            "group": "red",
+            "rgb": [
+              192,
+              89,
+              87
+            ],
+            "segments": 2,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "green",
+            "rgb": [
+              155,
+              186,
+              92
+            ],
+            "segments": 6,
+            "steep_points": 0,
+            "identity": "colour family only"
+          },
+          {
+            "group": "blue",
+            "rgb": [
+              98,
+              115,
+              167
+            ],
+            "segments": 8,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "Reference Papers/47.pdf",
+    "sha256": "29e4b00f239747b176735b540ad8911747c50d2aea6c2c0e4018e17d65e9a72e",
+    "selected_plots": 0,
+    "status": "no_confirmed_candidate_review_required",
+    "plots": []
+  },
+  {
+    "pdf": "Reference Papers/48.pdf",
+    "sha256": "5e77e735fba87008d36e7da5add9fdaf33a9e0d185da48335cae9d76d72401e7",
+    "selected_plots": 1,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "page": 5,
+        "plot": "auto_1",
+        "selection": "OCR heuristic",
+        "status": "provisional",
+        "points": 145,
+        "groups": [
+          {
+            "group": "blue",
+            "rgb": [
+              109,
+              109,
+              254
+            ],
+            "segments": 5,
+            "steep_points": 0,
+            "identity": "colour family only"
+          }
+        ]
+      }
+    ]
+  }
+]

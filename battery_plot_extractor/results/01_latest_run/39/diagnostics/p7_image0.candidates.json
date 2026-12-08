@@ -1,0 +1,72 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        841,
+        141,
+        1348,
+        540
+      ],
+      "x_label_ocr": ") 200 400 600 800\nStorage Time / Days",
+      "y_label_ocr": "Normalized Royce\ncas nd iad\n> ou N ao wo OT Fs",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.5791544136212516,
+        "offset": -1328.7003365911844,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.008096767848947741,
+        "offset": 5.173916606569195,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        170,
+        169,
+        412,
+        264
+      ],
+      "x_label_ocr": "=@- 100% DOD, 0.33C/1¢\nh- 080% DOD, 0.33C/1¢\nBahan tatints",
+      "y_label_ocr": ">»",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        169,
+        287,
+        443,
+        379
+      ],
+      "x_label_ocr": "—_ oe",
+      "y_label_ocr": "_/ mo\nwo",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

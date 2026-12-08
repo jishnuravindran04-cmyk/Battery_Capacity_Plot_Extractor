@@ -1,0 +1,26 @@
+{
+  "page": 80,
+  "image_index": 15,
+  "image": "p80_image15.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        14,
+        372,
+        422
+      ],
+      "x_label_ocr": "PERREPREESSEE STL eee Sec STSEeSLSSSESSSSEOSLSSESSSSEESTSSSSLSSSLS SPSS STOOLS SSEESTSSSEESSS",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

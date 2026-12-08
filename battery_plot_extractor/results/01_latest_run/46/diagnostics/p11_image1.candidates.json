@@ -1,0 +1,26 @@
+{
+  "page": 11,
+  "image_index": 1,
+  "image": "p11_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        300,
+        350
+      ],
+      "x_label_ocr": "- Diy\nTY -",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        135,
+        5,
+        671,
+        212
+      ],
+      "x_label_ocr": "T",
+      "y_label_ocr": "AUIOTL (/0)\nN No\no Nn",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        948,
+        19,
+        1714,
+        685
+      ],
+      "x_label_ocr": "0 500 1000 1500 200\nNo. of WLTC Cycles (#)",
+      "y_label_ocr": "-\nw ° iS) 4 a oo <",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 2.599427071948449,
+        "offset": -2463.216789312275,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1011,
+          23,
+          1621,
+          305
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1076,
+        33,
+        1613,
+        240
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

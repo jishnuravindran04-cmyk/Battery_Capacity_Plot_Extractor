@@ -1,0 +1,53 @@
+{
+  "page": 12,
+  "image_index": 0,
+  "image": "p12_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        665,
+        55,
+        1200,
+        225
+      ],
+      "x_label_ocr": "28 3 32 34 36 38 4 42\nVoltage (V)\n\n0\n\n|LAM_",
+      "y_label_ocr": "IC (%QNV)\ngb e823",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.026204882759360663,
+        "offset": 10.538680788936203,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        57,
+        294,
+        593,
+        466
+      ],
+      "x_label_ocr": "28 3 32 34 36 38 4 42\nVoltage (V)\n\n0 CT » |\n\n_ LAM.",
+      "y_label_ocr": "IC (%Q/V)\n-g8 883",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.002621929913796535,
+        "offset": 2.6462340718200035,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "page": 8,
+  "image_index": 1,
+  "image": "p8_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        132,
+        2,
+        1396,
+        372
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "VOIlAge (Vv )\n2\nlon oO 4",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 2.8497758834087064,
+        "offset": -377.255908431896,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          869,
+          7,
+          1367,
+          195
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        132,
+        2,
+        1396,
+        360
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "VOIlAge (Vv )\n2\nlon oO 4",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 2.8497758834087064,
+        "offset": -377.255908431896,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          869,
+          7,
+          1367,
+          195
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        934,
+        17,
+        1359,
+        130
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        132,
+        360,
+        1396,
+        715
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "Kel. error (/)\nBR wm So WN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 2.8497758834087064,
+        "offset": -377.255908431896,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        132,
+        372,
+        1395,
+        715
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "Kel. error (/)\nBR wm So WN",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 2.8497758834087064,
+        "offset": -377.255908431896,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "page": 13,
+  "image_index": -1,
+  "image": "p13_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        389,
+        279,
+        845,
+        854
+      ],
+      "x_label_ocr": "“0 5 10 15 20025\nDischarge capacity [Ah]\n49 Twice nhanvrnn spanner at OR OF and IR Of",
+      "y_label_ocr": "Voltage [V]\n> ie} LL for} foo} PS nN",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0020883243017064345,
+        "offset": 4.783148722754102,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        988,
+        279,
+        1445,
+        854
+      ],
+      "x_label_ocr": "“0 5 10 15 20 25\nDischarge capacity [Ah]\neach andl acvend azalle at cawaitc mivrant water",
+      "y_label_ocr": "Voltage [V]\n> ie} LL for} foo} PS nN",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.05471925503963599,
+        "offset": -54.11041911506027,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.0020883243017064345,
+        "offset": 4.783148722754102,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        597,
+        284,
+        840,
+        448
+      ],
+      "x_label_ocr": "|",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1197,
+        284,
+        1440,
+        448
+      ],
+      "x_label_ocr": "|",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        385,
+        1614,
+        660,
+        2190
+      ],
+      "x_label_ocr": "0 5000 10000 1500\nTime [s]\nDigewuwen WMA TAw",
+      "y_label_ocr": "Increase in temperature [%]\n= = Np nN wo oO e:\n> oa oO oa oO a oO a Cc",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06958243621527661,
+        "offset": 152.40047053615606,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          385,
+          1614,
+          660,
+          1850
+        ]
+      ]
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        767,
+        1614,
+        1041,
+        2190
+      ],
+      "x_label_ocr": "0 5000 10000 1500\nTime [s]\nee ee on ey ae",
+      "y_label_ocr": "Increase in temperature [%]\n= = Np nN wo oO e:\n> oa oO oa oO a oO a Cc",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06958243621527661,
+        "offset": 152.40047053615606,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          767,
+          1614,
+          1041,
+          1850
+        ]
+      ]
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        1149,
+        1614,
+        1424,
+        2190
+      ],
+      "x_label_ocr": "0 5000 10000 1500\nTime [s]\nqdannnd anlle",
+      "y_label_ocr": "Increase in temperature [%]\n= = Np nN wo oO e:\n> oa oO oa oO a oO a Cc",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06958243621527661,
+        "offset": 152.40047053615606,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1149,
+          1614,
+          1424,
+          1849
+        ]
+      ]
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        412,
+        1620,
+        655,
+        1785
+      ],
+      "x_label_ocr": "|",
+      "y_label_ocr": "6]\nw w :\n5 a c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        794,
+        1620,
+        1037,
+        1785
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "6]\nw w :\n5 a c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        1177,
+        1620,
+        1420,
+        1784
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "0]\nw w :\n5 a c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

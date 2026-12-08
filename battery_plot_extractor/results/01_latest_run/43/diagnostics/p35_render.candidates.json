@@ -1,0 +1,53 @@
+{
+  "page": 35,
+  "image_index": -1,
+  "image": "p35_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        230,
+        404,
+        1067,
+        827
+      ],
+      "x_label_ocr": "19.6 99.7 99.8 99.9 100 100.1 100.2 100.3 100.4 100.5 100.\nRelative Weight in %",
+      "y_label_ocr": "mber of Specimen Number of Specim",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0011930559485441828,
+        "offset": 99.32581503923366,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        229,
+        660,
+        1067,
+        1082
+      ],
+      "x_label_ocr": "19.6 99.7 99.8 99.9 100 100.1 100.2 100.3 100.4 100.5 100.\nRelative Weight in %",
+      "y_label_ocr": "mber of Specimen Number of Specim",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0011930559485441828,
+        "offset": 99.32581503923366,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

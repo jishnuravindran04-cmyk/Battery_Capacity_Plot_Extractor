@@ -1,0 +1,34 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        104,
+        14,
+        942,
+        716
+      ],
+      "x_label_ocr": "0 200 400 600 800 1000 =: 120\nCvcle / 1",
+      "y_label_ocr": "Discharge Capacity / Ah",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.5622831705467521,
+        "offset": -265.54046686606995,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0019953593459816287,
+        "offset": 2.4272189745769555,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

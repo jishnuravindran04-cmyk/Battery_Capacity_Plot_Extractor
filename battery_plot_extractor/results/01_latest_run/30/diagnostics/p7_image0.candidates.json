@@ -1,0 +1,99 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1231,
+        14,
+        2058,
+        875
+      ],
+      "x_label_ocr": "(d) 1C Discharge\n—+— Fresh",
+      "y_label_ocr": "VET FUILAYS L¥?\nN ad o > ?\n= a r=) a ° re\na oRGaT Beate ESL! Keer Aree ey eae i eee Mee eee ee |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0030637105364234303,
+        "offset": 4.5643330403535,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        136,
+        20,
+        995,
+        869
+      ],
+      "x_label_ocr": "HC) |",
+      "y_label_ocr": "VET FUILAYS L¥?\nN ad o > 3\n. a o a o ¢\nnm DoRGaT Gea Te aE! Loar eA ey eee ee ee Mee eee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0030590240038403864,
+        "offset": 4.561938919647046,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        149,
+        673,
+        1002,
+        1559
+      ],
+      "x_label_ocr": "a a a a a a a |\n0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5\nPanantita: {Ah",
+      "y_label_ocr": "TN ee al eg ave ee ee eens doe ee se\nN\n\nbad bed bal = t\n\nn o a o a\n\nSah ene MAE gee Pee USS ea dU Creed RSS arte etek Lehi o |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.004174203072334381,
+        "offset": -0.6803428287846202,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1231,
+        687,
+        2073,
+        1565
+      ],
+      "x_label_ocr": "'‘ Lg ' _ ' hy? ' bd ‘ sd ‘ bd ' = '\n0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.6\nCanacitu (Ah)",
+      "y_label_ocr": "twwyesvw Bee EN RE FONE RICHE AP?\n> 2 © 2 2 n\n> nN o - a c\ney Ale OU 32 ee Cee Ae ee ee Vee CAL, | ~@m ff",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0042172036828155325,
+        "offset": -5.2521125438386775,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "auto_2",
+  "box": [
+    125,
+    12,
+    672,
+    474
+  ],
+  "x_label_ocr": "0 100 200 300 400 500 600 700\nTime (days)",
+  "y_label_ocr": "Cumulative irreversible Capacity loss\nduring storage, relative to initial capacity\n=) c\nro} ° fe\n> a = re",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 1.2838102656749502,
+    "offset": -159.8331517561642,
+    "ticks": 8
+  },
+  "y_fit": {
+    "slope": -0.00032467532467532484,
+    "offset": 0.15470779220779216,
+    "ticks": 3
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      125,
+      0.6431314532045747
+    ],
+    [
+      672,
+      702.8873467774023
+    ]
+  ],
+  "y_calibration": [
+    [
+      12,
+      0.15081168831168826
+    ],
+    [
+      474,
+      0.0008116883116881801
+    ]
+  ],
+  "exclude": [
+    [
+      125,
+      22,
+      443,
+      278
+    ]
+  ],
+  "legend_exclude": [
+    [
+      125,
+      38,
+      429,
+      66
+    ],
+    [
+      125,
+      67,
+      429,
+      95
+    ],
+    [
+      125,
+      97,
+      429,
+      125
+    ],
+    [
+      125,
+      125,
+      429,
+      153
+    ],
+    [
+      125,
+      156,
+      429,
+      184
+    ],
+    [
+      125,
+      184,
+      429,
+      212
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        125,
+        52,
+        16
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        194,
+        147,
+        78
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        54,
+        159,
+        81
+      ],
+      "segments": 11,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        79,
+        122,
+        184
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 504,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.2838102656749502,
+    "capacity_per_pixel_at_top": 0.00032467532467533866
+  }
+}

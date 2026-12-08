@@ -1,0 +1,83 @@
+{
+  "page": 3,
+  "image_index": -1,
+  "image": "p3_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1289,
+        1606,
+        1529,
+        1801
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "|",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        226,
+        1609,
+        735,
+        1866
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        895,
+        1609,
+        1130,
+        1866
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        322,
+        1936,
+        1338,
+        2215
+      ],
+      "x_label_ocr": "ization workflow for the cells during and after cycling.",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "page": 144,
+  "image_index": -1,
+  "image": "p144_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        226,
+        213,
+        450,
+        645
+      ],
+      "x_label_ocr": "0 500 100€\nStorage Time in Days",
+      "y_label_ocr": "Relative Resistance in %\n= as a2 a2 2 NNN ND\noS nN 4 Q ao =) Nn o~ coz) ao ¢\nSS 5c 56 56 8S 8G oF 8 Ss",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 4.47426546641131,
+        "offset": -1015.2845712912963,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.4747511595184737,
+        "offset": 401.71856271822367,
+        "ticks": 8
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        540,
+        213,
+        762,
+        645
+      ],
+      "x_label_ocr": "te hee\n0 500 1000\nStorage Time in Days",
+      "y_label_ocr": "Relative Resistance in %\n= as a2 a2 2 NNN ND\noS nN 4 Q ao =) Nn o~ coz) ao ¢\nSS 5c 56 56 8S 8G oF 8 Ss",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 4.474265466411317,
+        "offset": -2415.7296622780405,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.4747511595184737,
+        "offset": 401.71856271822367,
+        "ticks": 8
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        852,
+        213,
+        1076,
+        645
+      ],
+      "x_label_ocr": "0 500 1000\nStorage Time in Days",
+      "y_label_ocr": "Relative Resistance in %\n= as a2 a2 2 NNN ND\noS nN 4 Q ao =) Nn o~ coz) ao ¢\nSS 5c 56 56 8S 8G oF 8 Ss",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 4.474265466411315,
+        "offset": -3816.174753264781,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.4747511595184737,
+        "offset": 401.71856271822367,
+        "ticks": 8
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

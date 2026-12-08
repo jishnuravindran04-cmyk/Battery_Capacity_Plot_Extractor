@@ -1,0 +1,45 @@
+{
+  "page": 65,
+  "image_index": 53,
+  "image": "p65_image53.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        547,
+        112
+      ],
+      "x_label_ocr": "Ove - Ie",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        271,
+        117,
+        487,
+        222
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "A,\non™",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

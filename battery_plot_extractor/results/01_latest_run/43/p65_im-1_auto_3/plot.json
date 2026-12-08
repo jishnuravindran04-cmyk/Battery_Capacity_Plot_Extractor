@@ -1,0 +1,112 @@
+{
+  "id": "auto_3",
+  "box": [
+    844,
+    527,
+    1060,
+    1069
+  ],
+  "x_label_ocr": "0 1000 2000\null Cycle Equivalents in:",
+  "y_label_ocr": "Relative Capacity in %\n3 @ 2 2 8 §",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 12.047609831623765,
+    "offset": -10178.173988774914,
+    "ticks": 3
+  },
+  "y_fit": {
+    "slope": -0.04579651585957332,
+    "offset": 129.04774537613355,
+    "ticks": 5
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      844,
+      -9.991290884456248
+    ],
+    [
+      1060,
+      2592.292432746277
+    ]
+  ],
+  "y_calibration": [
+    [
+      527,
+      104.91298151813841
+    ],
+    [
+      1069,
+      80.09126992224967
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        175,
+        121,
+        103
+      ],
+      "segments": 1,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 24,
+      "steep_points": 26,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        0,
+        84,
+        159
+      ],
+      "segments": 5,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "purple",
+      "rgb": [
+        129,
+        77,
+        116
+      ],
+      "segments": 21,
+      "steep_points": 279,
+      "identity": "colour family only"
+    },
+    {
+      "group": "pink",
+      "rgb": [
+        147,
+        96,
+        112
+      ],
+      "segments": 7,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 1080,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 12.047609831623765,
+    "capacity_per_pixel_at_top": 0.045796515859578335
+  }
+}

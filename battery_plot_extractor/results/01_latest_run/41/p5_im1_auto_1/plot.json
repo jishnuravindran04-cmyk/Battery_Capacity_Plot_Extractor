@@ -1,0 +1,68 @@
+{
+  "id": "auto_1",
+  "box": [
+    118,
+    19,
+    863,
+    432
+  ],
+  "x_label_ocr": "0) 2000 4000 6000 800\nEq. full cycles",
+  "y_label_ocr": "»/4 capacity retention (%)\nu © © ¢\n> oO j=) Cc",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 10.737145023511754,
+    "offset": -1271.1123575826239,
+    "ticks": 3
+  },
+  "y_fit": {
+    "slope": -0.07315108883817144,
+    "offset": 101.69673602731262,
+    "ticks": 4
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      118,
+      -4.129244808236763
+    ],
+    [
+      863,
+      7995.04379770802
+    ]
+  ],
+  "y_calibration": [
+    [
+      19,
+      100.30686533938737
+    ],
+    [
+      432,
+      70.09546564922256
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "segments": 14,
+      "steep_points": 16,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 416,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 10.737145023511754,
+    "capacity_per_pixel_at_top": 0.07315108883817345
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "page": 48,
+  "image_index": -1,
+  "image": "p48_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        336,
+        614,
+        950,
+        789
+      ],
+      "x_label_ocr": "0 1 2 3 4 5 6 7 8\nAnode Capacity in mAh",
+      "y_label_ocr": "thode Voltage in\niad ca\n> a a a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.013027063955574809,
+        "offset": -4.376744403654602,
+        "ticks": 8
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        335,
+        878,
+        951,
+        1052
+      ],
+      "x_label_ocr": "“0 1 2 3 4 5 6 7 8\nAnode Capacity in mAh",
+      "y_label_ocr": "node Voltage in\nS\n> a -",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.013027063955574809,
+        "offset": -4.376744403654602,
+        "ticks": 8
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

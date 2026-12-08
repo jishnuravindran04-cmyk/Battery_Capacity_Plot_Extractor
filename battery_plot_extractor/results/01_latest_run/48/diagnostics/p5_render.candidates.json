@@ -1,0 +1,87 @@
+{
+  "page": 5,
+  "image_index": -1,
+  "image": "p5_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        599,
+        555,
+        1192,
+        900
+      ],
+      "x_label_ocr": "“0 100 200 300 400 500 600 700 800 900\nCycles\nhe discharge capacity and the State-of-Health (Sok",
+      "y_label_ocr": "Discharge capacity [Ah]\ny RO RB\nee\nee ee ee es ee",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.5209097786295573,
+        "offset": -912.4606439696064,
+        "ticks": 9
+      },
+      "y_fit": {
+        "slope": -0.003451031678331145,
+        "offset": 22.514294941203573,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          599,
+          -1.4356865705015025
+        ],
+        [
+          1192,
+          900.4638121568261
+        ]
+      ],
+      "y_calibration": [
+        [
+          555,
+          20.59897235972979
+        ],
+        [
+          900,
+          19.40836643070554
+        ]
+      ],
+      "y_unit": "Ah",
+      "secondary_y_axis": {
+        "fit": {
+          "slope": -0.01743015207981296,
+          "offset": 110.68948635448247,
+          "ticks": 6
+        },
+        "primary_hue": 113,
+        "secondary_hue": 0
+      },
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        655,
+        1100,
+        1191,
+        1519
+      ],
+      "x_label_ocr": "a0) 02 04 06 0.8 1\nStoichiometry x in Li,Ni, Mn, ,Co, 0,",
+      "y_label_ocr": "Potential versus Li‘/Li [V]\nwo +\n> ao Rp . t",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0018717783646245273,
+        "offset": -1.2287274622381634,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

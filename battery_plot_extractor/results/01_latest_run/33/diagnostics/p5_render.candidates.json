@@ -1,0 +1,122 @@
+{
+  "page": 5,
+  "image_index": -1,
+  "image": "p5_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        317,
+        235,
+        851,
+        543
+      ],
+      "x_label_ocr": "“0 100 200 300 400 500 600 700\nEFC",
+      "y_label_ocr": "% \\nitial Capacity\n> eB h6GhlUD CE",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.331400192842969,
+        "offset": -429.75608126641663,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        979,
+        235,
+        1512,
+        543
+      ],
+      "x_label_ocr": "0 500 1000 = 1500-2000\nEFC",
+      "y_label_ocr": "% \\nitial Capacity\n> eB h6GhlUD CE",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 3.77924846944722,
+        "offset": -3713.4786910945745,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1008,
+        747,
+        1629,
+        889
+      ],
+      "x_label_ocr": "2.8 3 3.2 3.4 3.6 3.8 4 4.2\nVoltage (V)\n1. Experimental incremental capacity plots of NMC cells cycled ai",
+      "y_label_ocr": "ao a",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.002257324840764334,
+        "offset": 0.5248458598726072,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1009,
+        945,
+        1629,
+        1088
+      ],
+      "x_label_ocr": "2.8 3 3.2 3.4 3.6 3.8 4 4.2\nVoltage (V)\n1. Experimental incremental capacity plots of NMC cells cycled a",
+      "y_label_ocr": "Incremental\nCapacity (Ah/V\nao ao",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.002257324840764334,
+        "offset": 0.5248458598726072,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1008,
+        1145,
+        1629,
+        1287
+      ],
+      "x_label_ocr": "2.8 3 3.2 3.4 3.6 3.8 4 4.2\nVoltage (V)\n1. Experimental incremental capacity plots of NMC cells cycled ai",
+      "y_label_ocr": "ah o a",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.002257324840764334,
+        "offset": 0.5248458598726072,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

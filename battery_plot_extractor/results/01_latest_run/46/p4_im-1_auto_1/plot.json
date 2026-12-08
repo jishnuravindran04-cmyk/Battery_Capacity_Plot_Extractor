@@ -1,0 +1,159 @@
+{
+  "id": "auto_1",
+  "box": [
+    339,
+    258,
+    869,
+    589
+  ],
+  "x_label_ocr": "I\n0 100 200 300 400 500\ntldays",
+  "y_label_ocr": "Cact! Cgot",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 0.9435192032674072,
+    "offset": -320.5932381759647,
+    "ticks": 6
+  },
+  "y_fit": {
+    "slope": -0.0009046194277680053,
+    "offset": 1.2342649061127082,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      339,
+      -0.7402282683136718
+    ],
+    [
+      869,
+      499.3249494634122
+    ]
+  ],
+  "y_calibration": [
+    [
+      258,
+      1.0008730937485628
+    ],
+    [
+      589,
+      0.7014440631573531
+    ]
+  ],
+  "y_unit": "fraction of baseline capacity",
+  "exclude": [],
+  "legend_exclude": [
+    [
+      339,
+      411,
+      489,
+      430
+    ],
+    [
+      339,
+      433,
+      472,
+      452
+    ],
+    [
+      339,
+      455,
+      489,
+      474
+    ],
+    [
+      339,
+      477,
+      472,
+      496
+    ],
+    [
+      339,
+      498,
+      489,
+      517
+    ],
+    [
+      339,
+      520,
+      472,
+      539
+    ],
+    [
+      339,
+      542,
+      489,
+      561
+    ],
+    [
+      339,
+      565,
+      472,
+      584
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "measured_01",
+      "rgb": [
+        79,
+        129,
+        189
+      ],
+      "segments": 1,
+      "points": 18,
+      "label_ocr": "25°C, each cell",
+      "identity": "experimental marker matched to legend",
+      "marker": "isolated swatch"
+    },
+    {
+      "group": "measured_02",
+      "rgb": [
+        165,
+        0,
+        33
+      ],
+      "segments": 1,
+      "points": 20,
+      "label_ocr": "40°C, each cell",
+      "identity": "experimental marker matched to legend",
+      "marker": "isolated swatch"
+    },
+    {
+      "group": "measured_03",
+      "rgb": [
+        123,
+        150,
+        66
+      ],
+      "segments": 1,
+      "points": 6,
+      "label_ocr": "50°C, each cell",
+      "identity": "experimental marker matched to legend",
+      "marker": "isolated swatch"
+    },
+    {
+      "group": "measured_04",
+      "rgb": [
+        96,
+        74,
+        123
+      ],
+      "segments": 1,
+      "points": 21,
+      "label_ocr": "60°C, each cell",
+      "identity": "experimental marker matched to legend",
+      "marker": "isolated swatch"
+    }
+  ],
+  "points": 65,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 0.9435192032674073,
+    "capacity_per_pixel_at_top": 0.0009046194277679831
+  }
+}

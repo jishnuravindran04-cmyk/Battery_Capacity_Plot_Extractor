@@ -1,0 +1,26 @@
+{
+  "page": 8,
+  "image_index": 7,
+  "image": "p8_image7.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        335,
+        329
+      ],
+      "x_label_ocr": "id 2 bcos\ni",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "page": 4,
+  "image_index": -1,
+  "image": "p4_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        339,
+        258,
+        869,
+        589
+      ],
+      "x_label_ocr": "I\n0 100 200 300 400 500\ntldays",
+      "y_label_ocr": "Cact! Cgot",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.9435192032674072,
+        "offset": -320.5932381759647,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0009046194277680053,
+        "offset": 1.2342649061127082,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          339,
+          -0.7402282683136718
+        ],
+        [
+          869,
+          499.3249494634122
+        ]
+      ],
+      "y_calibration": [
+        [
+          258,
+          1.0008730937485628
+        ],
+        [
+          589,
+          0.7014440631573531
+        ]
+      ],
+      "y_unit": "fraction of baseline capacity",
+      "exclude": []
+    }
+  ]
+}

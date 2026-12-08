@@ -1,0 +1,54 @@
+{
+  "page": 4,
+  "image_index": 0,
+  "image": "p4_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        140,
+        14,
+        995,
+        515
+      ],
+      "x_label_ocr": "0 1000 2000 3000 4000\nEnijivalant Fiill Cycle (FEC)",
+      "y_label_ocr": "% Initial Capacity .",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.270081248821784,
+        "offset": -748.3463297425257,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.039840637450199085,
+        "offset": 100.59760956175296,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          140,
+          -10.534954907475935
+        ],
+        [
+          995,
+          4495.384512835149
+        ]
+      ],
+      "y_calibration": [
+        [
+          14,
+          100.03984063745017
+        ],
+        [
+          515,
+          80.07968127490044
+        ]
+      ],
+      "exclude": []
+    }
+  ]
+}

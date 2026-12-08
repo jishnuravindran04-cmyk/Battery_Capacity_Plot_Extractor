@@ -1,0 +1,56 @@
+Traceback (most recent call last):
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/PIL/ImageFile.py", line 669, in _save
+    fh = fp.fileno()
+         ^^^^^^^^^
+AttributeError: '_idat' object has no attribute 'fileno'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/extract.py", line 243, in run
+    candidates=discover(im)
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/extract.py", line 88, in discover
+    ylabel=ocr(strip,6)
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/extract.py", line 27, in ocr
+    return pytesseract.image_to_string(im, config=f'--psm {psm}')
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/pytesseract/pytesseract.py", line 486, in image_to_string
+    return {
+           ~
+    ...<2 lines>...
+        Output.STRING: lambda: run_and_get_output(*args),
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    }[output_type]()
+    ~~~~~~~~~~~~~~^^
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/pytesseract/pytesseract.py", line 489, in <lambda>
+    Output.STRING: lambda: run_and_get_output(*args),
+                           ~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/pytesseract/pytesseract.py", line 341, in run_and_get_output
+    with save(image) as (temp_name, input_filename):
+         ~~~~^^^^^^^
+  File "/usr/lib/python3.14/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/pytesseract/pytesseract.py", line 216, in save
+    image.save(input_file_name, format=image.format)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/PIL/Image.py", line 2712, in save
+    save_handler(self, fp, filename)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/PIL/PngImagePlugin.py", line 1560, in _save
+    ImageFile._save(
+    ~~~~~~~~~~~~~~~^
+        single_im,
+        ^^^^^^^^^^
+        cast("IO[bytes]", _idat(fp, chunk)),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [ImageFile._Tile("zip", (0, 0, *single_im.size), 0, rawmode)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/PIL/ImageFile.py", line 673, in _save
+    _encode_tile(im, fp, tile, bufsize, None, exc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jishnuravindran04/Jishnu/Battery_Capacity_Plot_Extractor/battery_plot_extractor/.venv/lib/python3.14/site-packages/PIL/ImageFile.py", line 691, in _encode_tile
+    encoder.setimage(im.im, extents)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+ValueError: cannot write empty image

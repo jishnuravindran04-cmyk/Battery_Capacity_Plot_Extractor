@@ -1,0 +1,77 @@
+{
+  "page": 20,
+  "image_index": 69,
+  "image": "p20_image69.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        16,
+        14,
+        644,
+        196
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "> >",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          423,
+          63,
+          566,
+          196
+        ],
+        [
+          288,
+          70,
+          423,
+          196
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        488,
+        73,
+        558,
+        185
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        353,
+        80,
+        415,
+        148
+      ],
+      "x_label_ocr": "|",
+      "y_label_ocr": "T",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

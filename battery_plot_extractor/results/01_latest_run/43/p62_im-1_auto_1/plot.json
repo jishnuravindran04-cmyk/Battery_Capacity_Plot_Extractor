@@ -1,0 +1,115 @@
+{
+  "id": "auto_1",
+  "box": [
+    227,
+    310,
+    595,
+    757
+  ],
+  "x_label_ocr": "0 500 1000 1500\nFull Cycle Equivalents in #\nme fin Fan tin Lfk nied the malin mx.",
+  "y_label_ocr": "Relative Capacity in %\n3 3\n> gs ¢g g g 8 8",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 4.618929432429931,
+    "offset": -1050.0348464268159,
+    "ticks": 3
+  },
+  "y_fit": {
+    "slope": -0.029045549387226286,
+    "offset": 112.01031960649911,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      227,
+      -1.537865265221626
+    ],
+    [
+      595,
+      1698.2281658689926
+    ]
+  ],
+  "y_calibration": [
+    [
+      310,
+      103.00619929645896
+    ],
+    [
+      757,
+      90.02283872036881
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [
+    [
+      244,
+      681,
+      394,
+      703
+    ],
+    [
+      244,
+      701,
+      394,
+      723
+    ],
+    [
+      244,
+      722,
+      394,
+      744
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "legend_01",
+      "rgb": [
+        140,
+        191,
+        95
+      ],
+      "segments": 1,
+      "points": 14,
+      "label_ocr": "-65% mid. SOC",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    },
+    {
+      "group": "legend_02",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 1,
+      "points": 6,
+      "label_ocr": "~50% mid. SOC",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    },
+    {
+      "group": "legend_03",
+      "rgb": [
+        182,
+        82,
+        85
+      ],
+      "segments": 1,
+      "points": 13,
+      "label_ocr": "-35% mid. SOC",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    }
+  ],
+  "points": 33,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 4.61892943242993,
+    "capacity_per_pixel_at_top": 0.02904554938722015
+  }
+}

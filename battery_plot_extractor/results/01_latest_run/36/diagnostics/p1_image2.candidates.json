@@ -1,0 +1,102 @@
+{
+  "page": 1,
+  "image_index": 2,
+  "image": "p1_image2.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        464,
+        65,
+        740,
+        165
+      ],
+      "x_label_ocr": "redox shuttle\nx 4\nElectrolyte ©",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        749,
+        66,
+        1379,
+        170
+      ],
+      "x_label_ocr": "Pa XV MF\n\nVe J Sw ‘\n\nae Electrolyt petal pressulc Increase in\nectrolyte pS Ee ees AIRAClalaetranlutos",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        811,
+        184,
+        1382,
+        404
+      ],
+      "x_label_ocr": ") electrodes contact\n: (Ro a Rp ay) r (Ro V)\n[\\) “= —",
+      "y_label_ocr": "= Bese\nO40 70\na°-3 2\nOo. Ss y\nS —\n< nN",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        471,
+        202,
+        848,
+        404
+      ],
+      "x_label_ocr": "Burst pouch Ant (LAM,,)\n(RAAvaReEly)",
+      "y_label_ocr": "g<\nfe}\nQa\noO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        471,
+        296,
+        1369,
+        662
+      ],
+      "x_label_ocr": "El€CLPOCTIEHNCaNY ODSEIMVADIE Precedailg Cell failure",
+      "y_label_ocr": "g<\nfe}\nQa\noO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

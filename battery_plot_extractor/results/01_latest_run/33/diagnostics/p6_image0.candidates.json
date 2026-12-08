@@ -1,0 +1,57 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        55,
+        50,
+        583,
+        721
+      ],
+      "x_label_ocr": "mm mala aa 5 eS\n28 3 3.2 3.4 3.6 3.8 4 42\nVoltage (V)",
+      "y_label_ocr": "IC (%QIV) o IC (%Q/V) G) IC (%QIV)\nss 8 s8~— 388s 87 388s 6\n, 8s 8s 8 we 8 8&8 &§ 8 we 8 8 8&8 8",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.002617130468053899,
+        "offset": 2.6534360672528186,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": 1.2136803396411033,
+        "offset": -432.4132089666088,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        665,
+        50,
+        1199,
+        478
+      ],
+      "x_label_ocr": "28 3 3.2 3.4 3.6 3.8 4 4.2\nVoltage (V)",
+      "y_label_ocr": "=\nIC (%Q/V) a: IC (%QIV)\ns83 88S a8 86868\n,s 88s >. 3888",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0026177831077608357,
+        "offset": 1.058917252013019,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

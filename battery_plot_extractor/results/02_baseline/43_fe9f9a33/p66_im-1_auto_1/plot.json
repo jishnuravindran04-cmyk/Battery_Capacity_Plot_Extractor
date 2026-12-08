@@ -1,0 +1,75 @@
+{
+  "id": "auto_1",
+  "box": [
+    247,
+    434,
+    1049,
+    630
+  ],
+  "x_label_ocr": "I\n0 100 200 300 400 500 600 700 800 900 1000\nAgeing Time in days",
+  "y_label_ocr": "‘elative Capacity in 9\n9 8 8",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 1.2495014626128893,
+    "offset": -310.3016985044589,
+    "ticks": 11
+  },
+  "y_fit": {
+    "slope": -0.030634133261831276,
+    "offset": 117.33456227376323,
+    "ticks": 3
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      247,
+      -1.6748372390752593
+    ],
+    [
+      1049,
+      1000.4253357764619
+    ]
+  ],
+  "y_calibration": [
+    [
+      434,
+      104.03934843812846
+    ],
+    [
+      630,
+      98.03505831880952
+    ]
+  ],
+  "exclude": [],
+  "extracted_groups": [
+    {
+      "group": "orange",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 23,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 30,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 2021,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.2495014626128893,
+    "capacity_per_pixel_at_top": 0.0306341332618274
+  }
+}

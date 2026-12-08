@@ -1,0 +1,256 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        414,
+        115,
+        941,
+        539
+      ],
+      "x_label_ocr": "CAL 1C 20 3C 4C\n>.",
+      "y_label_ocr": "“Bl ! i IL 1\n% graphite peak in C1s\n> by & OD m SF RB",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.035341697861214064,
+        "offset": 19.104106393784924,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        89,
+        603,
+        318,
+        770
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        418,
+        607,
+        939,
+        1666
+      ],
+      "x_label_ocr": "CAL 1C 20 3C 4C\n)",
+      "y_label_ocr": "om) 2 t } 4 = 1 L u 1\n% O(NMC) in O1s a % LiF peak\n> Nh OeSHR EDS SB oN BR DOHOSHRES SE",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        89,
+        688,
+        318,
+        866
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        89,
+        770,
+        318,
+        958
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        89,
+        866,
+        318,
+        1052
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        93,
+        1450,
+        323,
+        1639
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        93,
+        1739,
+        323,
+        1912
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        93,
+        1829,
+        323,
+        2004
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        93,
+        1912,
+        323,
+        2097
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_11",
+      "box": [
+        93,
+        2004,
+        323,
+        2194
+      ],
+      "x_label_ocr": "692 690 688 686 684 682\nBinding energy (eV)",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.04407682913289566,
+        "offset": 696.167980459642,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "page": 120,
+  "image_index": -1,
+  "image": "p120_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        227,
+        634,
+        599,
+        824
+      ],
+      "x_label_ocr": "PO\n0 500 1000 1500 2000\nFull Cycle Equivalents in #",
+      "y_label_ocr": "rized Capacity loss\n= Nn ¢\n> o is} ¢",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.917010600201946,
+        "offset": -1344.911300860031,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.1587301587301585,
+        "offset": 130.87301587301567,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          227,
+          -1.7498946141890883
+        ],
+        [
+          599,
+          2199.378048660935
+        ]
+      ],
+      "y_calibration": [
+        [
+          634,
+          30.238095238095184
+        ],
+        [
+          824,
+          0.07936507936506132
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        718,
+        634,
+        1090,
+        824
+      ],
+      "x_label_ocr": "i\n“0 500 1000 1500 2000\nFull Cycle Equivalents in #",
+      "y_label_ocr": "rized Capacity loss\n= Nn ¢\n> o is} ¢",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.931131333399934,
+        "offset": -4266.2515109258,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.1587301587301585,
+        "offset": 130.87301587301567,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          718,
+          -7.699213544647137
+        ],
+        [
+          1090,
+          2198.681642480128
+        ]
+      ],
+      "y_calibration": [
+        [
+          634,
+          30.238095238095184
+        ],
+        [
+          824,
+          0.07936507936506132
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        227,
+        907,
+        599,
+        1098
+      ],
+      "x_label_ocr": "PO\n0 500 1000 1500 2000\nFull Cycle Equivalents in #",
+      "y_label_ocr": "SEI increase in %\n= yy w ¢\n> i=} i=} oOo c",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.917010600201946,
+        "offset": -1344.911300860031,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.21008032483008274,
+        "offset": 230.8787183334811,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        718,
+        907,
+        1090,
+        1098
+      ],
+      "x_label_ocr": "i\n“0 500 1000 1500 2000\nFull Cycle Equivalents in #",
+      "y_label_ocr": "SEI increase in %\n= yy w ¢\n> i=} i=} oOo c",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.931131333399934,
+        "offset": -4266.2515109258,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.21008032483008274,
+        "offset": 230.8787183334811,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        227,
+        1181,
+        599,
+        1372
+      ],
+      "x_label_ocr": "PO\n0 500 1000 1500 2000\nFull Cycle Equivalents in #",
+      "y_label_ocr": "NMC @ Anode in %\n> S = @ A",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.917010600201946,
+        "offset": -1344.911300860031,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        718,
+        1181,
+        1090,
+        1372
+      ],
+      "x_label_ocr": "i\n“0 500 1000 1500 2000\nFull Cycle Equivalents in #",
+      "y_label_ocr": "NMC @ Anode in %\n> S = @ A",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.931131333399934,
+        "offset": -4266.2515109258,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

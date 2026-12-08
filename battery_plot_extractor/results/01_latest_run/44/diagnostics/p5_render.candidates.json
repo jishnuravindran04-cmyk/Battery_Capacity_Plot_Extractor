@@ -1,0 +1,118 @@
+{
+  "page": 5,
+  "image_index": -1,
+  "image": "p5_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        959,
+        172,
+        1275,
+        1147
+      ],
+      "x_label_ocr": "3. 4. SEM images of negative (ad) an\ned (CAL), showing the Al2O3 coating\nCAL. 1C and 2C (image from 1C elec",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1286,
+        172,
+        1620,
+        1147
+      ],
+      "x_label_ocr": "and positive (e-h) electrodes. a) Calen:\ning; b) Grain with surface structure fo\nlectrode): c) Li-plated surface structure",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        328,
+        184,
+        702,
+        414
+      ],
+      "x_label_ocr": "~ cal 2 3 4\nCrate\nacterization in terms of changes in the sir",
+      "y_label_ocr": "Loading increase/% §\n> wis a 2",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.010869137163785281,
+        "offset": -3.088528334580387,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        328,
+        545,
+        702,
+        791
+      ],
+      "x_label_ocr": "~ cal 2 3 4\nCrate\nacterization in terms of changes in the sir",
+      "y_label_ocr": "Thickness increase /% &\n= = WN\n>unNoacb=A”’R eé",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.010869137163785281,
+        "offset": -3.088528334580387,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.12195121951219516,
+        "offset": 96.40243902439026,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        328,
+        906,
+        702,
+        1193
+      ],
+      "x_label_ocr": "~ cal 2 3 4\nCrate\nacterization in terms of changes in the sir",
+      "y_label_ocr": "BET /m? g™ 2\n> = N w",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.010869137163785281,
+        "offset": -3.088528334580387,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

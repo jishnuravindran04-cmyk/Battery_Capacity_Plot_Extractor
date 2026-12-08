@@ -1,0 +1,76 @@
+{
+  "page": 106,
+  "image_index": -1,
+  "image": "p106_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        276,
+        206,
+        596,
+        465
+      ],
+      "x_label_ocr": "0 1 2 3 4 5\nCathode Capacity in mAh",
+      "y_label_ocr": "Cathode Voltage in V\n) }\nJ wo ou oS C",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        695,
+        206,
+        1016,
+        466
+      ],
+      "x_label_ocr": "oO 1 2 3 4 «5\nCathode Capacity in mAh",
+      "y_label_ocr": "Cathode Voltage in V\nJ }\nn wo ou oS C",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0076754109122124815,
+        "offset": 6.0811304399054,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        215,
+        1179,
+        550,
+        1432
+      ],
+      "x_label_ocr": "a) 5 10 15 20\nCapacity in Ah",
+      "y_label_ocr": "Voltage in V\n> nN > Q o . i",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.06281268248031187,
+        "offset": -13.535856888089258,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.004741060601579373,
+        "offset": 9.79556948921949,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

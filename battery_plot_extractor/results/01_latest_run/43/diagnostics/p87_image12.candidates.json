@@ -1,0 +1,26 @@
+{
+  "page": 87,
+  "image_index": 12,
+  "image": "p87_image12.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        191,
+        525
+      ],
+      "x_label_ocr": "SO",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

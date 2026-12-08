@@ -1,0 +1,95 @@
+{
+  "page": 14,
+  "image_index": -1,
+  "image": "p14_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        232,
+        685,
+        802,
+        1079
+      ],
+      "x_label_ocr": "© Uneycled = 5% 85\nSemi-quantitative EDS measurements of a) carbon peak intens\nnents associated with SEI formation from NCA NEs from",
+      "y_label_ocr": "Element Signal (Counts) s\n8 $ 3 8 8 8\n> s 8 8 s 8 €",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -30.50097350601716,
+        "offset": 32941.07796686759,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        227,
+        1311,
+        1610,
+        1639
+      ],
+      "x_label_ocr": "10 20 30 40 50 60 70 80 90\nDegrees (26)",
+      "y_label_ocr": "Intensity (Counts)\n° > nN\n> ow = DH YB B&",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.05779045189143614,
+        "offset": -3.1519909383131415,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        227,
+        1765,
+        824,
+        2091
+      ],
+      "x_label_ocr": ": 36 «(388i (tits\nDegrees (26)",
+      "y_label_ocr": "Intensity (Counts)\n° = N\n> a _ a po cs,",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.020837475726229966,
+        "offset": 29.458643132134355,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1013,
+        1765,
+        1610,
+        2091
+      ],
+      "x_label_ocr": "/— -Unoycled = 35° 25°C 15°C",
+      "y_label_ocr": "Intensity (Counts)\n° = N\n> a _ a po cs,",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

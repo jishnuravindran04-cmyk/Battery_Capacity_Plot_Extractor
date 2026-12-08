@@ -1,0 +1,90 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        2,
+        3,
+        579,
+        1527
+      ],
+      "x_label_ocr": "| gh Se iy ; BEN:\nSd tee = € stay:",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        615,
+        33,
+        1205,
+        1559
+      ],
+      "x_label_ocr": "Oe a Cae a 2",
+      "y_label_ocr": "EAC no 5 SY oo BR we De Ss 2 Ly >\ntego pe Ne,” es vO SAAR yy Ss A Pe Sg A Dystg Sey a\n_ : oe : O Bec See Kaige\n\npe = Ae . tr Bw.",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          752,
+          212,
+          1201,
+          383
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        817,
+        222,
+        1193,
+        318
+      ],
+      "x_label_ocr": "ee OI YS ss. |\nee 3 um\n\\? a v S",
+      "y_label_ocr": "®",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        593,
+        1438,
+        1189,
+        1629
+      ],
+      "x_label_ocr": "— . Oa |i <=. aes ef Be .” gr",
+      "y_label_ocr": "SP)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

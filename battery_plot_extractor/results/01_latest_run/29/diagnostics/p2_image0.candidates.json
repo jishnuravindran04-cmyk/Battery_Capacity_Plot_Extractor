@@ -1,0 +1,26 @@
+{
+  "page": 2,
+  "image_index": 0,
+  "image": "p2_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        99,
+        19,
+        897,
+        647
+      ],
+      "x_label_ocr": "0.75 1.00 1.25 1.50 1.75 2.00.\n1;CCQl rancrantratinn /M\\",
+      "y_label_ocr": "Viscosity (mPa-s)\n> N i) - oa C",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

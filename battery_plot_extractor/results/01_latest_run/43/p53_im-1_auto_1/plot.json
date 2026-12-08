@@ -1,0 +1,96 @@
+{
+  "id": "auto_1",
+  "box": [
+    277,
+    203,
+    1023,
+    505
+  ],
+  "x_label_ocr": "0 100 200 300 400 500 600 700 800 900 1000\nAgeing Time in d",
+  "y_label_ocr": "Relative Capacity in %\n> © © S S Ss &\nJ ao oOo o = ny G",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 1.343180545729301,
+    "offset": -373.25051570755403,
+    "ticks": 11
+  },
+  "y_fit": {
+    "slope": -0.019858036166976508,
+    "offset": 107.03967382119313,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      277,
+      -1.189504540537655
+    ],
+    [
+      1023,
+      1000.8231825735206
+    ]
+  ],
+  "y_calibration": [
+    [
+      203,
+      103.0084924792969
+    ],
+    [
+      505,
+      97.01136555687
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [
+    [
+      881,
+      218,
+      1008,
+      243
+    ],
+    [
+      881,
+      240,
+      1008,
+      265
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "legend_01",
+      "rgb": [
+        140,
+        191,
+        95
+      ],
+      "segments": 1,
+      "points": 20,
+      "label_ocr": "-65 % SOC",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    },
+    {
+      "group": "legend_02",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 1,
+      "points": 24,
+      "label_ocr": "-50 % SOC",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    }
+  ],
+  "points": 44,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.3431805457293007,
+    "capacity_per_pixel_at_top": 0.019858036166979787
+  }
+}

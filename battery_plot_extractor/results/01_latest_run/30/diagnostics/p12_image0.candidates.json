@@ -1,0 +1,30 @@
+{
+  "page": 12,
+  "image_index": 0,
+  "image": "p12_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        154,
+        2,
+        990,
+        683
+      ],
+      "x_label_ocr": "a s,s a SS\n0 500 1000 1500\nee i",
+      "y_label_ocr": "Le ee a a\n> nN wo &\n(=) So (=) o\n> o o o o\n- . ‘a 1 = 1 ‘z ny 7",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 2.030456155202434,
+        "offset": -417.59680569049834,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

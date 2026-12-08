@@ -1,0 +1,122 @@
+{
+  "id": "auto_1",
+  "box": [
+    289,
+    586,
+    1020,
+    1013
+  ],
+  "x_label_ocr": "I\n0 100 200 300 400 500 600 700 800 900\nAgeing Time in d",
+  "y_label_ocr": "Relative Capacity in %\ns gs gg g gg 8 8",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 1.232491883160598,
+    "offset": -356.85081131108564,
+    "ticks": 10
+  },
+  "y_fit": {
+    "slope": -0.030467791665285335,
+    "offset": 120.88565460995262,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      289,
+      -0.6606570776727949
+    ],
+    [
+      1020,
+      900.2909095127243
+    ]
+  ],
+  "y_calibration": [
+    [
+      586,
+      103.03152869409541
+    ],
+    [
+      1013,
+      90.02178165301858
+    ]
+  ],
+  "exclude": [
+    [
+      289,
+      856,
+      448,
+      1013
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        198,
+        120,
+        93
+      ],
+      "segments": 10,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 5,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        140,
+        191,
+        95
+      ],
+      "segments": 7,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        64,
+        127,
+        143
+      ],
+      "segments": 20,
+      "identity": "colour family only"
+    },
+    {
+      "group": "purple",
+      "rgb": [
+        129,
+        77,
+        116
+      ],
+      "segments": 6,
+      "identity": "colour family only"
+    },
+    {
+      "group": "pink",
+      "rgb": [
+        182,
+        82,
+        85
+      ],
+      "segments": 9,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 2719,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.232491883160598,
+    "capacity_per_pixel_at_top": 0.03046779166528779
+  }
+}

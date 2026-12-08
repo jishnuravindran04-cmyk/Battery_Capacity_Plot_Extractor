@@ -1,0 +1,53 @@
+{
+  "page": 20,
+  "image_index": -1,
+  "image": "p20_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        316,
+        208,
+        981,
+        559
+      ],
+      "x_label_ocr": "0 0.2 0.4 0.6 0.8 1\nCharge of LC, in x",
+      "y_label_ocr": "Anode potential in V\nad S S o o ¢\nfo) > => nN nN ¢\n> a oO a oOo a c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0015349161449052164,
+        "offset": -0.48528825535040654,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0008534474685498057,
+        "offset": 0.4783294544470767,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        392,
+        889,
+        758,
+        1131
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "2- Ow, (Yn,",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

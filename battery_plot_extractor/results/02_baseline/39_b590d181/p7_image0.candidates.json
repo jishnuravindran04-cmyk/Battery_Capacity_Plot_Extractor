@@ -1,0 +1,45 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        170,
+        169,
+        412,
+        264
+      ],
+      "x_label_ocr": "=@- 100% DOD, 0.33C/1¢\nh- 080% DOD, 0.33C/1¢\nBahan tatints",
+      "y_label_ocr": ">»",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        169,
+        287,
+        443,
+        379
+      ],
+      "x_label_ocr": "—_ oe",
+      "y_label_ocr": "_/ mo\nwo",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "page": 98,
+  "image_index": -1,
+  "image": "p98_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        546,
+        250,
+        782,
+        614
+      ],
+      "x_label_ocr": "0 50 100\nLength in mm",
+      "y_label_ocr": "Length in mm\nRr & @ 2@ 8 8S BBB\n8 & 8 8s 8 & BB",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.5185782797723099,
+        "offset": 319.6179014835731,
+        "ticks": 9
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

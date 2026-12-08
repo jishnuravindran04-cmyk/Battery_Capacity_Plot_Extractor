@@ -1,0 +1,124 @@
+{
+  "page": 53,
+  "image_index": -1,
+  "image": "p53_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        277,
+        203,
+        1023,
+        505
+      ],
+      "x_label_ocr": "0 100 200 300 400 500 600 700 800 900 1000\nAgeing Time in d",
+      "y_label_ocr": "Relative Capacity in %\n> © © S S Ss &\nJ ao oOo o = ny G",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.343180545729301,
+        "offset": -373.25051570755403,
+        "ticks": 11
+      },
+      "y_fit": {
+        "slope": -0.019858036166976508,
+        "offset": 107.03967382119313,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          277,
+          -1.189504540537655
+        ],
+        [
+          1023,
+          1000.8231825735206
+        ]
+      ],
+      "y_calibration": [
+        [
+          203,
+          103.0084924792969
+        ],
+        [
+          505,
+          97.01136555687
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        141,
+        843,
+        1120,
+        1045
+      ],
+      "x_label_ocr": "The capacity of a battery cell is important for the drivable range in an electric vehicle",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          329,
+          912,
+          540,
+          1045
+        ],
+        [
+          619,
+          912,
+          830,
+          1045
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        394,
+        922,
+        532,
+        1033
+      ],
+      "x_label_ocr": "1\nittery cell is imp",
+      "y_label_ocr": "i)\nfe\")\ni)\n=",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        684,
+        922,
+        822,
+        1033
+      ],
+      "x_label_ocr": "tt\nhe drivable ran:",
+      "y_label_ocr": "i)\nfe\")\ni)\n=",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

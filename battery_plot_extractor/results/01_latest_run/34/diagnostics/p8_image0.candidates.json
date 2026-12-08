@@ -1,0 +1,216 @@
+{
+  "page": 8,
+  "image_index": 0,
+  "image": "p8_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        735,
+        21,
+        923,
+        98
+      ],
+      "x_label_ocr": "ay) Sac",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        5,
+        32,
+        724,
+        1069
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          5,
+          57,
+          217,
+          695
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        42,
+        67,
+        209,
+        630
+      ],
+      "x_label_ocr": "PR fy",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        724,
+        128,
+        1470,
+        1111
+      ],
+      "x_label_ocr": "EOE EEE EE a",
+      "y_label_ocr": "a , & q ‘ ~ “ ; i } ‘ /\nos Pe. © el Bi i}",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          724,
+          175,
+          1407,
+          326
+        ],
+        [
+          734,
+          230,
+          1385,
+          368
+        ],
+        [
+          745,
+          265,
+          1375,
+          445
+        ],
+        [
+          749,
+          376,
+          1293,
+          548
+        ],
+        [
+          724,
+          594,
+          1460,
+          1111
+        ]
+      ]
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        787,
+        185,
+        1399,
+        261
+      ],
+      "x_label_ocr": "Wee. «aed",
+      "y_label_ocr": "een 4",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        799,
+        240,
+        1377,
+        303
+      ],
+      "x_label_ocr": "AEE rf a = Go RE 7",
+      "y_label_ocr": "“4\n>",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        810,
+        275,
+        1367,
+        380
+      ],
+      "x_label_ocr": "4 5 PSS te ale",
+      "y_label_ocr": "A",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        814,
+        386,
+        1285,
+        483
+      ],
+      "x_label_ocr": "—y Owed\nid\nao — ,",
+      "y_label_ocr": "_",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        765,
+        604,
+        1452,
+        1048
+      ],
+      "x_label_ocr": "| tHmM__Red- carbon signal '",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "page": 4,
+  "image_index": -1,
+  "image": "p4_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        120,
+        956,
+        446,
+        1509
+      ],
+      "x_label_ocr": "Fig. 3. Digital photographs of a NE\nbased and b) 2C based formation pr",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        529,
+        956,
+        848,
+        1509
+      ],
+      "x_label_ocr": "n cells opened directly after a) 0.2C\nl, respectively. After 0.2C formation,\nre",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

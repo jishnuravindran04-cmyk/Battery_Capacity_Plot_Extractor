@@ -1,0 +1,94 @@
+{
+  "id": "auto_1",
+  "box": [
+    54,
+    8,
+    922,
+    372
+  ],
+  "x_label_ocr": "lO ee a NN See ee a eS NSE\n0 100 200 300 400 500 600 700 800 900 1000 1100\nCycle No. /1",
+  "y_label_ocr": "Discharge Capacity / Ah\n2 = = =» SP Pp FD\n> by B® BD &@ O NH BR G",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 1.3852868751776544,
+    "offset": -127.23212110247583,
+    "ticks": 12
+  },
+  "y_fit": {
+    "slope": -0.004392377604599598,
+    "offset": 2.6376630123438494,
+    "ticks": 8
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      54,
+      -52.42662984288249
+    ],
+    [
+      922,
+      1150.0023778113216
+    ]
+  ],
+  "y_calibration": [
+    [
+      8,
+      2.6025239915070526
+    ],
+    [
+      372,
+      1.003698543432799
+    ]
+  ],
+  "y_unit": "Ah",
+  "exclude": [],
+  "legend_exclude": [
+    [
+      779,
+      8,
+      922,
+      62
+    ],
+    [
+      779,
+      46,
+      922,
+      102
+    ]
+  ],
+  "palette_source": "two aligned legend swatches",
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        178,
+        32,
+        34
+      ],
+      "segments": 1,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        43,
+        53,
+        133
+      ],
+      "segments": 3,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 535,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.3852868751776555,
+    "capacity_per_pixel_at_top": 0.004392377604599762
+  }
+}

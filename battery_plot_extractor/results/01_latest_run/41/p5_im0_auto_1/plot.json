@@ -1,0 +1,112 @@
+{
+  "id": "auto_1",
+  "box": [
+    115,
+    20,
+    891,
+    436
+  ],
+  "x_label_ocr": "0 2000 4000 6000 800\nEq. full cycles",
+  "y_label_ocr": "C/4 capacity retention (%)\nJ 0 © <\n> oO oO Cc",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 10.298644789559232,
+    "offset": -1186.3991069558301,
+    "ticks": 4
+  },
+  "y_fit": {
+    "slope": -0.07207199407840906,
+    "offset": 101.57956704859772,
+    "ticks": 3
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      115,
+      -2.0549561565185286
+    ],
+    [
+      891,
+      7989.693400541444
+    ]
+  ],
+  "y_calibration": [
+    [
+      20,
+      100.13812716702954
+    ],
+    [
+      436,
+      70.15617763041138
+    ]
+  ],
+  "exclude": [
+    [
+      498,
+      247,
+      874,
+      436
+    ]
+  ],
+  "legend_exclude": [
+    [
+      465,
+      22,
+      891,
+      62
+    ],
+    [
+      463,
+      59,
+      891,
+      99
+    ],
+    [
+      461,
+      95,
+      891,
+      137
+    ],
+    [
+      460,
+      136,
+      891,
+      179
+    ],
+    [
+      460,
+      174,
+      891,
+      216
+    ],
+    [
+      460,
+      210,
+      891,
+      253
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "green",
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "segments": 11,
+      "steep_points": 29,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 168,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 10.29864478955923,
+    "capacity_per_pixel_at_top": 0.07207199407841358
+  }
+}

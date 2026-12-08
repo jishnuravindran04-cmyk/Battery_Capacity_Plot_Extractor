@@ -1,0 +1,76 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        79,
+        34,
+        653,
+        166
+      ],
+      "x_label_ocr": "28 3 3.2 34 3.6 3.8 4 4.2\nVoltage (V)",
+      "y_label_ocr": "ho a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0024406143513259933,
+        "offset": 2.6059726406242265,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        80,
+        218,
+        653,
+        350
+      ],
+      "x_label_ocr": "2.8 3 3.2 34 3.6 3.8 4 4.2\nVoltage (V)",
+      "y_label_ocr": "Incremental\nCapacity (Ah/V\nnao a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0024406143513259933,
+        "offset": 2.6059726406242265,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        79,
+        402,
+        653,
+        533
+      ],
+      "x_label_ocr": "28 3 3.2 34 3.6 3.8 4 4.2\nVoltage (V)",
+      "y_label_ocr": "a o a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0024406143513259933,
+        "offset": 2.6059726406242265,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

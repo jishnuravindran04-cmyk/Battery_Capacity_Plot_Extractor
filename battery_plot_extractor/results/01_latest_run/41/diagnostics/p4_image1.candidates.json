@@ -1,0 +1,26 @@
+{
+  "page": 4,
+  "image_index": 1,
+  "image": "p4_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        139,
+        26,
+        1005,
+        708
+      ],
+      "x_label_ocr": "i\n1c 3C",
+      "y_label_ocr": "—quivaient Cycles tO 6U /% Capacity retention\n= ND wo eS an fo\n=) S =) ro) ro) ¢\nS S S S S ¢\n\n> ro) S S 3S ro) c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

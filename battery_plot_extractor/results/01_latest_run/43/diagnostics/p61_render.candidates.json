@@ -1,0 +1,127 @@
+{
+  "page": 61,
+  "image_index": -1,
+  "image": "p61_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        223,
+        588,
+        596,
+        1042
+      ],
+      "x_label_ocr": "“0 500 1000 1500\nFull Cycle Equivalents in #\nee",
+      "y_label_ocr": "Relative Capacity in %\n9 © © © © 5 5 5S 5 SF =\nnr f>) N ao o So = nD oO —< C",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.555800776250335,
+        "offset": -1019.7383441376481,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.02205114006805581,
+        "offset": 117.99287488476274,
+        "ticks": 9
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          223,
+          -3.7947710338235083
+        ],
+        [
+          596,
+          1695.5189185075515
+        ]
+      ],
+      "y_calibration": [
+        [
+          588,
+          105.02680452474593
+        ],
+        [
+          1042,
+          95.01558693384858
+        ]
+      ],
+      "exclude": [
+        [
+          223,
+          912,
+          401,
+          1042
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        713,
+        588,
+        1087,
+        1042
+      ],
+      "x_label_ocr": "“0 200 400 600 800\nStorage Time in Days\na ee oe ek ORR 2k ARDS RAR",
+      "y_label_ocr": "Relative Capacity in %\n9 © © © © 5 5 5S 5 SF =\nnr f>) N ao o So = nD oO —< C",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 2.140177626727373,
+        "offset": -1527.015935105327,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.02205114006805581,
+        "offset": 117.99287488476274,
+        "ticks": 9
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          713,
+          -1.0692872487097702
+        ],
+        [
+          1087,
+          799.3571451473279
+        ]
+      ],
+      "y_calibration": [
+        [
+          588,
+          105.02680452474593
+        ],
+        [
+          1042,
+          95.01558693384858
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        237,
+        922,
+        393,
+        1029
+      ],
+      "x_label_ocr": "a\n) 500\nFull Cycle Eq",
+      "y_label_ocr": "© ©\nOo N",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

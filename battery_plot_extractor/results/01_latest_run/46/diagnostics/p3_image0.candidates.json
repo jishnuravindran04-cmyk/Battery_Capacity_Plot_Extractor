@@ -1,0 +1,166 @@
+{
+  "page": 3,
+  "image_index": 0,
+  "image": "p3_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        743,
+        3,
+        1270,
+        60
+      ],
+      "x_label_ocr": "pulse current test",
+      "y_label_ocr": "1",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1483,
+        3,
+        2010,
+        60
+      ],
+      "x_label_ocr": "EIS test",
+      "y_label_ocr": "1",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        3,
+        84,
+        611,
+        181
+      ],
+      "x_label_ocr": "1C discharge to 3.0 V",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        678,
+        101,
+        1334,
+        772
+      ],
+      "x_label_ocr": "pulse current resistances",
+      "y_label_ocr": "—— [>",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          749,
+          437,
+          1206,
+          602
+        ]
+      ]
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1422,
+        101,
+        2070,
+        634
+      ],
+      "x_label_ocr": "pause for tempering to test temperature",
+      "y_label_ocr": "a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        43,
+        395,
+        570,
+        517
+      ],
+      "x_label_ocr": "30 min pause",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        814,
+        447,
+        1198,
+        537
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        1383,
+        683,
+        2109,
+        779
+      ],
+      "x_label_ocr": "continue aging test",
+      "y_label_ocr": "a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

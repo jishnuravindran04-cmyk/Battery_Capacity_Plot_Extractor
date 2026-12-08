@@ -1,0 +1,72 @@
+{
+  "page": 6,
+  "image_index": -1,
+  "image": "p6_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        286,
+        254,
+        857,
+        979
+      ],
+      "x_label_ocr": "ee ee ee ne ee ee\n28 3 3.2 34 36 38 4 42\nVoltage (V)",
+      "y_label_ocr": "Ic(KQV) og IC(%QV) og Ic (%QN)\nses 8 e—-. 8 8 $3 7.88 8 8",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.002420315073938408,
+        "offset": 2.1069212933695107,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        945,
+        254,
+        1514,
+        714
+      ],
+      "x_label_ocr": "ee\n2.8 3 3.2 3.4 3.6 3.8 4 4.2\nVoltage (V)",
+      "y_label_ocr": "s\nIC (%QNV) o IC (%QN)\ns8 88 38 868\n,8 8 88 wo Be 8 8",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0024216009044632615,
+        "offset": 0.5121129038229899,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        226,
+        1220,
+        1492,
+        2159
+      ],
+      "x_label_ocr": "X-Ray Computed Tomography of the midpoint of disassembled 18650 NMC cells one uncycled and others cycled at different temy\n0 SOC by voltage. Red arrows highlight notable features in the uncycled cell and points of deformation in the 15 °C cell’s jelly roll",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

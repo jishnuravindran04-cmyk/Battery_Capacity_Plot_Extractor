@@ -1,0 +1,83 @@
+{
+  "page": 8,
+  "image_index": -1,
+  "image": "p8_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        888,
+        205,
+        1511,
+        1231
+      ],
+      "x_label_ocr": "2d at different temperatures. Note that the color of Al changes betwe\nher colors are the same for each map: C is dark blue, O is light blue,",
+      "y_label_ocr": "Cee aay\n; |\nhs\nyy J\n°\n: i :\n——\nQa",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        236,
+        206,
+        1489,
+        683
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        230,
+        757,
+        850,
+        1231
+      ],
+      "x_label_ocr": "EDS maps of NMC NEs from a) an uncycled cell and b-d) cells cycl\n> uncycled and 25 °C cells and pink in the 15 and 35 °C maps. All o}\n1d] S ic orange",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1015,
+        1382,
+        1635,
+        1854
+      ],
+      "x_label_ocr": "a. Sn a ——<—<—— ——<—_\nUncycied 15°C 25°C 35°C\n, Semi-quantitative EDS measurements of negative electrodes from",
+      "y_label_ocr": "m Intensity (Counts)\n8 88 8 & &",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

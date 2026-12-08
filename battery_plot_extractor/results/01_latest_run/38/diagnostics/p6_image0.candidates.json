@@ -1,0 +1,71 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        3,
+        4,
+        1017,
+        1115
+      ],
+      "x_label_ocr": "Steyr it EE SO ums Ee\n_",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          358,
+          14,
+          995,
+          730
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        423,
+        24,
+        987,
+        665
+      ],
+      "x_label_ocr": "enema",
+      "y_label_ocr": "Sead",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        976,
+        77,
+        1987,
+        1187
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "i is CE ee |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

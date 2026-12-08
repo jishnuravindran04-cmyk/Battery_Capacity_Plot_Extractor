@@ -1,0 +1,56 @@
+{
+  "page": 92,
+  "image_index": -1,
+  "image": "p92_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        234,
+        208,
+        1085,
+        566
+      ],
+      "x_label_ocr": "0 200 400 600 800 1000 1200 1400 1600\nFull Cycle Equivalents in #",
+      "y_label_ocr": "Relative Capacity in %\n> 3 ¢\na [=] is",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.996670370356698,
+        "offset": -467.774759044816,
+        "ticks": 9
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          234,
+          426,
+          425,
+          566
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        248,
+        436,
+        417,
+        551
+      ],
+      "x_label_ocr": "es\n) 200 AC",
+      "y_label_ocr": "Relati",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "auto_2",
+  "box": [
+    718,
+    634,
+    1090,
+    824
+  ],
+  "x_label_ocr": "i\n“0 500 1000 1500 2000\nFull Cycle Equivalents in #",
+  "y_label_ocr": "rized Capacity loss\n= Nn ¢\n> o is} ¢",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 5.931131333399934,
+    "offset": -4266.2515109258,
+    "ticks": 5
+  },
+  "y_fit": {
+    "slope": -0.1587301587301585,
+    "offset": 130.87301587301567,
+    "ticks": 3
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      718,
+      -7.699213544647137
+    ],
+    [
+      1090,
+      2198.681642480128
+    ]
+  ],
+  "y_calibration": [
+    [
+      634,
+      30.238095238095184
+    ],
+    [
+      824,
+      0.07936507936506132
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "purple",
+      "rgb": [
+        129,
+        77,
+        116
+      ],
+      "segments": 3,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 128,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 5.931131333399934,
+    "capacity_per_pixel_at_top": 0.15873015873015817
+  }
+}

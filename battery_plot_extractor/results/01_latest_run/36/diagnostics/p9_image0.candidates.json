@@ -1,0 +1,208 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        209,
+        112,
+        942,
+        974
+      ],
+      "x_label_ocr": "Se. |",
+      "y_label_ocr": "~ Vavalll in oO 4\nrowey o ok 3 wo\n> = a > 2. oO\n> = = 3 a 9 i\na",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1046,
+        113,
+        1795,
+        697
+      ],
+      "x_label_ocr": "\\ d",
+      "y_label_ocr": "SS SS.",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1378,
+          116,
+          1782,
+          396
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1443,
+        126,
+        1774,
+        331
+      ],
+      "x_label_ocr": "~ |",
+      "y_label_ocr": "®",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1234,
+        347,
+        1794,
+        1669
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "Cs Ww\nog a a -O c\n| Dm oO — a |\nFo a | fi",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1046,
+        464,
+        1421,
+        1948
+      ],
+      "x_label_ocr": "ee\n95 1 1.0",
+      "y_label_ocr": "ts i Lt",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        196,
+        728,
+        946,
+        1340
+      ],
+      "x_label_ocr": "rFfr rFrAar ~*~ ]",
+      "y_label_ocr": "Relalive aischarge capacity\n’ ° °o ° >\n) N @ o = -",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0008129902176786813,
+        "offset": 1.6933407508592566,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        197,
+        894,
+        577,
+        1843
+      ],
+      "x_label_ocr": "jay\nA",
+      "y_label_ocr": "w=\" “50% SOC, 10s Relalive aischarge ca\n= = ro) °o °o o\nom i) S fo) N o wo",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        395,
+        1091,
+        944,
+        1688
+      ],
+      "x_label_ocr": "A os!\nf S",
+      "y_label_ocr": "Of A\n\nCH oS - Oo\nOF GF oS\no»®2® & >» D0 ®",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        1046,
+        1100,
+        1660,
+        1830
+      ],
+      "x_label_ocr": "| aw A",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        196,
+        1513,
+        923,
+        1814
+      ],
+      "x_label_ocr": "| a | |\nRiiret nnaricrh",
+      "y_label_ocr": "w=\" “50% SOC\n| ip 3",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

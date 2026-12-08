@@ -1,0 +1,1279 @@
+# Paper 30 — Extraction Evaluation
+
+**Paper:** 30.pdf
+
+**Target figure:** Figure 3(b), PDF page 6.
+
+**Graph type:** C/3 capacity retention (%) versus cycle number for NMC622/Graphite and NMC111/Graphite lithium-ion cells.
+
+**Graph complexity:** High (8/10).
+
+**Overall extraction score:** 69/100.
+
+**Mini-project performance rating:** 7.5/10.
+
+**Status:** Partially successful.
+
+### Extraction Results
+
+The system successfully identified the correct capacity degradation graph from the research paper and generated a CSV containing 605 numerical data points across ten segments. The extracted points were distributed across three colour groups: red (336 points), grayscale (182 points), and blue (87 points).
+
+Both axes were calibrated accurately. The exported CSV contained no missing values or completely duplicated rows and included additional diagnostic information such as pixel coordinates, segment identifiers, ridge ambiguity, and extraction status.
+
+### Numerical Accuracy
+
+The original paper provides mathematical fitting equations for the NMC622/Graphite and NMC111/Graphite degradation curves, allowing quantitative validation of the extracted fitting data.
+
+The two grayscale segments corresponding approximately to the NMC622 fitted curve achieved mean absolute errors of 0.341 and 0.192 percentage points, respectively. All 182 extracted grayscale points were within one percentage point of the published fitting equation.
+
+The primary red segments corresponding approximately to the NMC111 fitted curve achieved mean absolute errors of 0.289, 0.480 and 0.252 percentage points. These results indicate that axis calibration and continuous fitting curve extraction are functioning with substantial numerical accuracy.
+
+### Identified Problems
+
+1. Annotation interference: The system incorrectly identified three blue annotation arrows as genuine data curves, resulting in 87 invalid numerical points.
+
+2. Legend interference: The red line sample inside the legend was incorrectly extracted as a separate curve containing 27 points with a constant capacity retention value of approximately 53.08%.
+
+3. Experimental marker extraction: The system primarily recovered the mathematical fitting curves rather than the actual experimental measurements represented by black square and red circular markers.
+
+4. Missing final-stage degradation: The rapid capacity degradation observed in the experimental measurements was not recovered reliably. For example, the NMC622 experimental capacity retention reaches approximately 70% at 1500 cycles, whereas its fitted equation predicts approximately 84.50%. This difference is scientifically significant.
+
+5. Curve fragmentation: Some valid fitted curves were divided into multiple segments, with incomplete coverage caused potentially by overlapping curves, marker interference and curve-linking limitations.
+
+6. Invalid cycle values: Four extracted points contained negative cycle numbers, indicating the need for context-aware physical range validation.
+
+7. Series identification: The CSV classified extracted points using generic colour-based labels rather than distinguishing battery chemistry, experimental measurements and mathematical fitting curves.
+
+8. Uncertainty: All 605 points were marked as needing review, with 125 points containing ambiguous curve links.
+
+At least 114 points, representing 18.84% of the CSV, were identified as unrelated annotation or legend data.
+
+### Recommended Improvements
+
+- Implement annotation and arrow detection.
+- Detect and mask legends positioned inside plotting regions.
+- Introduce marker-based extraction for circular and square experimental data points.
+- Distinguish experimental series from mathematical fitting curves.
+- Improve handling of overlapping, dashed and fragmented curves.
+- Recover accelerated degradation regions without incorrectly following the smooth mathematical fit.
+- Extract meaningful series names from graph legends.
+- Apply physically appropriate numerical range validation.
+
+### Final Conclusion
+
+Paper 30 demonstrates that the system is capable of automatically identifying the correct graph, calibrating its axes, and extracting continuous mathematical fitting curves with good numerical accuracy. The quantitative comparison with the published fitting equations provides strong evidence that the basic coordinate conversion and curve-tracing methods are effective.
+
+However, the extraction is only partially successful because unrelated graphical elements were included and important experimental measurements were not reliably recovered. The primary remaining challenges are annotation rejection, legend masking, experimental marker detection and graphical series classification.
+
+From an MSc mini-project perspective, this is a satisfactory demonstration of automated graph digitization, particularly considering the complexity of the selected figure. Nevertheless, additional improvements are required before the resulting CSV can be considered a complete and scientifically reliable representation of the original experimental data.
+
+
+# Paper 32 — Extraction Evaluation
+
+**Paper:** 32.pdf
+
+**Paper title:** Measurement of gas pressure inside large-format prismatic lithium-ion cells during operation and cycle aging.
+
+**Target figure:** Figure 7(a), PDF page 8.
+
+**Graph type:** Battery capacity (Ah) versus charge throughput in equivalent full cycles (EFC).
+
+**Graph complexity:** Moderately high (7/10).
+
+**Overall extraction score:** 73/100.
+
+**Mini-project performance rating:** 8/10.
+
+**Status:** Partially successful.
+
+### Extraction Results
+
+The system successfully identified the correct battery capacity degradation graph from the original research paper, distinguishing it from the other figures related to gas pressure, temperature and battery characterization.
+
+The original graph contains four battery degradation curves corresponding to Cells A, B, C and D. Cells A and B were cycled at 25°C, while Cells C and D were cycled at 10°C.
+
+The system generated a CSV containing 470 numerical data points across 19 curve segments. Of these, 289 points belonged to the grayscale group and 181 belonged to the blue group.
+
+The system successfully recovered the main portions of the black curve corresponding to Cell A and the dark blue curve corresponding to Cell C. However, it failed to independently recover the light gray curve corresponding to Cell B and the light blue curve corresponding to Cell D.
+
+The overall series recovery rate was therefore approximately 50%.
+
+### Numerical Accuracy
+
+The numerical values of the recovered curves showed excellent agreement with approximate reference coordinates obtained from the original graph.
+
+The grayscale curve achieved an approximate mean absolute deviation of 0.0158 Ah from the visually derived reference curve, while the blue curve achieved an approximate mean absolute deviation of 0.0248 Ah.
+
+All 289 grayscale points and 180 out of 181 blue points were within 0.1 Ah of their respective approximate reference curves.
+
+These results demonstrate that the axis calibration, pixel-to-data conversion and numerical extraction methods are functioning effectively for successfully detected curve portions.
+
+However, these deviations were calculated using graphical reference coordinates rather than the authors' original experimental dataset and should be interpreted as approximate graphical validation.
+
+### Identified Problems
+
+1. Incomplete series recovery: Only two of the four original battery degradation curves were independently recovered. The light gray and light blue curves were missed.
+
+2. Low-contrast colour detection: The system appears to prioritize darker and higher-contrast curves, potentially rejecting lighter shades or merging them with existing colour groups.
+
+3. Incomplete initial capacity extraction: The highest initial capacity measurements near zero equivalent full cycles were not recovered. The original initial capacities of Cells A and C are approximately 33.20 Ah and 32.62 Ah, respectively, while the maximum extracted values are approximately 32.48 Ah and 31.77 Ah.
+
+4. Near-vertical curve handling: The steep initial capacity reduction presents difficulties for horizontal curve-tracking and sampling methods.
+
+5. Curve fragmentation: The two recovered curves were divided into 19 segments, including seven grayscale segments and twelve blue segments. Some segments overlap in their horizontal coverage.
+
+6. Curve-link ambiguity: A total of 302 points, representing approximately 64.26% of the CSV, were marked as having ambiguous curve links. Additionally, 179 points contained multiple candidate ridges.
+
+7. Experimental measurement identification: The CSV primarily contains densely sampled line coordinates rather than independently identified original experimental marker positions.
+
+8. Shared legend association: The system did not recover scientifically meaningful series names and cycling temperatures from the shared legend positioned below the multi-panel figure.
+
+9. Extraction confidence: All 470 extracted points were marked as needing review.
+
+### Positive Findings
+
+- Correct automatic identification of the target figure and subplot.
+- Successful handling of equivalent full cycles as the horizontal axis.
+- Accurate conversion of pixel coordinates into battery capacity values.
+- Excellent numerical agreement for the two recovered degradation curves.
+- Successful preservation of the general battery degradation trends.
+- No missing CSV values, completely duplicated rows or negative cycle numbers.
+- No obvious major contamination from gridlines, annotations or unrelated graphical elements.
+- Effective handling of a relatively narrow capacity range of 29–33.5 Ah.
+
+### Recommended Improvements
+
+- Implement adaptive colour and contrast segmentation for pale scientific curves.
+- Distinguish separate shades within the same colour category.
+- Improve detection of multiple closely spaced data series.
+- Introduce independent experimental marker detection.
+- Improve extraction of near-vertical initial degradation segments.
+- Implement robust curve-fragment association and merging.
+- Resolve overlapping candidate ridges using colour and geometric continuity.
+- Associate shared legends with their corresponding subplots.
+- Distinguish original experimental measurements from interpolated line samples.
+
+### Final Conclusion
+
+Paper 32 demonstrates that the system is capable of extracting battery degradation curves with excellent numerical agreement when the relevant curves are successfully detected. The extracted black and dark blue curves closely follow the corresponding curves in the original research figure.
+
+The primary limitation is incomplete curve detection rather than inaccurate numerical calibration. Two complete battery series were missed, and some important initial experimental measurements were not recovered.
+
+From an MSc mini-project perspective, the result provides strong evidence that the core graph identification, axis calibration and numerical extraction pipeline is effective. Nevertheless, low-contrast curve detection, multi-series separation, initial marker recovery and curve reconstruction require further improvement before the extracted dataset can be considered complete.
+
+
+# Paper 34 — Extraction Evaluation
+
+**Paper:** 34.pdf
+
+**Paper title:** Influence of temperature on the aging behavior of 18650-type lithium ion cells: A comprehensive approach combining electrochemical characterization and post-mortem analysis.
+
+**Overall extraction score:** 85/100.
+
+**Mini-project performance rating:** 9/10.
+
+**Status:** Successful with limitations.
+
+## Extraction Overview
+
+The system successfully identified and extracted three relevant battery degradation graphs from the research paper:
+
+1. Graphical abstract, PDF page 1.
+2. Figure 1(a), PDF page 4.
+3. Figure 2, PDF page 4.
+
+A total of 2,152 numerical data points were generated across three CSV files, containing 41 curve segments. All CSV files were structurally complete, with no missing values or completely duplicated rows within individual files.
+
+## Extraction 1 — Graphical Abstract
+
+**Score:** 95/100.
+
+**Data points:** 535.
+
+The graphical abstract contains discharge capacity versus cycle number curves for lithium-ion cells aged at 45°C and 20°C. The graph is highly complex because it contains multiple scientific illustrations, directional arrows, graphene structures, SEI illustrations, text annotations and a legend.
+
+The system successfully isolated the two genuine battery degradation curves while excluding the unrelated graphical illustrations and annotations.
+
+The red curve corresponding to 45°C was represented by 396 points, covering approximately 0–1095 cycles and a capacity range of 1.5374–2.2709 Ah.
+
+The blue curve corresponding to 20°C was represented by 139 points, covering approximately 0–366 cycles and a capacity range of 1.3880–2.1084 Ah.
+
+Both curves demonstrated excellent visual and numerical agreement with the original graph. The initial capacity behaviour, gradual degradation, accelerated capacity loss and final capacity values were successfully preserved.
+
+The primary limitations were minor blue-curve fragmentation, overlapping segments, missing scientific series labels and unresolved confidence flags.
+
+## Extraction 2 — Figure 1(a)
+
+**Score:** 91/100.
+
+**Data points:** 603.
+
+Figure 1 consists of four vertically arranged subplots representing discharge capacity, Coulombic efficiency, internal resistance and discharge mean voltage. The system successfully identified Figure 1(a), which is the relevant discharge capacity graph.
+
+The system also successfully recovered meaningful cycle-number coordinates despite the horizontal axis labels being shared across the multi-panel figure.
+
+The red curve was represented by 379 data points, while the blue curve was represented by 224 points.
+
+A quantitative cross-figure comparison was performed between the red curves extracted from the graphical abstract and Figure 1(a). After interpolation to matching cycle positions, 377 coordinates were compared.
+
+The mean absolute difference between the two extracted curves was approximately 0.00483 Ah, or 4.83 mAh. The maximum absolute difference was approximately 0.01581 Ah.
+
+This provides strong evidence of numerical extraction repeatability across different graphical representations of an apparent common battery degradation dataset. However, it measures agreement between two digitized outputs rather than absolute accuracy against the authors' original experimental measurements.
+
+The remaining limitations include fragmentation of the blue curve into eight segments, overlapping candidate tracks, one negative cycle value and the absence of automated scientific series labels.
+
+The graphical abstract and Figure 1(a) also appear to represent the same underlying experiment, indicating the need for duplicate experiment detection when consolidating extracted scientific datasets.
+
+## Extraction 3 — Figure 2
+
+**Score:** 78/100.
+
+**Data points:** 1,014.
+
+Figure 2 is an extremely complex dual-axis scientific graph containing discharge capacity, electrolyte resistance, charge-transfer-related resistance, multiple overlapping curves, an equivalent circuit diagram, an internal legend, directional arrows and aging-stage annotations.
+
+The system successfully isolated the three central battery capacity degradation curves while excluding the upper and lower resistance traces and other unrelated graphical elements.
+
+The extracted CSV contained 384 green points, 364 red points and 266 grayscale points.
+
+The green curve covered approximately 0–363 cycles, while the red curve covered approximately 2–359 cycles. Both demonstrated good numerical agreement with the corresponding degradation curves.
+
+The grayscale curve was only recovered from approximately 209–398 cycles. Consequently, approximately 52% of its horizontal extent was missing. This is likely associated with close overlap between the red and grayscale curves during the initial and intermediate aging stages.
+
+The system also generated 28 separate curve segments, demonstrating substantial fragmentation. A total of 652 points were marked as having ambiguous curve links.
+
+Nevertheless, the successful isolation of capacity data from resistance data is a significant achievement, especially considering the dual-axis nature and graphical complexity of the original figure.
+
+## Missing Relevant Figure
+
+The original paper also contains Figure 8 on PDF page 9, which presents four discharge capacity degradation curves comparing fresh cells and cells subjected to additional formation cycles at different temperatures.
+
+No extraction corresponding to Figure 8 was present among the supplied results.
+
+Therefore, complete paper-level figure recovery has not yet been demonstrated. Additional diagnostic logs are required to determine whether the figure was missed during identification, rejected during validation or failed during numerical extraction.
+
+## Combined Diagnostics
+
+- Total CSV files: 3.
+- Total extracted data points: 2,152.
+- Total curve segments: 41.
+- Series detected across submitted figures: 7, including repeated representations of apparent common experiments.
+- Missing values: 0.
+- Completely duplicated rows within individual CSV files: 0.
+- Negative cycle values: 1.
+- Ambiguous curve links: 832.
+- Points with multiple candidate ridges: 307.
+- Points marked as needing review: 2,152.
+
+## Positive Findings
+
+- Successful identification of multiple relevant figures within a research PDF.
+- Successful extraction from a highly illustrated graphical abstract.
+- Effective rejection of annotation arrows, scientific illustrations, legends and unrelated graphical objects.
+- Accurate numerical coordinate conversion.
+- Successful recovery of both temperature-dependent degradation curves from the graphical abstract and Figure 1(a).
+- Successful handling of a horizontal axis shared across multiple subplots.
+- Excellent numerical consistency between different graphical representations of an apparent common degradation dataset.
+- Successful isolation of capacity curves from resistance traces in a complex dual-axis graph.
+- Preservation of initial capacity increases and subsequent nonlinear battery degradation behaviour.
+- Structurally complete CSV outputs with useful diagnostic metadata.
+
+## Identified Problems
+
+1. Incomplete recovery of the grayscale capacity curve in Figure 2, with approximately the first 209 cycles missing.
+2. Difficulty separating closely overlapping data series.
+3. Excessive fragmentation of some extracted curves.
+4. Overlapping curve segments and redundant horizontal coverage.
+5. High ambiguity rates in complex multi-series regions.
+6. Absence of scientifically meaningful curve names and temperature labels.
+7. Missing distinction between digitized line samples and original experimental marker measurements.
+8. One physically inappropriate negative cycle value.
+9. Potential duplication of the same underlying experimental dataset across the graphical abstract and Figure 1(a).
+10. Missing extraction for the relevant Figure 8.
+
+## Recommended Improvements
+
+- Improve multi-curve tracking in overlapping regions.
+- Introduce independent experimental marker detection.
+- Implement robust curve-fragment association and merging.
+- Improve figure selection completeness.
+- Investigate the missing extraction for Figure 8.
+- Introduce duplicate experiment detection across different representations.
+- Improve automated legend interpretation and scientific series labelling.
+- Preserve axis units and quantity-specific metadata.
+- Introduce context-aware physical range validation.
+- Improve confidence estimation at the individual curve and segment levels.
+
+## Final Conclusion
+
+Paper 34 represents a strong successful result for the Battery Graph Digitizer project. The system automatically extracted three relevant graphs and demonstrated substantial capability in numerical calibration, curve tracing, annotation rejection, multi-panel figure handling and isolation of capacity data within complex scientific figures.
+
+The quantitative cross-figure comparison, with a mean absolute difference of approximately 4.83 mAh, provides encouraging evidence of extraction repeatability across different figure layouts.
+
+Although some limitations remain in handling overlapping curves, curve fragmentation, duplicate experimental representations and complete relevant figure recovery, the results demonstrate that the core extraction pipeline is capable of producing useful numerical battery degradation data.
+
+From an MSc mini-project perspective, Paper 34 is an excellent demonstration of the developed system's capabilities. Further improvements are required before claiming fully automatic, complete and universally reliable extraction from arbitrary scientific research papers.
+
+
+# Paper 35 — Extraction Evaluation
+
+**Paper:** 35.pdf
+
+**Paper title:** Degradation of Commercial Lithium-Ion Cells as a Function of Chemistry and Cycling Conditions.
+
+**Target figure:** Figure 1, PDF page 4.
+
+**Graph type:** Percentage of initial discharge capacity versus equivalent full cycles (EFC).
+
+**Graph complexity:** Extremely high (10/10).
+
+**Overall extraction score:** 63/100.
+
+**Mini-project performance rating:** 7.5/10.
+
+**Status:** Partially successful.
+
+## Extraction Overview
+
+The system successfully identified the relevant battery degradation graph from the research paper. The original graph presents numerous individual lithium-ion battery degradation trajectories grouped into three battery chemistries: LFP, NMC and NCA.
+
+The graph is particularly challenging because many individual trajectories share the same colour, begin at a common normalized capacity, overlap, intersect and terminate at different equivalent full cycle counts.
+
+The system generated a CSV containing 3,836 numerical data points across 158 extracted curve segments.
+
+The extracted data were distributed as follows:
+
+- LFP (blue): 1,663 points across 60 segments.
+- NMC (grayscale): 1,042 points across 52 segments.
+- NCA (red): 1,131 points across 46 segments.
+
+All three chemistry colour groups were successfully detected. However, the successful detection of chemistry groups does not establish complete recovery of individual battery trajectories.
+
+## Numerical Accuracy and Graphical Agreement
+
+The recovered numerical values are generally consistent with the coordinate ranges and degradation distributions displayed in the original graph.
+
+The LFP group covers approximately 31.63–3488.80 equivalent full cycles, with extracted capacities ranging from 82.27% to 99.84%.
+
+The NMC group covers approximately 31.63–2350.46 equivalent full cycles, with capacities ranging from 80.24% to 99.40%.
+
+The NCA group covers approximately 0–1317.53 equivalent full cycles, with capacities ranging from 80.24% to 99.96%.
+
+The extracted points preserve the general scientific observation that LFP cells exhibit longer degradation lifetimes under the investigated conditions, while NMC and NCA cells generally exhibit faster capacity reduction.
+
+However, individual-curve numerical accuracy could not be quantitatively established because the extracted segments could not be reliably associated with specific original battery trajectories. Therefore, the results should be interpreted as approximate chemistry-level graphical agreement rather than validated individual experimental datasets.
+
+## Identified Problems
+
+1. Individual trajectory separation: The system detected three chemistry colour groups but did not reliably reconstruct individual battery trajectories within each group. This is the primary limitation of the extraction.
+
+2. Same-colour curve overlap: Numerous original trajectories use identical colours and intersect or overlap, making colour-based segmentation insufficient for identifying unique battery curves.
+
+3. Curve fragmentation: The system generated 158 separate curve segments, with an average of approximately 24 points and a median of 16 points per segment. These fragments should not be interpreted as 158 independent experimental battery curves.
+
+4. Curve-link ambiguity: A total of 3,023 points, representing approximately 78.81% of the extracted dataset, contain ambiguous curve links.
+
+5. Multiple candidate ridges: A total of 2,872 points, representing approximately 74.87% of the dataset, contain multiple candidate ridges at their corresponding horizontal positions. The problem is particularly severe for the blue LFP group.
+
+6. Incomplete long-duration curve recovery: Some original LFP trajectories extend towards or beyond approximately 4000 equivalent full cycles, whereas the maximum extracted LFP cycle number is approximately 3488.80.
+
+7. Missing lower-capacity LFP regions: Some original blue experimental points approach 80% capacity retention, while the minimum extracted blue capacity is approximately 82.27%. This indicates incomplete recovery of important degradation regions near the lifetime evaluation threshold.
+
+8. Incomplete initial condition recovery: The original trajectories begin around zero cycles and 100% normalized capacity. The earliest extracted LFP and NMC points occur at approximately 31.63 cycles, indicating that the common initial convergence region was not independently recovered.
+
+9. Experimental measurement identification: The CSV contains densely sampled graphical coordinates rather than independently recovered and labelled original capacity-check measurements.
+
+10. Missing scientific metadata: The exported data do not contain individual battery identifiers or cycling-condition labels. Some of this information is not uniquely available from the combined graph itself.
+
+11. Extraction confidence: All 3,836 points were marked as needing review.
+
+## Additional Relevant Figures
+
+The original paper also contains Figure 3 on PDF page 6 and Figure 6 on PDF page 9.
+
+Figure 3 contains nine relevant capacity degradation subplots investigating the effects of temperature, depth of discharge and discharge rate across different battery chemistries.
+
+Figure 6 contains six capacity degradation subplots comparing experimental results across different studies.
+
+No corresponding extraction results for these 15 additional panels were supplied. Therefore, complete paper-level figure recovery has not yet been demonstrated. Diagnostic logs would be required to establish whether the additional figures were missed, rejected or processed separately.
+
+## Positive Findings
+
+- Correct automatic identification of the target battery degradation graph.
+- Successful recognition of equivalent full cycles and normalized capacity.
+- Good axis calibration and numerical coordinate conversion.
+- Successful identification of all three battery chemistry colour groups.
+- Extraction of a substantial number of relevant numerical coordinates.
+- Preservation of general chemistry-dependent battery degradation distributions.
+- No missing numerical values.
+- No completely duplicated rows.
+- No negative cycle numbers.
+- All extracted capacity values remain within the displayed 80–100% plotting range.
+- Useful uncertainty metadata for identifying problematic extraction regions.
+
+## Recommended Improvements
+
+- Implement multi-trajectory curve tracking within individual colour groups.
+- Introduce graph-based association of curve fragments.
+- Improve trajectory tracking at intersections using local slope, tangent direction and geometric continuity.
+- Introduce independent experimental marker detection.
+- Preserve uncertain trajectory branches rather than forcing incorrect connections.
+- Improve recovery of long-duration curves and final-stage degradation regions.
+- Improve handling of shared starting points and overlapping initial conditions.
+- Introduce curve-level confidence estimation.
+- Distinguish experimental measurements from densely sampled connecting-line coordinates.
+- Attach available scientific metadata while explicitly identifying unknown experimental conditions.
+- Investigate incomplete extraction of additional relevant figures.
+
+## Final Conclusion
+
+Paper 35 demonstrates that the system is capable of automatically identifying and digitizing highly complex battery degradation graphs containing numerous overlapping experimental trajectories.
+
+The successful recovery of all three chemistry colour groups and the general numerical agreement with the source graph provide evidence that the underlying graph identification, coordinate calibration and colour-based extraction methods are effective.
+
+However, the primary limitation is the inability to reliably associate extracted numerical points with individual battery trajectories. The high ambiguity rate, extensive curve fragmentation and incomplete recovery of some degradation regions prevent the CSV from being considered a complete and scientifically reliable experimental dataset.
+
+From an MSc mini-project perspective, this result represents a meaningful partial success given the extreme complexity of the original graph. It also identifies same-colour multi-trajectory tracking as a major area for future improvement.
+
+The extracted dataset may be useful for preliminary chemistry-level graphical exploration, but it requires further processing and validation before being used for individual battery lifetime analysis or machine-learning applications.
+
+
+# Paper 36 — Extraction Evaluation
+
+**Paper:** 36.pdf
+
+**Paper title:** Lithium loss, resistance growth, electrode expansion, gas evolution, and Li plating: Analyzing performance and failure of commercial large-format NMC-Gr lithium-ion pouch cells.
+
+**Publication year:** 2024.
+
+**Graph complexity:** Extremely high (10/10).
+
+**Overall extraction score:** 49/100.
+
+**Mini-project performance rating:** 7/10.
+
+**Status:** Major improvements needed.
+
+## Extraction Overview
+
+The system generated five CSV files containing a total of 4,846 numerical data points across 107 extracted curve segments.
+
+The extracted figures were:
+
+1. Figure 1(a), PDF page 5 — Calendar aging and relative discharge capacity versus time.
+2. Figure 1(b), PDF page 5 — Cycle aging and relative discharge capacity versus equivalent full cycles.
+3. Figure 1(c), PDF page 5 — Validation-cell relative discharge capacity versus equivalent full cycles.
+4. Figure 5(a), PDF page 11 — Cumulative irreversible capacity loss during calendar aging.
+5. Figure 5(b), PDF page 11 — Cumulative reversible capacity loss during calendar aging.
+
+The system successfully identified all three relevant relative-discharge-capacity subplots from Figure 1, which contains nine subplots. It correctly avoided the six remaining panels representing relative resistance and resistance ratios.
+
+This is a significant improvement in automatic multi-panel figure identification.
+
+However, the system also extracted two additional graphs representing capacity-loss components rather than remaining discharge capacity.
+
+## Extraction 1 — Figure 1(a)
+
+**Score:** 49/100.
+
+**Extracted points:** 864.
+
+Figure 1(a) contains six battery calendar-aging curves corresponding to different temperature and state-of-charge conditions. All six curves are represented by different shades of green.
+
+The system extracted 821 green points, 32 blue points and 11 red points across ten segments.
+
+The 43 unexpected blue and red points appear to originate from graphical annotation text or colour-segmentation artifacts rather than genuine battery degradation data.
+
+The system recovered portions of the middle green degradation curves but failed to reliably recover the lighter green curves and the most severely degraded dark green curve corresponding to Cell 6.
+
+According to Table 1 of the original paper, Cell 6 experienced degradation to approximately 86% remaining capacity after 549 days. The minimum extracted green capacity was approximately 92.505%.
+
+Therefore, one of the most scientifically significant degradation trajectories was missed.
+
+The extraction also exhibited substantial ambiguity, with 788 ambiguous-link points and 830 points containing multiple candidate ridges.
+
+Some horizontal endpoint discrepancies suggest that the shared time-axis calibration also requires further investigation.
+
+## Extraction 2 — Figure 1(b)
+
+**Score:** 52/100.
+
+**Extracted points:** 2,483.
+
+Figure 1(b) contains fourteen individual battery degradation trajectories, corresponding to Cells 7–20 under different cycling conditions. These trajectories are represented by shades of pink and purple and contain numerous intersections, annotations and overlapping graphical elements.
+
+The system extracted 1,249 pink points and 1,105 purple points. An additional 129 points were classified into blue, red, grayscale and orange groups, indicating potential annotation contamination and colour-segmentation errors.
+
+The major pink and purple groups were divided into 47 segments, while the complete CSV contained 59 segments.
+
+The system successfully captured portions of strongly nonlinear degradation trajectories, including severe capacity degradation near 66%.
+
+However, comparison with the published endpoint of Cell 13 indicates a horizontal numerical displacement. The original paper reports an endpoint of 2648 equivalent full cycles at 66% remaining capacity, while the corresponding extracted terminal region extends to approximately 2805 equivalent full cycles.
+
+This represents a possible horizontal discrepancy of approximately 157 cycles, or 5.9%, although exact endpoint matching is complicated by annotation interference and unresolved curve identities.
+
+A total of 1,870 points were marked as having ambiguous curve links, while 2,376 points contained multiple candidate ridges.
+
+The system has not demonstrated reliable reconstruction of the fourteen individual battery degradation trajectories.
+
+## Extraction 3 — Figure 1(c)
+
+**Score:** 64/100.
+
+**Extracted points:** 461.
+
+Figure 1(c) contains three validation-cell degradation curves represented by different shades of orange.
+
+The system extracted 241 orange points and 220 red points across fourteen segments.
+
+The longest degradation trajectory, corresponding visually to Cell 23, was recovered reasonably well in terms of shape and remaining capacity.
+
+However, the original paper reports that Cell 23 reaches 83% remaining capacity after 1855 equivalent full cycles. The extracted longest curve extends to approximately 2003 equivalent full cycles, with capacity close to 83%.
+
+This indicates an approximate cycle-count discrepancy of 148 EFC, or 8%.
+
+The result demonstrates that visually correct curve tracing does not necessarily establish correct numerical axis calibration.
+
+The lighter orange curves were also incompletely recovered, and the longest trajectory appears to have been partially represented in both orange and red groups.
+
+A total of 233 points contained ambiguous curve links, while 206 points contained multiple candidate ridges.
+
+## Extraction 4 — Figure 5(a)
+
+**Extracted points:** 504.
+
+Figure 5(a) represents cumulative irreversible capacity loss during storage, normalized to the initial battery capacity.
+
+This scientific quantity is different from remaining discharge capacity and should not be directly merged into the primary battery degradation dataset.
+
+The system extracted 504 green numerical points across eleven segments.
+
+The original graph contains six green trajectories. However, the extraction primarily recovered portions of some middle curves, while the highest-loss trajectory and lighter green curves were incompletely recovered.
+
+The highest irreversible capacity loss in the original graph is approximately 0.14, whereas the maximum extracted value is approximately 0.071.
+
+Therefore, the most severe irreversible capacity-loss trajectory was not successfully recovered.
+
+The output contained 226 ambiguous-link points and 499 points with multiple candidate ridges.
+
+The CSV also uses the generic label 'capacity' for a variable that should be explicitly identified as cumulative irreversible capacity loss.
+
+## Extraction 5 — Figure 5(b)
+
+**Extracted points:** 534.
+
+Figure 5(b) represents cumulative reversible capacity loss during calendar aging. It also contains an inset comparing reversible and irreversible capacity losses.
+
+The system extracted 534 green numerical points across thirteen segments.
+
+The extracted values generally follow portions of the relevant main-plot curves, although several battery trajectories were incompletely recovered.
+
+The maximum extracted loss was approximately 0.0506, while the original graph contains a trajectory reaching approximately 0.064.
+
+There is no obvious extensive inset contamination in the supplied overlay, but the presence of a separate inset coordinate system remains a general extraction challenge.
+
+Some extracted reversible-loss values were slightly negative. Such values should not automatically be rejected because the original graph contains a trajectory that dips slightly below zero.
+
+The output contained 206 ambiguous-link points and 523 points with multiple candidate ridges.
+
+This graph should be classified separately from remaining discharge capacity data.
+
+## Combined Diagnostics
+
+- Total extracted CSV files: 5.
+- Total extracted numerical points: 4,846.
+- Total extracted curve segments: 107.
+- Directly relevant relative-capacity points before validation: 3,808.
+- Capacity-loss-component points: 1,038.
+- Relevant primary capacity panels detected: 3 out of 3.
+- Original battery trajectories across the primary capacity panels: 23.
+- Verified complete individual battery trajectories: Not established.
+- Ambiguous curve links: 3,323.
+- Ambiguity rate: Approximately 68.57%.
+- Points with multiple candidate ridges: 4,434.
+- Multiple-ridge rate: Approximately 91.50%.
+- Points marked as needing review: 4,846.
+- Missing numerical values: 0.
+- Completely duplicated rows within individual files: 0.
+- Negative cycle or time coordinates: 0.
+
+## Positive Findings
+
+- Successful identification of all three relevant capacity subplots from a complex nine-panel figure.
+- Successful rejection of the six unrelated resistance and resistance-ratio panels.
+- Successful extraction of both calendar-aging and cycle-aging data.
+- Successful recognition of time in days and equivalent full cycles as horizontal quantities.
+- Extraction of a substantially larger number of data points compared with the earlier limited Paper 36 result.
+- Recovery of portions of strongly nonlinear battery degradation curves.
+- Generally good numerical agreement for the vertical capacity coordinates of detected curves.
+- Structurally complete CSV outputs.
+- Useful diagnostic metadata identifying ambiguity and multiple candidate ridges.
+
+## Major Identified Problems
+
+1. Shared-axis calibration: Some extracted cycle counts differ significantly from independently reported endpoint values in the original paper.
+
+2. Scientific quantity misclassification: Cumulative reversible and irreversible capacity losses were extracted using the same generic capacity representation as remaining discharge capacity.
+
+3. Incomplete recovery of severe degradation trajectories: Important curves corresponding to highly degraded cells were missed or incompletely extracted.
+
+4. Low-contrast curve detection: Lighter green and orange curves were not consistently recovered.
+
+5. Same-colour trajectory separation: Numerous individual battery trajectories share similar colour shades, preventing reliable identification using broad colour groups.
+
+6. Annotation interference: Text labels, numeric annotations, arrows and coloured pixel edges were sometimes extracted as numerical data.
+
+7. High curve-link ambiguity: Approximately 68.57% of all extracted points contain ambiguous links.
+
+8. Multiple candidate ridges: Approximately 91.50% of extracted points contain multiple candidate ridges at the corresponding horizontal location.
+
+9. Curve fragmentation: A total of 107 curve segments were generated, without reliable reconstruction of all original individual cell trajectories.
+
+10. Missing experimental metadata: The extracted points could not be reliably associated with individual cell identifiers, corresponding testing conditions or specific scientific quantities.
+
+11. Inset graph handling: Independent inset coordinate systems require explicit detection and exclusion or separate calibration.
+
+12. Confidence limitations: All 4,846 extracted points were marked as needing review.
+
+## Recommended Improvements
+
+- Correct shared-axis calibration and coordinate transformations between multi-panel crops.
+- Validate extracted numerical coordinates against published reference tables whenever available.
+- Introduce semantic classification of remaining capacity, capacity retention, reversible capacity loss and irreversible capacity loss.
+- Separate different scientific quantities into appropriately labelled datasets.
+- Improve adaptive detection of pale and low-contrast curves.
+- Improve same-colour multi-trajectory tracking.
+- Recover severely degraded and highly nonlinear battery trajectories.
+- Introduce independent experimental marker detection.
+- Detect and exclude annotation text, arrows, ellipses and endpoint labels.
+- Associate visible cell identifiers with corresponding reconstructed trajectories.
+- Explicitly detect and isolate inset graphs.
+- Improve segment association, uncertainty estimation and curve-level validation.
+
+## Final Conclusion
+
+Paper 36 demonstrates significant progress in automatic scientific figure identification, particularly through the successful selection of all three relevant capacity subplots from a complicated nine-panel figure.
+
+However, despite the generation of 4,846 numerical data points, the extracted datasets contain substantial limitations relating to shared-axis calibration, individual curve separation, extraction completeness and scientific quantity classification.
+
+Independent comparison with published end-of-test measurements revealed approximate horizontal discrepancies of 5.9% and 8% for selected battery endpoints. This demonstrates the importance of validating numerical coordinates rather than relying exclusively on visual overlays.
+
+From an MSc mini-project perspective, Paper 36 represents a meaningful technical achievement because the system successfully identified and processed highly complex scientific figures. Nevertheless, the current extraction is not sufficiently complete or numerically reliable for unsupervised scientific use.
+
+Paper 36 should be retained as a major regression-testing case because its published numerical endpoint table provides independent reference values for evaluating future extraction improvements.
+
+
+# Paper 37 — Extraction Evaluation
+
+**Paper:** 37.pdf
+
+**Paper title:** Electro-aging model development of nickel-manganese-cobalt lithium-ion technology validated with light and heavy-duty real-life profiles.
+
+**Publication year:** 2020.
+
+**Target figure:** Figure 4, PDF page 6.
+
+**Graph type:** Relative calendar-aging capacity degradation versus time in days.
+
+**Graph complexity:** Very high (9/10).
+
+**Overall extraction score:** 72/100.
+
+**Mini-project performance rating:** 8/10.
+
+**Status:** Partially successful.
+
+## Extraction Overview
+
+The system successfully identified the relevant calendar-aging battery degradation graph from the original research paper.
+
+The graph contains nine experimental trajectories corresponding to combinations of three storage temperatures (10°C, 25°C and 45°C) and three storage states of charge (10%, 40% and 80%).
+
+The figure presents several extraction challenges, including overlapping curves, similar colour shades, different line styles, negative degradation values, shared starting points and non-monotonic degradation behaviour.
+
+The system generated a CSV containing 2,549 numerical points across 50 curve segments.
+
+The extracted data were distributed as follows:
+
+- Red: 682 points across 14 segments.
+- Purple: 467 points across 7 segments.
+- Blue: 438 points across 4 segments.
+- Green: 355 points across 3 segments.
+- Orange: 286 points across 7 segments.
+- Pink: 321 points across 15 segments.
+
+Although six generic colour groups were detected, the original graph contains nine independent experimental series. Therefore, the colour-group count cannot be interpreted as a verified individual series-recovery count.
+
+## Numerical Accuracy
+
+Representative numerical comparisons demonstrated good agreement between extracted coordinates and approximate values obtained from the source graph.
+
+The uppermost trajectory corresponding to 45°C storage at 80% SOC was recovered particularly well. Around 400 days, the extracted degradation was approximately 4.925%, compared with approximately 4.9% in the original graph. Around 500 days, the extracted degradation was approximately 10.588%, which closely matches the original curve.
+
+The trajectory corresponding to 45°C storage at 40% SOC was also recovered well, with extracted degradation values of approximately 4.172%, 6.068% and 7.055% around 500, 600 and 690 days.
+
+The light blue curve corresponding to 25°C storage at 80% SOC was recovered in a long blue segment containing 381 points. This segment preserved both positive and negative degradation values and changes in curve direction.
+
+The yellow-orange trajectory also retained its major turning points, including an initial increase, a subsequent decline below zero and a later increase.
+
+These findings indicate that the axis calibration and numerical conversion methods are functioning effectively for the principal recovered curve portions.
+
+The numerical comparisons were based on approximate graphical reference coordinates rather than independently available raw experimental measurements.
+
+## Important Finding — Negative Relative Capacity Degradation
+
+The extracted CSV contained 1,276 negative vertical-axis values, representing approximately 50.06% of the output.
+
+These values are not inherently incorrect. The original paper defines relative capacity degradation as:
+
+RCD (%) = (1 − Actual Capacity / Initial Capacity) × 100
+
+Negative RCD values indicate that the measured capacity exceeds the initial reference capacity.
+
+The corresponding capacity retention can be calculated as:
+
+Capacity Retention (%) = 100 − RCD (%)
+
+The successful preservation of negative values and non-monotonic degradation behaviour is a significant positive finding.
+
+This paper demonstrates that universal restrictions requiring positive capacity-degradation values or monotonic degradation trajectories would incorrectly remove scientifically meaningful data.
+
+## Identified Problems
+
+1. Incomplete curve recovery: The lowest solid purple trajectory, corresponding to 25°C storage at 10% SOC, was not reliably recovered. The original curve reaches approximately −2.7% degradation, while the lowest extracted value across the CSV is approximately −2.217%.
+
+2. Similar-colour trajectory confusion: Curves represented by red, pink, purple and magenta shades were not consistently classified according to their original visual identities.
+
+3. Line-style information loss: The original graph uses dotted, solid and dash-dot line styles to distinguish storage temperatures. The extraction did not preserve this information.
+
+4. Curve fragmentation: Nine original experimental trajectories resulted in 50 extracted segments. Several segments contain overlapping horizontal coverage and may represent repeated portions of the same trajectory.
+
+5. Individual series identification: The output does not reliably associate all numerical coordinates with the nine original temperature and SOC combinations.
+
+6. Curve ambiguity: A total of 1,527 points, representing approximately 59.91% of the dataset, contain ambiguous links.
+
+7. Multiple candidate ridges: A total of 1,139 points, representing approximately 44.68% of the dataset, contain multiple candidate ridges.
+
+8. Scientific variable misclassification: The exported CSV uses the generic label 'capacity', although the extracted vertical variable represents relative capacity degradation in percentage. This should be explicitly labelled or converted into capacity retention using the equation provided in the paper.
+
+9. Initial condition recovery: Some extracted trajectories do not begin exactly at the common initial condition of zero days and zero relative capacity degradation.
+
+10. Extraction confidence: All 2,549 points were marked as needing review.
+
+## Additional Relevant Figures
+
+The original paper also contains Figure 3 on PDF page 5, which presents cycling capacity degradation versus full equivalent cycles.
+
+Figures 9 and 10 on PDF page 9 contain four additional lifetime-validation subplots involving measured capacity fade, simulated aging curves and theoretical degradation components.
+
+No corresponding extraction results for these five additional panels were supplied. Their extraction status remains unverified.
+
+Figure 3 is particularly relevant to the project objective, while Figures 9 and 10 require differentiation between measured and simulated quantities.
+
+## Positive Findings
+
+- Correct automatic identification of the calendar-aging degradation graph.
+- Accurate recognition of the time axis in days.
+- Good numerical axis calibration.
+- Successful recovery of major positive and negative degradation regions.
+- Successful preservation of non-monotonic degradation behaviour.
+- Successful extraction of rapid degradation changes.
+- Good numerical agreement for several principal trajectories.
+- Successful preservation of valid negative relative capacity degradation values.
+- No missing numerical values.
+- No completely duplicated CSV rows.
+- No negative time coordinates.
+- No obvious major contamination from the internal graph legend.
+- Structurally complete CSV output with useful diagnostic metadata.
+
+## Recommended Improvements
+
+- Introduce scientific quantity classification for capacity, capacity retention, capacity fade and relative capacity degradation.
+- Normalize relative capacity degradation into capacity retention only when supported by the source definition.
+- Improve separation of visually similar colour shades.
+- Implement recognition of solid, dotted, dashed and dash-dot curve styles.
+- Introduce line-style-aware curve-fragment reconnection.
+- Improve recovery of lower and overlapping battery degradation trajectories.
+- Resolve individual experimental series identities.
+- Associate temperature and SOC metadata with their corresponding curves using legend interpretation.
+- Preserve scientifically valid negative numerical values during validation.
+- Improve confidence estimation and investigate missing relevant figures.
+
+## Final Conclusion
+
+Paper 37 demonstrates that the developed system is capable of automatically digitizing complex battery calendar-aging graphs containing multiple overlapping trajectories, different graphical line styles, negative degradation values and non-monotonic behaviour.
+
+The recovered numerical coordinates show good graphical agreement for several major degradation trajectories, demonstrating effective axis calibration and numerical coordinate conversion.
+
+The successful preservation of negative relative capacity degradation is particularly important because it confirms that the system can handle scientifically meaningful capacity increases rather than assuming universally monotonic degradation.
+
+However, the incomplete recovery of certain trajectories, substantial fragmentation, loss of line-style information, curve ambiguity and absence of meaningful series identities prevent the output from being considered a complete experimental dataset.
+
+From an MSc mini-project perspective, Paper 37 represents a satisfactory and technically valuable result. Further improvements should focus on scientific quantity interpretation, line-style recognition and robust individual trajectory reconstruction.
+
+
+# Paper 41 — Extraction Evaluation
+
+**Paper:** 41.pdf
+
+**Paper title:** Evaluating Performance and Cycle Life Improvements in the Latest Generations of Prismatic Lithium-Ion Batteries.
+
+**Publication year:** 2022.
+
+**Overall extraction score:** 76/100.
+
+**Mini-project performance rating:** 8.5/10.
+
+**Status:** Successful with limitations.
+
+## Extraction Overview
+
+The system successfully identified seven relevant main battery capacity-retention graphs from the original research paper.
+
+The extracted figures were Figure 2(a) on PDF page 4 and all six subplots of Figure 3 on PDF page 5.
+
+A total of seven CSV files were generated, containing 1,959 numerical data points across 87 curve segments.
+
+The paper presents capacity retention versus equivalent full cycles for three generations of prismatic NMC/Graphite lithium-ion batteries under different charging rates.
+
+The graphs contain several extraction challenges, including repeated colours, solid and dashed curves, filled and hollow experimental markers, closely overlapping duplicate-cell trajectories, theoretical Coulombic efficiency curves, internal legends and an independent calendar-aging inset.
+
+## Extraction 1 — Figure 2(a)
+
+**Score:** 90/100.
+
+**Extracted points:** 68.
+
+Figure 2(a) contains six battery degradation trajectories corresponding to Cells A01, B01 and C01 under 1C charging, and Cells A03, B03 and C03 under 3C charging.
+
+The original graph distinguishes these six series using three colours combined with circular or diamond markers and solid or dashed line styles.
+
+The system successfully generated six independent legend-indexed groups instead of merging the series into three generic colour categories.
+
+The extracted groups contained 21, 13, 17, 7, 5 and 5 points, respectively.
+
+The recovered coordinates demonstrated excellent approximate graphical agreement with the original graph. For example, the extracted final values for Cells A01, B01 and C01 were approximately 3752 EFC at 73.38%, 7349 EFC at 71.42%, and 5690 EFC at 79.00% capacity retention.
+
+No ambiguous links or multiple candidate ridges were reported in this particular CSV.
+
+The successful recovery of six independent series despite the reuse of only three colours represents an important achievement. It suggests that the system possesses useful marker- and legend-aware extraction capabilities.
+
+However, several initial experimental measurements were missed. Cell B01 was only recovered from approximately 1625 EFC onward, and Cell B03's steep final-stage degradation region was incompletely recovered.
+
+Therefore, the extraction demonstrates excellent series separation but incomplete experimental marker recovery.
+
+## Extraction 2 — Figure 3(f)
+
+**Score:** 72/100.
+
+**Extracted points:** 168.
+
+Figure 3(f) contains two green experimental capacity-degradation curves corresponding to Cells C03 and C04 under 3C charging, together with a theoretical Coulombic efficiency curve and a calendar-aging inset.
+
+The system successfully recovered the main degradation trend, reaching approximately 78% capacity around 1900 equivalent full cycles.
+
+However, the two individual battery trajectories were not independently reconstructed.
+
+Segments 12 and 13 contained 30 likely legend-related points, corresponding to the horizontal green legend symbols rather than genuine experimental data.
+
+The calendar-aging inset was not independently extracted. Since that inset uses time in days rather than equivalent full cycles, it requires separate figure detection and axis calibration.
+
+## Extraction 3 — Figure 3(a)
+
+**Score:** 74/100.
+
+**Extracted points:** 416.
+
+Figure 3(a) contains two red experimental trajectories corresponding to Cells A01 and A02 under 1C charging, together with three theoretical Coulombic efficiency curves.
+
+The extracted main capacity curves showed good numerical agreement with the original degradation graph, reaching approximately 71.45% capacity near 4076 equivalent full cycles.
+
+The theoretical black and gray curves were successfully excluded from the principal experimental output.
+
+However, 35 extracted points in segments 20, 21 and 22 correspond to likely legend-symbol contamination.
+
+The system also generated fourteen segments instead of independently reconstructing the two original battery trajectories.
+
+Approximately 90.14% of the extracted points contained ambiguous links, indicating substantial difficulty separating the overlapping experimental curves.
+
+## Extraction 4 — Figure 3(c)
+
+**Score:** 80/100.
+
+**Extracted points:** 439.
+
+Figure 3(c) contains the capacity degradation trajectories of Cells B01 and B02 under 1C charging.
+
+The system recovered the principal degradation trend over almost the entire experimental cycle range, extending to approximately 7409.93 equivalent full cycles at 71.46% capacity retention.
+
+The numerical values closely match the long-duration degradation behaviour of the original graph.
+
+However, 33 points corresponding to legend symbols were included in the CSV.
+
+The two original battery trajectories were not independently reconstructed, and some extracted segments overlap in their horizontal coverage.
+
+Despite these limitations, this was the strongest extraction among the six detailed Figure 3 panels.
+
+## Extraction 5 — Figure 3(b)
+
+**Score:** 72/100.
+
+**Extracted points:** 259.
+
+Figure 3(b) contains two rapidly degrading red trajectories corresponding to Cells A03 and A04 under 3C charging.
+
+The system successfully recovered the major degradation trend, including the final capacity region approaching 70% after approximately 2000 equivalent full cycles.
+
+However, the two original trajectories were divided into nineteen extracted segments.
+
+Additionally, 27 likely legend-related points were incorrectly assigned cycle values between approximately 5403 and 5740 EFC, despite the actual experimental trajectories terminating near 2000 EFC.
+
+The initial capacity measurements were also incompletely recovered.
+
+## Extraction 6 — Figure 3(e)
+
+**Score:** 76/100.
+
+**Extracted points:** 338.
+
+Figure 3(e) contains the degradation trajectories of Cells C01 and C02 under 1C charging.
+
+The system successfully recovered most of the main degradation trend, extending to approximately 5749 EFC, with a minimum capacity retention of approximately 78.78%.
+
+However, the two individual cell identities were not preserved.
+
+The output contained 29 likely legend-related points and substantial overlapping curve fragments.
+
+Approximately 77.51% of the extracted data contained ambiguous links.
+
+## Extraction 7 — Figure 3(d)
+
+**Score:** 68/100.
+
+**Extracted points:** 271.
+
+Figure 3(d) contains the degradation curves of Cells B03 and B04 under 3C charging.
+
+The original figure includes a sharp final-stage capacity decline.
+
+The system successfully recovered a near-vertical degradation segment containing 75 sampled coordinates over approximately 1695–1778 EFC, with capacities ranging from approximately 81.67% to 70.30%.
+
+This demonstrates the ability to recover sharply declining graphical regions.
+
+However, the later degradation region of the second battery trajectory was incompletely recovered.
+
+The system also included 31 likely legend-related points and failed to reliably distinguish the two individual battery series.
+
+## Combined Diagnostics
+
+- Total CSV files: 7.
+- Total extracted numerical points: 1,959.
+- Total extracted curve segments: 87.
+- Relevant main capacity graphs recovered: 7 out of 7.
+- Missing numerical values: 0.
+- Completely duplicated rows within individual files: 0.
+- Negative cycle values: 0.
+- Ambiguous curve links: 1,339.
+- Ambiguity rate: Approximately 68.35%.
+- Points containing multiple candidate ridges: 1,125.
+- Multiple-ridge rate: Approximately 57.43%.
+- Likely legend-related false points: 185.
+- Identified legend contamination rate: Approximately 9.44%.
+- Points marked as needing review: 1,959.
+
+## Major Positive Findings
+
+1. Successful automatic identification of all seven main capacity-retention graphs.
+
+2. Successful handling of a complex six-panel scientific figure.
+
+3. Excellent separation of six legend-indexed battery series in Figure 2(a), despite the reuse of only three colours.
+
+4. Very good numerical coordinate agreement with the original graphs.
+
+5. Successful rejection of theoretical Coulombic efficiency curves from the main experimental extraction.
+
+6. Successful recovery of long-duration battery degradation trajectories exceeding 7000 equivalent full cycles.
+
+7. Successful recovery of portions of near-vertical end-of-life degradation.
+
+8. Structurally complete CSV outputs with useful diagnostic metadata.
+
+## Major Identified Problems
+
+1. Legend interference: A total of 185 points across the six Figure 3 panels appear to originate from legend symbols rather than genuine experimental data.
+
+2. Inconsistent individual series separation: Figure 2(a) successfully distinguished six independent trajectories, while the six Figure 3 panels predominantly used generic colour-based groups.
+
+3. Filled and hollow marker differentiation: The system did not consistently distinguish duplicate cells represented by filled and hollow markers of the same colour.
+
+4. Incomplete initial experimental measurements: Several trajectories were not recovered from their actual zero-cycle starting conditions.
+
+5. Incomplete final-stage recovery: Some severe degradation regions were missed, particularly for the faster-charged B-cell trajectories.
+
+6. Curve fragmentation: The seven CSV files contain 87 extracted segments, substantially exceeding the number of original cycling trajectories.
+
+7. High curve ambiguity: Approximately 68.35% of extracted points contain ambiguous curve links.
+
+8. Missing calendar-aging inset: The independent time-based calendar-aging graph in Figure 3(f) was not recovered as a separate dataset.
+
+9. Duplicate experiment risk: Figure 2(a) presents several of the same battery experiments that are shown again in Figure 3. Combining all CSV files without source-aware deduplication may duplicate experimental observations.
+
+10. Missing scientific metadata: The CSV files do not consistently preserve original cell identifiers, charging rates and experimental marker identities.
+
+## Recommended Improvements
+
+- Implement reliable internal legend detection and masking.
+- Generalize legend-indexed and marker-aware series extraction.
+- Distinguish filled, hollow, circular and diamond experimental markers.
+- Recover missing initial and final experimental measurements.
+- Improve individual trajectory reconstruction for closely overlapping duplicate-cell experiments.
+- Introduce robust line-style-aware curve association.
+- Detect and independently calibrate inset graphs.
+- Separate experimental observations from theoretical fitting curves and densely sampled connecting lines.
+- Identify repeated experimental datasets across different figures.
+- Preserve scientifically meaningful cell identifiers, charging rates, axis units and source provenance.
+- Improve curve-level uncertainty estimation and validation.
+
+## Final Conclusion
+
+Paper 41 represents a successful result for the Battery Graph Digitizer mini-project.
+
+The system automatically identified all seven main battery capacity-retention graphs and generated useful numerical data with very good approximate graphical agreement.
+
+The most significant achievement is the successful separation of six individual battery trajectories in Figure 2(a), even though the original graph uses only three colours. The result provides encouraging evidence that marker shape and legend information can improve scientific series identification beyond conventional colour-based extraction.
+
+The system also demonstrated successful exclusion of theoretical Coulombic efficiency curves, recovery of long-duration degradation trajectories and extraction of sharply declining end-of-life regions.
+
+Nevertheless, repeated legend contamination, incomplete individual curve reconstruction, missing initial measurements, curve fragmentation and the absence of an independently extracted calendar-aging inset remain important limitations.
+
+From an MSc mini-project perspective, Paper 41 is a strong demonstration of the developed system's capabilities. Further improvements should concentrate on generalizing marker-aware extraction, protecting against legend contamination and producing complete, independently identifiable experimental battery trajectories.
+
+
+# Paper 44 — Extraction Evaluation
+
+**Paper:** 44.pdf
+
+**Paper title:** Fast-charging effects on ageing for energy-optimized automotive LiNi₁/₃Mn₁/₃Co₁/₃O₂/graphite prismatic lithium-ion cells.
+
+**Publication year:** 2019.
+
+**Target figure:** Figure 2(a), PDF page 4, including its independent inset graph.
+
+**Graph complexity:** Extremely high (10/10).
+
+**Overall extraction score:** 73/100.
+
+**Mini-project performance rating:** 8.5/10.
+
+**Status:** Partially successful.
+
+## Extraction Overview
+
+The system successfully identified and digitized both the main battery capacity degradation graph and its inset graph.
+
+The main graph represents normalized battery capacity versus equivalent full cycles, while the inset represents normalized battery capacity versus cycling time in days.
+
+A total of two CSV files were generated, containing 1,583 extracted numerical points across 58 curve segments.
+
+The original graphs contain eight individual battery degradation trajectories representing duplicate-cell experiments conducted at charging rates of 1C, 2C, 3C and 4C.
+
+The trajectories use four main colours combined with filled and hollow diamond markers and different line styles.
+
+## Extraction 1 — Main Cycle-Based Graph
+
+**Score:** 74/100.
+
+**Extracted points:** 1,031.
+
+**Extracted segments:** 45.
+
+The system successfully recovered numerical data for all four main charging-rate colour groups.
+
+The extracted points were distributed as follows:
+
+- Blue: 211 points across ten segments.
+- Green: 457 points across eighteen segments.
+- Red: 237 points across thirteen segments.
+- Orange: 118 points across three segments.
+- Purple: eight points across one segment.
+
+The unexpected purple group is likely associated with colour misclassification rather than an independent experimental series.
+
+The extracted blue curves extended to approximately 3905 equivalent full cycles, with capacity values approaching 71%.
+
+The green group extended to approximately 5242 equivalent full cycles with a final capacity of approximately 71.08%, demonstrating successful recovery of the longest-duration degradation trajectory.
+
+The red group extended to approximately 2261 equivalent full cycles and contained capacity values as low as 66.59%, indicating successful recovery of substantial nonlinear degradation under 3C charging.
+
+The extracted values showed good approximate graphical agreement with the original battery degradation curves.
+
+However, the orange group corresponding to 4C charging was incompletely recovered. The original yellow/gold trajectories reach approximately 67% capacity or lower within a relatively small number of cycles, while the minimum extracted orange capacity was approximately 82.76%.
+
+This indicates that the most severe degradation region was not recovered.
+
+Initial capacity measurements were also incompletely extracted, particularly for the green 2C trajectories, whose maximum extracted capacity was only approximately 93.80%.
+
+The main CSV contained 841 ambiguous-link points, representing approximately 81.57% of the output, and 701 points with multiple candidate ridges.
+
+One negative cycle value of approximately −14.79 EFC was identified.
+
+## Extraction 2 — Time-Based Inset Graph
+
+**Score:** 72/100.
+
+**Extracted points:** 552.
+
+**Extracted segments:** 13.
+
+The system successfully identified the inset as a separate graph and independently calibrated its horizontal axis in days.
+
+The extracted data were distributed as follows:
+
+- Blue: 187 points across three segments.
+- Green: 210 points across six segments.
+- Red: 82 points across three segments.
+- Orange: 73 points across one segment.
+
+The blue curves extended to approximately 364.47 days, with capacity values around 73%.
+
+The green curves extended to approximately 361.73 days, reaching a capacity of approximately 70.57%.
+
+The red curves extended to approximately 150.06 days, reaching approximately 69% capacity.
+
+The orange curves were recovered over approximately 4.37–13.99 days, with capacity values ranging from 95.54% to 70.40%.
+
+The inset successfully recovered a greater portion of the rapidly degrading 4C battery trajectory than the main cycle-based representation. However, the complete lower degradation region approaching the inset's 60% capacity boundary was still not recovered.
+
+The shorter dashed red degradation trajectory was also incompletely recovered.
+
+The inset CSV contained 452 ambiguous-link points, representing approximately 81.88% of the output, and 312 points with multiple candidate ridges.
+
+## Major Positive Finding — Independent Inset Extraction
+
+The successful identification and independent calibration of the inset graph is a significant achievement.
+
+The original main graph and inset contain different horizontal coordinate systems:
+
+- Main graph: Equivalent full cycles.
+- Inset graph: Cycling time in days.
+
+They also have different vertical-axis ranges.
+
+The system correctly generated separate CSV files rather than interpreting inset coordinates using the main graph's axis calibration.
+
+No obvious major mixing of the two coordinate systems was identified.
+
+The neighboring Figure 2(b), which represents direct current internal resistance rather than capacity, was correctly excluded.
+
+This demonstrates promising capability in nested scientific graph identification and independent coordinate calibration.
+
+## Combined Diagnostics
+
+- Total CSV files: 2.
+- Total extracted points: 1,583.
+- Total extracted curve segments: 58.
+- Relevant graph representations recovered: 2 out of 2.
+- Main charging-rate colour groups detected: 4 out of 4.
+- Original underlying battery experiments: 8.
+- Verified complete individual battery trajectories: Not established.
+- Missing numerical values: 0.
+- Completely duplicated rows within individual CSV files: 0.
+- Negative cycle values: 1.
+- Unexpected purple points: 8.
+- Ambiguous curve links: 1,293.
+- Ambiguity rate: Approximately 81.68%.
+- Points containing multiple candidate ridges: 1,013.
+- Multiple-ridge rate: Approximately 63.99%.
+- Points marked as needing review: 1,583.
+
+## Positive Findings
+
+1. Correct automatic identification of the relevant battery capacity degradation figure.
+
+2. Successful independent detection and extraction of an inset graph.
+
+3. Successful calibration of two different horizontal coordinate systems.
+
+4. Good numerical agreement between extracted coordinates and visible degradation trajectories.
+
+5. Successful identification of all four primary charging-rate colour groups.
+
+6. Recovery of long-duration degradation trajectories extending beyond 5000 equivalent full cycles.
+
+7. Recovery of portions of severe nonlinear degradation under 3C charging.
+
+8. Partial recovery of near-vertical degradation under 4C charging.
+
+9. Successful exclusion of the neighboring internal-resistance subplot.
+
+10. Structurally complete CSV outputs with diagnostic metadata.
+
+## Major Identified Problems
+
+1. Incomplete 4C degradation recovery: The most severely degraded regions of the yellow/gold curves were not successfully recovered, particularly in the main cycle-based plot.
+
+2. Near-vertical curve handling: Rapidly degrading battery curves with substantially different capacity values over very small horizontal intervals remain difficult to extract.
+
+3. Incomplete initial measurements: Several original trajectories were not recovered from their actual initial capacity near 100%.
+
+4. Individual battery series separation: The system identifies four main charging-rate colour groups but does not reliably reconstruct eight independent battery trajectories.
+
+5. Marker-style differentiation: Filled and hollow diamond markers were not consistently distinguished.
+
+6. Line-style differentiation: Solid and dashed experimental trajectories were not reliably associated with individual battery experiments.
+
+7. Curve fragmentation: The original trajectories resulted in 58 extracted segments across both graphical representations.
+
+8. High curve ambiguity: Approximately 81.68% of all extracted points contain ambiguous curve links.
+
+9. Colour misclassification: Eight unexpected purple points were generated in the main graph.
+
+10. Negative cycle coordinate: One physically inappropriate negative cycle value was extracted.
+
+11. Missing scientific metadata: The system did not associate the original cell identifiers and charging rates with their extracted trajectories.
+
+12. Shared legend association: The relevant legend is located in the neighboring resistance subplot and was not associated with the extracted capacity graphs.
+
+13. Experimental measurement identification: The exported numerical points are not explicitly distinguished as original experimental markers or interpolated graphical line samples.
+
+14. Duplicate experiment risk: The main graph and inset represent the same underlying battery experiments against different horizontal quantities and should not be treated as independent experimental datasets.
+
+## Recommended Improvements
+
+- Improve near-vertical curve tracing and sampling.
+- Recover the complete rapidly degrading 4C battery trajectories.
+- Introduce independent diamond-marker detection.
+- Distinguish filled and hollow experimental markers.
+- Combine colour and line-style information for scientific series identification.
+- Improve same-colour multi-trajectory tracking.
+- Recover overlapping initial capacity measurements.
+- Improve curve-fragment association and merging.
+- Detect and associate shared legends across neighboring subplots.
+- Preserve battery cell identifiers, charging rates, axis quantities and units.
+- Improve colour classification and uncertainty estimation.
+- Introduce context-aware physical range validation.
+- Preserve separate coordinate systems for main plots and inset graphs.
+
+## Final Conclusion
+
+Paper 44 represents a meaningful improvement in the automatic graph digitization pipeline.
+
+The system successfully identified and extracted both the main capacity-versus-cycle graph and the embedded capacity-versus-time inset, generating 1,583 numerical points with generally good graphical agreement.
+
+The independent inset extraction is a particularly significant achievement because it demonstrates successful handling of nested scientific graphs with different coordinate systems.
+
+However, incomplete recovery of the rapidly degrading 4C trajectories, missing initial measurements, high ambiguity, curve fragmentation and unresolved individual battery identities prevent the output from being considered a complete scientific dataset.
+
+From an MSc mini-project perspective, Paper 44 provides strong evidence of progress in automatic figure identification, axis calibration and complex scientific graph extraction. Further improvements should concentrate on near-vertical curve tracking, experimental marker recognition and independent trajectory reconstruction.
+
+
+### Paper 46 — Extraction Result and Evaluation
+
+The automated graph digitization system successfully processed four capacity degradation figures from the research paper by Käbitz et al. (2013), generating four structured CSV files containing a total of 2,147 numerical data rows. The extracted data included calendar ageing characteristics at different temperatures and states of charge, comparisons between cycle and calendar ageing, individual experimental measurements, and fitted degradation models.
+
+The system demonstrated good axis calibration, accurate curve tracing, experimental marker detection, and preservation of temperature-dependent battery degradation behaviour. Quantitative validation against the published square-root-of-time degradation equation produced a mean absolute error of approximately 0.125 percentage points for four selected comparisons at approximately 400 days, demonstrating strong agreement between the digitized fitted curves and the mathematical reference.
+
+The primary limitations included incomplete separation of overlapping and same-colour curves, difficulty distinguishing solid and dashed lines, incomplete experimental marker recovery, and insufficient differentiation between experimental measurements and fitted models. A total of 686 rows were flagged with ambiguous links, while 1,225 rows contained multiple detected ridges, indicating the need for further curve classification and verification.
+
+Overall, the extraction was considered successful, achieving an estimated extraction quality score of 81/100 and an MSc mini-project suitability rating of 9/10. This result demonstrates the feasibility of automated numerical data recovery from complex battery degradation graphs while highlighting opportunities for improved curve identification, semantic classification, and extraction reliability.

@@ -1,0 +1,84 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        695,
+        1,
+        1192,
+        405
+      ],
+      "x_label_ocr": "0 400 800 1200 1600 2000\nZ’ (ohm)\nTET Tee",
+      "y_label_ocr": "-Z\" (ohm) >\n3 8 8 ~\n> o o i=)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 4.237899437817123,
+        "offset": -2950.075434332044,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -1.0443840497377677,
+        "offset": 422.62786660243415,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        80,
+        2,
+        577,
+        405
+      ],
+      "x_label_ocr": "0 200 400 600 800\nZ' (ohm)\nne sp a oe",
+      "y_label_ocr": "-Z\" (ohm) >\n3 8 8 ~\n> o o i=)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.814880538205952,
+        "offset": -147.18648226909465,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -1.0443840497377677,
+        "offset": 422.62786660243415,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1278,
+        4,
+        1773,
+        408
+      ],
+      "x_label_ocr": "Po\nae a\nP ew\n—_ w",
+      "y_label_ocr": "-Z\" (ohm) >\n3 8 8 ~\n> o o i=)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -1.0443840497377677,
+        "offset": 422.62786660243415,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

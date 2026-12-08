@@ -1,0 +1,85 @@
+{
+  "id": "auto_1",
+  "box": [
+    276,
+    206,
+    1016,
+    539
+  ],
+  "x_label_ocr": "~~ lull Rll One\n“0 500 1000 1500 2000 2500 3000 3500\nFull Cycle Equivalents in #",
+  "y_label_ocr": "Relative Capacity in %\n> 90 © ° 3 ¢\n5 a 3 a S is",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 4.875773620106254,
+    "offset": -1352.2109657926046,
+    "ticks": 8
+  },
+  "y_fit": {
+    "slope": -0.07483788153090705,
+    "offset": 120.43373880610577,
+    "ticks": 5
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      276,
+      -6.497446643278408
+    ],
+    [
+      1016,
+      3601.5750322353497
+    ]
+  ],
+  "y_calibration": [
+    [
+      206,
+      105.01713521073891
+    ],
+    [
+      539,
+      80.09612066094687
+    ]
+  ],
+  "exclude": [],
+  "extracted_groups": [
+    {
+      "group": "orange",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 18,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        99,
+        145,
+        118
+      ],
+      "segments": 10,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 12,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 1262,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 4.875773620106255,
+    "capacity_per_pixel_at_top": 0.07483788153091098
+  }
+}

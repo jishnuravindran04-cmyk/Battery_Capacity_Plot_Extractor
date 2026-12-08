@@ -1,0 +1,125 @@
+{
+  "page": 3,
+  "image_index": 0,
+  "image": "p3_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        886,
+        95,
+        1274,
+        182
+      ],
+      "x_label_ocr": "—\n| t :\n(aarms)) —™ /\\",
+      "y_label_ocr": "id\nBR",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        869,
+        354,
+        1375,
+        456
+      ],
+      "x_label_ocr": "10°® 10% 107 10°\nt/s",
+      "y_label_ocr": "¢\n° 2",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        188,
+        588,
+        660,
+        721
+      ],
+      "x_label_ocr": "eo Sf",
+      "y_label_ocr": "Q\n4",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        885,
+        601,
+        1273,
+        687
+      ],
+      "x_label_ocr": "a\nT\n| (aarms)) —™ /\\",
+      "y_label_ocr": "o\nfoe}\n—___",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        163,
+        757,
+        679,
+        911
+      ],
+      "x_label_ocr": "0 2 4 6 8 10\nRe /mQ",
+      "y_label_ocr": "Im /\n° n",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.019374420188435413,
+        "offset": -3.1856925296139584,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        869,
+        801,
+        1375,
+        962
+      ],
+      "x_label_ocr": "10°® 10% 107 10°\nt/s",
+      "y_label_ocr": "alf),\no sm 4%",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

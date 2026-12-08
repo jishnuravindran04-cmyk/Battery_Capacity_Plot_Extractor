@@ -1,0 +1,34 @@
+{
+  "page": 6,
+  "image_index": -1,
+  "image": "p6_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        669,
+        1142,
+        1182,
+        1530
+      ],
+      "x_label_ocr": "0 0.2 0.4 0.6 0.8 1\nStoichiometry x in Li,C,",
+      "y_label_ocr": "Potential versus Li‘/Li [V]\noso Ss 8g 8\n> nN nN rept CO —_",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0019684872282673864,
+        "offset": -1.3260999854227125,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0025248661055853098,
+        "offset": 3.8770084162203515,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

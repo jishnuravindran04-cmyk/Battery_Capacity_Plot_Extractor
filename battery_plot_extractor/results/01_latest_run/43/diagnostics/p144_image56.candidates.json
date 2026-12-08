@@ -1,0 +1,26 @@
+{
+  "page": 144,
+  "image_index": 56,
+  "image": "p144_image56.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        416,
+        196
+      ],
+      "x_label_ocr": "SOn? OC",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

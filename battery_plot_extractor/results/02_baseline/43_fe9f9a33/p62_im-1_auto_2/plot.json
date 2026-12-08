@@ -1,0 +1,95 @@
+{
+  "id": "auto_2",
+  "box": [
+    710,
+    310,
+    1079,
+    757
+  ],
+  "x_label_ocr": "0 200 400 600 800 1000\nStorage Time in Days\noe of el et ODEO RM ow! ENG AAr",
+  "y_label_ocr": "Relative Capacity in %\n3 3\n> gs ¢g g g 8 8",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 2.7110647561581724,
+    "offset": -1925.4992685095121,
+    "ticks": 6
+  },
+  "y_fit": {
+    "slope": -0.029045549387226286,
+    "offset": 112.01031960649911,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      710,
+      -0.6432916372098134
+    ],
+    [
+      1079,
+      999.739603385156
+    ]
+  ],
+  "y_calibration": [
+    [
+      310,
+      103.00619929645896
+    ],
+    [
+      757,
+      90.02283872036881
+    ]
+  ],
+  "exclude": [],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        192,
+        103,
+        86
+      ],
+      "segments": 6,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 4,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        140,
+        191,
+        95
+      ],
+      "segments": 8,
+      "identity": "colour family only"
+    },
+    {
+      "group": "pink",
+      "rgb": [
+        182,
+        82,
+        85
+      ],
+      "segments": 9,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 810,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 2.711064756158173,
+    "capacity_per_pixel_at_top": 0.02904554938722015
+  }
+}

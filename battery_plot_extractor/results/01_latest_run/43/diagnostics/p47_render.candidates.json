@@ -1,0 +1,26 @@
+{
+  "page": 47,
+  "image_index": -1,
+  "image": "p47_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        355,
+        479,
+        930,
+        874
+      ],
+      "x_label_ocr": "a\n).01 0.1 1 10 100\nParticle Diamater in um",
+      "y_label_ocr": "Relative Particle Volume in %\n> a 3 C",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

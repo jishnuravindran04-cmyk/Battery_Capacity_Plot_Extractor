@@ -1,0 +1,30 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        46,
+        3,
+        1011,
+        760
+      ],
+      "x_label_ocr": "1.2 1.0 0.8 0.6 0.4\nd spacing/A",
+      "y_label_ocr": "Intensity/(.a.u.)}",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.0009356711322802602,
+        "offset": 1.3443734647606558,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

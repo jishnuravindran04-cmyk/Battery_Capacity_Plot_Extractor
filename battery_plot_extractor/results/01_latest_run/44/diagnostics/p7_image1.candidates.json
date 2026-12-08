@@ -1,0 +1,111 @@
+{
+  "page": 7,
+  "image_index": 1,
+  "image": "p7_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        93,
+        10,
+        702,
+        481
+      ],
+      "x_label_ocr": "2 Sn\n0 30 60 90 120 150\nSpecific capacity / mAh g\"!",
+      "y_label_ocr": "Voltage /V &\nSo = = WW oF\n> nan KN O&O BY A WN",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.24965766873970138,
+        "offset": -24.81756185338866,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.009568268473232253,
+        "offset": 4.6051553463428725,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        850,
+        14,
+        1458,
+        477
+      ],
+      "x_label_ocr": "a a\n0 50 100 150 200 250 300\nSpecific Capacity / mAh g\"!",
+      "y_label_ocr": "Voltage /V ice\nSo = = WW oF\n9 Dn NH &© B WY A N",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.4981485455423762,
+        "offset": -425.9331954392866,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.009568268473232253,
+        "offset": 4.6051553463428725,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        96,
+        600,
+        701,
+        1046
+      ],
+      "x_label_ocr": ":\n0 30 60 90 120 150\nSpecific capacity / mAh g\"!",
+      "y_label_ocr": "Electrode potential / V vs Lili’ £\n) w w i",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.24965766873970138,
+        "offset": -24.81756185338866,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        856,
+        604,
+        1461,
+        1050
+      ],
+      "x_label_ocr": "_—————————————————————\n0 50 100 150 200 250 300\nSpecific Capacity / mAh g\"!",
+      "y_label_ocr": "Electrode potential /V vs Li/Li’ £\n.) w w 4",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.4981485455423762,
+        "offset": -425.9331954392866,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0035874198997238324,
+        "offset": 6.566195672574196,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

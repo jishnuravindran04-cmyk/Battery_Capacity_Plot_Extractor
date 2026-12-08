@@ -1,0 +1,26 @@
+{
+  "page": 6,
+  "image_index": 1,
+  "image": "p6_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        28,
+        1171,
+        834
+      ],
+      "x_label_ocr": "SaaS aS",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

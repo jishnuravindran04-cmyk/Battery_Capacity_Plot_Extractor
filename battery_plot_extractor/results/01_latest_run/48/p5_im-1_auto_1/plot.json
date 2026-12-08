@@ -1,0 +1,78 @@
+{
+  "id": "auto_1",
+  "box": [
+    599,
+    555,
+    1192,
+    900
+  ],
+  "x_label_ocr": "“0 100 200 300 400 500 600 700 800 900\nCycles\nhe discharge capacity and the State-of-Health (Sok",
+  "y_label_ocr": "Discharge capacity [Ah]\ny RO RB\nee\nee ee ee es ee",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 1.5209097786295573,
+    "offset": -912.4606439696064,
+    "ticks": 9
+  },
+  "y_fit": {
+    "slope": -0.003451031678331145,
+    "offset": 22.514294941203573,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      599,
+      -1.4356865705015025
+    ],
+    [
+      1192,
+      900.4638121568261
+    ]
+  ],
+  "y_calibration": [
+    [
+      555,
+      20.59897235972979
+    ],
+    [
+      900,
+      19.40836643070554
+    ]
+  ],
+  "y_unit": "Ah",
+  "secondary_y_axis": {
+    "fit": {
+      "slope": -0.01743015207981296,
+      "offset": 110.68948635448247,
+      "ticks": 6
+    },
+    "primary_hue": 113,
+    "secondary_hue": 0
+  },
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "blue",
+      "rgb": [
+        109,
+        109,
+        254
+      ],
+      "segments": 5,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 145,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.5209097786295573,
+    "capacity_per_pixel_at_top": 0.0034510316783311623
+  }
+}

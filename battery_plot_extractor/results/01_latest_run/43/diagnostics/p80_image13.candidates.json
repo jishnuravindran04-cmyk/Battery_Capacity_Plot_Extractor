@@ -1,0 +1,26 @@
+{
+  "page": 80,
+  "image_index": 13,
+  "image": "p80_image13.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        14,
+        371,
+        422
+      ],
+      "x_label_ocr": "EBPRRPREE ESET LSE SSOP SESSSSEE STS OSESSPESSSEESTESPEESSEETESEPTESSEEESSEESTESSS",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

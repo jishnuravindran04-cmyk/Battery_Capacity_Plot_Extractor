@@ -1,0 +1,113 @@
+{
+  "page": 9,
+  "image_index": 1,
+  "image": "p9_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        971,
+        18,
+        1760,
+        697
+      ],
+      "x_label_ocr": "0 1000 2000 3000 400\nNin af WNV)I Cwelec (#)",
+      "y_label_ocr": "Relative Capacity Degradation (%)\noN BD wm SN KK CG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 5.0769178367819245,
+        "offset": -4935.814042119545,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.025010751441502038,
+        "offset": 16.546994247473236,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          971,
+          25,
+          1704,
+          335
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        113,
+        19,
+        896,
+        699
+      ],
+      "x_label_ocr": "0 1000 2000 3000 400\nNo. of HDV1 Cvcles (#)",
+      "y_label_ocr": "Relative Capacity Degradation (%)\noN BD wo S NH BR EC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 5.118756076768239,
+        "offset": -582.7876914035778,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.025010751441502038,
+        "offset": 16.546994247473236,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          113,
+          25,
+          839,
+          335
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        171,
+        35,
+        831,
+        270
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "—_  —\n> NF\n—— a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1036,
+        35,
+        1696,
+        270
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "—_  —\n> NF\n—— a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "page": 1,
+  "image_index": -1,
+  "image": "p1_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        332,
+        185,
+        1420,
+        374
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "™ DE &= BeAmwyee\nS ie Avior",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        942,
+        1223,
+        1591,
+        1491
+      ],
+      "x_label_ocr": "(La A i Ls,",
+      "y_label_ocr": "= EE = =\n3 228\n8 ee f\nga\n°\n&\n®",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "page": 12,
+  "image_index": 1,
+  "image": "p12_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        153,
+        13,
+        682,
+        495
+      ],
+      "x_label_ocr": "Pristine Cell 18 Cell 13",
+      "y_label_ocr": "Gr|Li capacity (mAh-cm™~)\n) N N N\n> N os) «",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0006249999999999976,
+        "offset": 2.9106249999999996,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          513,
+          356,
+          661,
+          495
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        578,
+        366,
+        653,
+        446
+      ],
+      "x_label_ocr": ".",
+      "y_label_ocr": "i <-~",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        153,
+        694,
+        682,
+        1175
+      ],
+      "x_label_ocr": "Pristine Cell 18 Cell 13",
+      "y_label_ocr": "ee | oe OS OE Ae Re Meee\n\n> N NON N\niN iN iN N re\n> KB DBD © x",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.020833144954924714,
+        "offset": 66.53453654390408,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          153,
+          753,
+          273,
+          957
+        ],
+        [
+          513,
+          871,
+          661,
+          1019
+        ]
+      ]
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        165,
+        763,
+        265,
+        892
+      ],
+      "x_label_ocr": "a",
+      "y_label_ocr": "~)\n\n. ON\ne) oa\n—>eor",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        578,
+        881,
+        653,
+        954
+      ],
+      "x_label_ocr": ".",
+      "y_label_ocr": "Gh.",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

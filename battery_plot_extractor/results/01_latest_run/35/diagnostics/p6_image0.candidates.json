@@ -1,0 +1,169 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        118,
+        9,
+        660,
+        680
+      ],
+      "x_label_ocr": "0 1000 2000 3000 4000 500\nEFC",
+      "y_label_ocr": "‘% Initial Capacity ‘% Initial Capacity\n0 oo © © 8S oo wo © © ¢\n> aA OG a Sd Oo aA © a ¢€",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 9.212291768683638,
+        "offset": -1094.4088051008332,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0761611972331383,
+        "offset": 100.76156846822015,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        802,
+        9,
+        1345,
+        680
+      ],
+      "x_label_ocr": "0 200 400 600 800 1001\nEFC",
+      "y_label_ocr": "‘% Initial Capacity ‘% Initial Capacity\n0 oo © © 8S oo wo © © ¢\n> aA OG a Sd Oo aA © a ¢€",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.840770785705436,
+        "offset": -1477.6781128922776,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.0761611972331383,
+        "offset": 100.76156846822015,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1498,
+        9,
+        2043,
+        680
+      ],
+      "x_label_ocr": "0 200 400 600 800 100(\nEFC",
+      "y_label_ocr": "‘% Initial Capacity ‘% Initial Capacity\n0 oo © © 8S oo wo © © ¢\n> aA OG a Sd Oo aA © a ¢€",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.84137746885879,
+        "offset": -2760.005360492082,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0761611972331383,
+        "offset": 100.76156846822015,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        119,
+        418,
+        661,
+        1094
+      ],
+      "x_label_ocr": "0 1000 2000 3000 4000 500\nEFC",
+      "y_label_ocr": "‘% Initial Capacity ‘% Initial Capacity\n0 om © © 8S @o@ M7 © © ¢\n> a o a =) _oO a oO a ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 9.212291768683638,
+        "offset": -1094.4088051008332,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.07616119723313837,
+        "offset": 131.89245783726548,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        803,
+        418,
+        1345,
+        1094
+      ],
+      "x_label_ocr": "0 200 400 600 800 1001\nEFC",
+      "y_label_ocr": "‘% Initial Capacity ‘% Initial Capacity\n0 om © © 8S @o@ M7 © © ¢\n> a o a =) _oO a oO a ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.840770785705436,
+        "offset": -1477.6781128922776,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.07616119723313837,
+        "offset": 131.89245783726548,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1499,
+        418,
+        2043,
+        1094
+      ],
+      "x_label_ocr": "0 200 400 600 800 100(\nEFC",
+      "y_label_ocr": "‘% Initial Capacity ‘% Initial Capacity\n0 om © © 8S @o@ M7 © © ¢\n> a o a =) _oO a oO a ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.84137746885879,
+        "offset": -2760.005360492082,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.07616119723313837,
+        "offset": 131.89245783726548,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

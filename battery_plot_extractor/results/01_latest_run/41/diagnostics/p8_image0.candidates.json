@@ -1,0 +1,75 @@
+{
+  "page": 8,
+  "image_index": 0,
+  "image": "p8_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        164,
+        531,
+        460,
+        1062
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "a\nNh wo 4 a D\n(=) jo) j=) 5 So\nOo oO Oo Oo Oo\n\na a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          253,
+          538,
+          422,
+          913
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        318,
+        548,
+        414,
+        848
+      ],
+      "x_label_ocr": "sing\nyility:",
+      "y_label_ocr": "a um NNN\nS$ 66066\nCc = 0 = 06d\n702% BN",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": 0.03194814805363815,
+        "offset": -6.5250647511387,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        674,
+        943,
+        771,
+        1122
+      ],
+      "x_label_ocr": "1\n———",
+      "y_label_ocr": "+e\naN",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

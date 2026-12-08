@@ -1,0 +1,34 @@
+{
+  "page": 6,
+  "image_index": 4,
+  "image": "p6_image4.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        122,
+        12,
+        924,
+        450
+      ],
+      "x_label_ocr": "|00 90 80 70\nC/4 capacity retention (%)",
+      "y_label_ocr": "Normalized DCiR (%)\ns 2 8 B FE g\n> oO oO oO fo} Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": -0.03739703229235138,
+        "offset": 104.61474343733835,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.11411014370816637,
+        "offset": 151.599733066901,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

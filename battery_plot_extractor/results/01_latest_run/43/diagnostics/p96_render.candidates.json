@@ -1,0 +1,45 @@
+{
+  "page": 96,
+  "image_index": -1,
+  "image": "p96_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        207,
+        669,
+        737,
+        1040
+      ],
+      "x_label_ocr": "ure 56: Picture of the down facing side of ano\nare AAananih,s fram tha rnsrlian anaAinn at OSE? f an",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        780,
+        695,
+        1081,
+        1055
+      ],
+      "x_label_ocr": "e 14 from the cell with 90%\n11C/1C at 80% DOD and 50%",
+      "y_label_ocr": ">) Ea",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

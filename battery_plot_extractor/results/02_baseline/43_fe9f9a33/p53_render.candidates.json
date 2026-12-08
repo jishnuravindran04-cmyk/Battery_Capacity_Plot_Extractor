@@ -1,0 +1,54 @@
+{
+  "page": 53,
+  "image_index": -1,
+  "image": "p53_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        277,
+        203,
+        1023,
+        505
+      ],
+      "x_label_ocr": "0 100 200 300 400 500 600 700 800 900 1000\nAgeing Time in d",
+      "y_label_ocr": "Relative Capacity in %\n> © © S S Ss &\nJ ao oOo o = ny G",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.343180545729301,
+        "offset": -373.25051570755403,
+        "ticks": 11
+      },
+      "y_fit": {
+        "slope": -0.019858036166976508,
+        "offset": 107.03967382119313,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          277,
+          -1.189504540537655
+        ],
+        [
+          1023,
+          1000.8231825735206
+        ]
+      ],
+      "y_calibration": [
+        [
+          203,
+          103.0084924792969
+        ],
+        [
+          505,
+          97.01136555687
+        ]
+      ],
+      "exclude": []
+    }
+  ]
+}

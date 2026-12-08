@@ -1,0 +1,80 @@
+{
+  "page": 10,
+  "image_index": -1,
+  "image": "p10_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        226,
+        210,
+        829,
+        1484
+      ],
+      "x_label_ocr": "0.05 20.5 21018 0 R28 30 SB\nCapacity (Ah)",
+      "y_label_ocr": "a2 a F\nCell Voltage (V) =8 ® ae Resistance (Q cm’)\nae 5\n: 2 NS a fes8h ve 8 @ @8 §\nn o a o a Boe & () o o So So <\nSA ASP iad Me eo Rae a eee Pee ee er wos ey es Te Ta",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.005870203376616104,
+        "offset": -1.3786009808081219,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.20354712983158088,
+        "offset": 143.0094375079533,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1006,
+        1018,
+        1613,
+        1481
+      ],
+      "x_label_ocr": "I DR Ee |\n00-08 10-18 ae BB Se Cae\nCapacity (Ah)",
+      "y_label_ocr": "Cell Voltage (V)\nJ » » S 3",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.005845505367735987,
+        "offset": -5.947799881137326,
+        "ticks": 8
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        246,
+        1609,
+        839,
+        2091
+      ],
+      "x_label_ocr": "—f —. .- © fe = = we, ewe ee. oS Yh hr?\n0 500 1000 1500 2000\nCycle Number",
+      "y_label_ocr": "Discharge Capacity (Ah)\nOO 7 ee anemones Miike Ne gs eng",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 3.5498730702999612,
+        "offset": -936.2780771709888,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

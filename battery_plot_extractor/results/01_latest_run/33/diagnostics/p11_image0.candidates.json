@@ -1,0 +1,30 @@
+{
+  "page": 11,
+  "image_index": 0,
+  "image": "p11_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        82,
+        30,
+        641,
+        766
+      ],
+      "x_label_ocr": "2.8 3 3.2 3.4 3.6 3.8 4 4.2\nVoltage (V)",
+      "y_label_ocr": "2 Incremental a\nCapacity (Ah/V)\na ° a wp °o a yp a ° a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0024629705858988517,
+        "offset": 2.5985527655610205,
+        "ticks": 8
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

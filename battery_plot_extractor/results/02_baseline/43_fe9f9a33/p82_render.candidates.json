@@ -1,0 +1,84 @@
+{
+  "page": 82,
+  "image_index": -1,
+  "image": "p82_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        289,
+        586,
+        1020,
+        1013
+      ],
+      "x_label_ocr": "I\n0 100 200 300 400 500 600 700 800 900\nAgeing Time in d",
+      "y_label_ocr": "Relative Capacity in %\ns gs gg g gg 8 8",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.232491883160598,
+        "offset": -356.85081131108564,
+        "ticks": 10
+      },
+      "y_fit": {
+        "slope": -0.030467791665285335,
+        "offset": 120.88565460995262,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          289,
+          -0.6606570776727949
+        ],
+        [
+          1020,
+          900.2909095127243
+        ]
+      ],
+      "y_calibration": [
+        [
+          586,
+          103.03152869409541
+        ],
+        [
+          1013,
+          90.02178165301858
+        ]
+      ],
+      "exclude": [
+        [
+          289,
+          856,
+          448,
+          1013
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        302,
+        866,
+        440,
+        999
+      ],
+      "x_label_ocr": "es no\n) 100 201",
+      "y_label_ocr": "Rela\n© ©\nny\n\n—_——-",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.2752482332945698,
+        "offset": -370.05438769120644,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

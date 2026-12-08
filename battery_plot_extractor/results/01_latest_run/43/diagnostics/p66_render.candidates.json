@@ -1,0 +1,104 @@
+{
+  "page": 66,
+  "image_index": -1,
+  "image": "p66_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        247,
+        434,
+        1049,
+        630
+      ],
+      "x_label_ocr": "I\n0 100 200 300 400 500 600 700 800 900 1000\nAgeing Time in days",
+      "y_label_ocr": "‘elative Capacity in 9\n9 8 8",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.2495014626128893,
+        "offset": -310.3016985044589,
+        "ticks": 11
+      },
+      "y_fit": {
+        "slope": -0.030634133261831276,
+        "offset": 117.33456227376323,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          247,
+          -1.6748372390752593
+        ],
+        [
+          1049,
+          1000.4253357764619
+        ]
+      ],
+      "y_calibration": [
+        [
+          434,
+          104.03934843812846
+        ],
+        [
+          630,
+          98.03505831880952
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        247,
+        714,
+        1049,
+        910
+      ],
+      "x_label_ocr": "I\n0 100 200 300 400 500 600 700 800 900 1000\nAgeing Time in days",
+      "y_label_ocr": "ck-Up Temperature i\n> y NY NY A\n> fF A BD -",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.2495014626128893,
+        "offset": -310.3016985044589,
+        "ticks": 11
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        247,
+        994,
+        1049,
+        1189
+      ],
+      "x_label_ocr": "I\n0 100 200 300 400 500 600 700 800 900 1000\nAgeing Time in days",
+      "y_label_ocr": "ix. Device Voltage in\n= = »p\n> a os a eC",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.2495014626128893,
+        "offset": -310.3016985044589,
+        "ticks": 11
+      },
+      "y_fit": {
+        "slope": -0.10308913135893392,
+        "offset": 122.59069009494065,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

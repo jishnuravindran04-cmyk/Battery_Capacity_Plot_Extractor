@@ -1,0 +1,88 @@
+{
+  "page": 146,
+  "image_index": -1,
+  "image": "p146_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        234,
+        442,
+        448,
+        805
+      ],
+      "x_label_ocr": "“0 500 100¢\nStorage Time in days\nnm oy",
+      "y_label_ocr": "Al in pmol cm?\noocgoee?eetgs s\ne°eg880 85 0 6 «\n\n> 32 N ®O KB GA BD JN oO",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 4.672863184097705,
+        "offset": -1097.3403984307317,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.00022041837782340847,
+        "offset": 0.1775827772073921,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        547,
+        442,
+        760,
+        805
+      ],
+      "x_label_ocr": "“0 500 1000\nStorage Time in days\ntee ee ete",
+      "y_label_ocr": "Al in pmol cm?\noocgoee?eetgs s\ne°eg880 85 0 6 «\n\n> 32 N ®O KB GA BD JN oO",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 4.705804194255592,
+        "offset": -2577.595943043156,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.00022041837782340847,
+        "offset": 0.1775827772073921,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        859,
+        442,
+        1073,
+        805
+      ],
+      "x_label_ocr": "0 500 1000\nStorage Time in days\ner",
+      "y_label_ocr": "Al in pmol cm?\noocgoee?eetgs s\ne°eg880 85 0 6 «\n\n> 32 N ®O KB GA BD JN oO",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 4.661996218240826,
+        "offset": -4004.2653461903446,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.00022041837782340847,
+        "offset": 0.1775827772073921,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

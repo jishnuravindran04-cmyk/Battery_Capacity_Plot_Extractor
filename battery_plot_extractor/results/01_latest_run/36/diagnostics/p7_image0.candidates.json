@@ -1,0 +1,499 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        78,
+        39,
+        368,
+        326
+      ],
+      "x_label_ocr": "Sr\n0 02 04 06 08 1\nRel. discharge capacity",
+      "y_label_ocr": "dV-dq'!\ni=) = i.\n> a = A N UG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003458921303665091,
+        "offset": -0.26794248662044823,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.008695652173913042,
+        "offset": 2.852173913043477,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        477,
+        39,
+        768,
+        326
+      ],
+      "x_label_ocr": "3 3.5 4\nVoltage (V)",
+      "y_label_ocr": "dV-dq'!\ni=) = i.\n> a = A N UG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008695652173913042,
+        "offset": 2.852173913043477,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        878,
+        39,
+        1166,
+        326
+      ],
+      "x_label_ocr": "04 06 08 1 1.2\nRelative Z\nReal",
+      "y_label_ocr": "dV-dq'!\ni=) = i.\n> a = A N UG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003141751483262093,
+        "offset": -2.3596594667166872,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.008695652173913042,
+        "offset": 2.852173913043477,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1277,
+        39,
+        1567,
+        326
+      ],
+      "x_label_ocr": "Sn\n10% 10° 10% 107 10°\nT(s)",
+      "y_label_ocr": "dV-dq'!\ni=) = i.\n> a = A N UG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008695652173913042,
+        "offset": 2.852173913043477,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1678,
+        39,
+        1969,
+        326
+      ],
+      "x_label_ocr": "9\nte) 0.5 1\nState of charge",
+      "y_label_ocr": "dV-dq'!\ni=) = i.\n> a = A N UG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008695652173913042,
+        "offset": 2.852173913043477,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        78,
+        454,
+        368,
+        741
+      ],
+      "x_label_ocr": "Sr\n0 02 04 06 08 1\nRel. discharge capacity",
+      "y_label_ocr": "dV-dq\"!\nOo = i.\n> Oo >= GH Nn oC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003458921303665091,
+        "offset": -0.26794248662044823,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.008714583161931763,
+        "offset": 6.473122124409056,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        477,
+        454,
+        768,
+        741
+      ],
+      "x_label_ocr": "3 3.5 4\nVoltage (V)",
+      "y_label_ocr": "dV-dq\"!\nOo = i.\n> Oo >= GH Nn oC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008714583161931763,
+        "offset": 6.473122124409056,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        878,
+        454,
+        1166,
+        741
+      ],
+      "x_label_ocr": "04 06 08 1 1.2\nRelative Z\nReal",
+      "y_label_ocr": "dV-dq\"!\nOo = i.\n> Oo >= GH Nn oC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003141751483262093,
+        "offset": -2.3596594667166872,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.008714583161931763,
+        "offset": 6.473122124409056,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        1277,
+        454,
+        1567,
+        741
+      ],
+      "x_label_ocr": "Sn\n10% 10° 10% 107 10°\nT(s)",
+      "y_label_ocr": "dV-dq\"!\nOo = i.\n> Oo >= GH Nn oC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008714583161931763,
+        "offset": 6.473122124409056,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        1678,
+        454,
+        1969,
+        741
+      ],
+      "x_label_ocr": "9\nte) 0.5 1\nState of charge",
+      "y_label_ocr": "dV-dq\"!\nOo = i.\n> Oo >= GH Nn oC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008714583161931763,
+        "offset": 6.473122124409056,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_11",
+      "box": [
+        78,
+        870,
+        368,
+        1157
+      ],
+      "x_label_ocr": "Sr\n0 02 04 06 08 1\nRel. discharge capacity",
+      "y_label_ocr": "dV-dq\"'\ni = N\n> a = A NY CG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003458921303665091,
+        "offset": -0.26794248662044823,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.008714583161931782,
+        "offset": 10.091126567137747,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_12",
+      "box": [
+        477,
+        870,
+        767,
+        1156
+      ],
+      "x_label_ocr": "3 3.5 4\nVoltage (V)",
+      "y_label_ocr": "dV-dq\"'\no = N\n> a = aA N CC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008714583161931782,
+        "offset": 10.091126567137747,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_13",
+      "box": [
+        878,
+        870,
+        1166,
+        1157
+      ],
+      "x_label_ocr": "04 06 08 1 1.2\nRelative Z\nReal",
+      "y_label_ocr": "dV-dq\"'\ni = N\n> a = A NY CG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003141751483262093,
+        "offset": -2.3596594667166872,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.008714583161931782,
+        "offset": 10.091126567137747,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_14",
+      "box": [
+        1277,
+        870,
+        1567,
+        1157
+      ],
+      "x_label_ocr": "Sn\n10% 10° 10% 107 10°\nT(s)",
+      "y_label_ocr": "dV-dq\"'\ni = N\n> a = A NY CG",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008714583161931782,
+        "offset": 10.091126567137747,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_15",
+      "box": [
+        1678,
+        870,
+        1969,
+        1156
+      ],
+      "x_label_ocr": "9\nte) 0.5 1\nState of charge",
+      "y_label_ocr": "dV-dq\"'\no = N\n> a = aA N CC",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.008714583161931782,
+        "offset": 10.091126567137747,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_16",
+      "box": [
+        78,
+        1285,
+        368,
+        1572
+      ],
+      "x_label_ocr": "Sr\n0 02 04 06 08 1\nRel. discharge capacity",
+      "y_label_ocr": "dV-dq'\"!\ni=} = Nn\n> a = HA N CU",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003458921303665091,
+        "offset": -0.26794248662044823,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.0087145831619318,
+        "offset": 13.712035870920431,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_17",
+      "box": [
+        477,
+        1285,
+        768,
+        1572
+      ],
+      "x_label_ocr": "3 3.5 4\nVoltage (V)",
+      "y_label_ocr": "dV-dq'\"!\ni=} = Nn\n> a = HA N CU",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0087145831619318,
+        "offset": 13.712035870920431,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_18",
+      "box": [
+        878,
+        1285,
+        1166,
+        1572
+      ],
+      "x_label_ocr": "04 06 08 1 1.2\nRelative Z\nReal",
+      "y_label_ocr": "dV-dq'\"!\ni=} = Nn\n> a = HA N CU",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.003141751483262093,
+        "offset": -2.3596594667166872,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0087145831619318,
+        "offset": 13.712035870920431,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_19",
+      "box": [
+        1277,
+        1285,
+        1567,
+        1572
+      ],
+      "x_label_ocr": "Sn\n10% 10° 10% 107 10°\nT(s)",
+      "y_label_ocr": "dV-dq'\"!\ni=} = Nn\n> a = HA N CU",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0087145831619318,
+        "offset": 13.712035870920431,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_20",
+      "box": [
+        1678,
+        1285,
+        1969,
+        1572
+      ],
+      "x_label_ocr": "9\nte) 0.5 1\nState of charge",
+      "y_label_ocr": "dV-dq'\"!\ni=} = Nn\n> a = HA N CU",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0087145831619318,
+        "offset": 13.712035870920431,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

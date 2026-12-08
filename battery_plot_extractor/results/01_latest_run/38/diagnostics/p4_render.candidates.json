@@ -1,0 +1,133 @@
+{
+  "page": 4,
+  "image_index": -1,
+  "image": "p4_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        312,
+        203,
+        778,
+        528
+      ],
+      "x_label_ocr": "a a, 2\n0 0.5 1 1.5 2 2.5\ndischarge capacity (Ah)",
+      "y_label_ocr": "effective capacity\n(% vs. Cinitiat) -\nNb BB D @ ¢\n> oO Oo oOo oO c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.05490395639565187,
+        "offset": -17.368687271233554,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.30745017227607646,
+        "offset": 162.62686750575426,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1089,
+        303,
+        1584,
+        653
+      ],
+      "x_label_ocr": ").04 0.06 0.08 0.10 0.12 0.14 0.16 0.18 0.2¢\nRe(Z) (Q)",
+      "y_label_ocr": "-Im(Z) (Q)\n> SF S&S S FS °C s\n> [=] co} Oo So Oo ¢\n0 Oo & ND o NR 4",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.00032413422413981794,
+        "offset": -0.31372760681286954,
+        "ticks": 9
+      },
+      "y_fit": {
+        "slope": 0.00034305216393539076,
+        "offset": -0.14404748595133707,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        315,
+        672,
+        772,
+        1515
+      ],
+      "x_label_ocr": "a a a a Ss ie\n0 0.5 1 1.5 2 2.5\ndischarge capacity (Ah)",
+      "y_label_ocr": "cell potential (V) cell potential (V)\n°) Ww wo\nY ho at ip = N w f\n7 a a a an Ow aan c\nee ee Ge ee es ee ee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.05490395639565187,
+        "offset": -17.368687271233554,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.009216524619871444,
+        "offset": 10.701170824248937,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        977,
+        765,
+        1615,
+        1008
+      ],
+      "x_label_ocr": "3. Measured and fitted impedance spectra for a pristine and a cycled\nye) together with the equivalent circuit model used to fit the spectra and\ntino narameters for the rescictare in the eqnivalent circuit model (Tahle hel",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          977,
+          769,
+          1558,
+          1008
+        ]
+      ]
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1027,
+        779,
+        1550,
+        990
+      ],
+      "x_label_ocr": "2asured and fitted impedance spectra for a pristine and a\ngether with the equivalent circuit model used to fit the spec",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

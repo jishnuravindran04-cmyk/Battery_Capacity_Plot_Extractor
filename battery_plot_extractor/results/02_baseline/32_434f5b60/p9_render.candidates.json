@@ -1,0 +1,34 @@
+{
+  "page": 9,
+  "image_index": -1,
+  "image": "p9_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        214,
+        171,
+        820,
+        639
+      ],
+      "x_label_ocr": "I\n0 2 4 6 8 10 12\n- ACIC, 1%\n\ninit\ni—-8— Call A- 95°C —e—Cell R- 95°C —e—Call C- 10°C —o— Cell 9: 10°C:",
+      "y_label_ocr": "APIP init 1%\n= N ray S g\n> ° fo) 3} 3S C",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.019851084197217057,
+        "offset": -4.271518137474313,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.10698434041175539,
+        "offset": 68.6050340794913,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

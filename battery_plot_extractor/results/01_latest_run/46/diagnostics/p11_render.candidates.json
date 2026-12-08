@@ -1,0 +1,61 @@
+{
+  "page": 11,
+  "image_index": -1,
+  "image": "p11_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        276,
+        264,
+        720,
+        555
+      ],
+      "x_label_ocr": "EE\n20 40 60 80 10C\nTec",
+      "y_label_ocr": "lifetime/years\nSPNWHUDBMNAWG\nPpOoCOCCCCC Cd",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1796932137961766,
+        "offset": -29.630975041532853,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.3124898251554718,
+        "offset": 173.4334809364113,
+        "ticks": 9
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        978,
+        264,
+        1423,
+        555
+      ],
+      "x_label_ocr": "I\n20 40 60 80 100\nTIC",
+      "y_label_ocr": "lifetime/years\nSPNWHUDBMNAWG\nPpOoCOCCCCC Cd",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1799366215138799,
+        "offset": -156.1938507489267,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.3124898251554718,
+        "offset": 173.4334809364113,
+        "ticks": 9
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "auto_2",
+  "box": [
+    549,
+    222,
+    768,
+    740
+  ],
+  "x_label_ocr": "0 200 400\nStorage Time in Days",
+  "y_label_ocr": "Relative Capacity in %\n> © © © © © © © &S S =\n2 wo ~ a oa N ao oOo oO = rn",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 1.8348623853211026,
+    "offset": -1008.2568807339462,
+    "ticks": 3
+  },
+  "y_fit": {
+    "slope": -0.019280726441115136,
+    "offset": 106.28444911387832,
+    "ticks": 10
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      549,
+      -0.9174311926609562
+    ],
+    [
+      768,
+      400.9174311926606
+    ]
+  ],
+  "y_calibration": [
+    [
+      222,
+      102.00412784395077
+    ],
+    [
+      740,
+      92.01671154745313
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [
+    [
+      601,
+      617,
+      685,
+      642
+    ],
+    [
+      601,
+      640,
+      685,
+      665
+    ],
+    [
+      601,
+      663,
+      685,
+      688
+    ],
+    [
+      601,
+      685,
+      685,
+      711
+    ],
+    [
+      601,
+      708,
+      685,
+      733
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        182,
+        82,
+        85
+      ],
+      "segments": 10,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        247,
+        189,
+        78
+      ],
+      "segments": 7,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        140,
+        191,
+        95
+      ],
+      "segments": 5,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        64,
+        127,
+        183
+      ],
+      "segments": 9,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "purple",
+      "rgb": [
+        129,
+        77,
+        116
+      ],
+      "segments": 9,
+      "steep_points": 10,
+      "identity": "colour family only"
+    },
+    {
+      "group": "teal",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 10,
+      "steep_points": 16,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 1690,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.834862385321103,
+    "capacity_per_pixel_at_top": 0.01928072644111012
+  }
+}

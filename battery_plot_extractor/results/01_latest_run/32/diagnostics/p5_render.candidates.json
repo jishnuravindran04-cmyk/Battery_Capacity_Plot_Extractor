@@ -1,0 +1,30 @@
+{
+  "page": 5,
+  "image_index": -1,
+  "image": "p5_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        175,
+        1510,
+        834,
+        2028
+      ],
+      "x_label_ocr": "0 10 20 30 40 50 60 70 80 90 100\nSOC/%",
+      "y_label_ocr": "Ap/kPa\ni=) = ny wo +",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.15239592285120163,
+        "offset": -26.869888903626528,
+        "ticks": 11
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

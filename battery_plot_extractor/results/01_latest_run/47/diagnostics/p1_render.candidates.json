@@ -1,0 +1,45 @@
+{
+  "page": 1,
+  "image_index": -1,
+  "image": "p1_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        102,
+        127,
+        1644,
+        1281
+      ],
+      "x_label_ocr": "Highlighting a study on the aging mechanism of Va »\nae Co _ rn",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1137,
+        1355,
+        1585,
+        1953
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

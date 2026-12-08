@@ -1,0 +1,81 @@
+{
+  "page": 7,
+  "image_index": 1,
+  "image": "p7_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        119,
+        15,
+        1389,
+        732
+      ],
+      "x_label_ocr": "0 0.5 ] 1.5 2 2.5 3 3.5 4\nTime (sec) CV 1nt",
+      "y_label_ocr": "Rel. error (%) Voltage (V)\nwow #\nBe CS -=§ DH %& B® ik",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.003148407812638457,
+        "offset": -0.3715381848699197,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          884,
+          18,
+          1384,
+          207
+        ],
+        [
+          137,
+          235,
+          430,
+          467
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        949,
+        28,
+        1376,
+        142
+      ],
+      "x_label_ocr": "AMAL habA Lill adh al",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        202,
+        245,
+        422,
+        402
+      ],
+      "x_label_ocr": "a\n5e4\n1 «in Tt",
+      "y_label_ocr": "; Nn\nTo +\na}i eo =» =",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

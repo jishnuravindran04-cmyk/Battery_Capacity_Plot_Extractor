@@ -1,0 +1,188 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1229,
+        3,
+        1761,
+        362
+      ],
+      "x_label_ocr": "300 400 500 600 700 800\nRaman shift (cm)\n,. eo",
+      "y_label_ocr": "me a &\n. . =—\nIntensity (a.u.) a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.0419736389044845,
+        "offset": -1016.6073660928927,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        16,
+        21,
+        1161,
+        862
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "T ee ee ne",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          440,
+          106,
+          1153,
+          427
+        ],
+        [
+          241,
+          450,
+          1145,
+          815
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        505,
+        116,
+        1145,
+        362
+      ],
+      "x_label_ocr": "lly | L UU MITT",
+      "y_label_ocr": "fh 2 ee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        8,
+        151,
+        573,
+        1306
+      ],
+      "x_label_ocr": "eee...",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1224,
+        443,
+        1763,
+        806
+      ],
+      "x_label_ocr": "300 400 500 600 700 800\nRaman shift (cm)\noe _",
+      "y_label_ocr": "A\ntaal",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.0419736389044845,
+        "offset": -1016.6073660928927,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        306,
+        460,
+        1137,
+        750
+      ],
+      "x_label_ocr": "ord\n5 um |",
+      "y_label_ocr": "as a,",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        645,
+        463,
+        1150,
+        1248
+      ],
+      "x_label_ocr": "rT -~ 7, cL - 01, 7\n870 810 780 660 630\nBinding energy (eV)",
+      "y_label_ocr": "IF",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        1282,
+        892,
+        1755,
+        1245
+      ],
+      "x_label_ocr": "0 1 2 3 4 5\nCapacity (mAh)",
+      "y_label_ocr": "=\n\nVoltage (V) ~—\nN @ 2 ad\ncool ny co) Co",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.012109286758848635,
+        "offset": -15.741739885149022,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.04519725922458183,
+        "offset": 83.3139549729752,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

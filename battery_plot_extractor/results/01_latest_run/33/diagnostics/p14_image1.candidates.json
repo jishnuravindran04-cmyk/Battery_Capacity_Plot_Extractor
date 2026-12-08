@@ -1,0 +1,100 @@
+{
+  "page": 14,
+  "image_index": 1,
+  "image": "p14_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        72,
+        20,
+        598,
+        384
+      ],
+      "x_label_ocr": "~ ——-Uneycled ~ 45°C 25°C 35°C",
+      "y_label_ocr": "=\nCarbon Signal (Counts)\n\n° z ry ¢\n\ny Rss ow we",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          85,
+          52,
+          227,
+          384
+        ],
+        [
+          182,
+          102,
+          325,
+          384
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        150,
+        62,
+        219,
+        370
+      ],
+      "x_label_ocr": "——EE\nUneycled",
+      "y_label_ocr": "Varbon signal (VOUNnTS)\n© = ny\n& = B&B Sw & @",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        247,
+        112,
+        317,
+        371
+      ],
+      "x_label_ocr": "——E\n15°C",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        72,
+        449,
+        598,
+        813
+      ],
+      "x_label_ocr": "~ ——-Uneycled ~ 45°C 25°C 35°C",
+      "y_label_ocr": "Element Signal (Counts) <\n8 8 8 8 8 I\n3 8 8 8 ae:\n, 8 Ss 8 8s",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -32.95663192738365,
+        "offset": 26828.906876309167,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

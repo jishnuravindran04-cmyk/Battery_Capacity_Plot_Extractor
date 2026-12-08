@@ -1,0 +1,87 @@
+{
+  "page": 83,
+  "image_index": -1,
+  "image": "p83_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        361,
+        197,
+        924,
+        428
+      ],
+      "x_label_ocr": "0 20 40 60 80 100 120\nFull Cell SOC in %",
+      "y_label_ocr": "Anode Voltage in V\nS o iS\n> = nN ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.21276534317707943,
+        "offset": -76.71693051578619,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        141,
+        843,
+        1109,
+        959
+      ],
+      "x_label_ocr": "The y-axis intersections with their equivalent charge and the calculated charge are",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        141,
+        881,
+        1109,
+        997
+      ],
+      "x_label_ocr": "The y-axis intersections with their equivalent charge and the calculated charge are",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        141,
+        920,
+        1109,
+        1036
+      ],
+      "x_label_ocr": "The y-axis intersections with their equivalent charge and the calculated charge are",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

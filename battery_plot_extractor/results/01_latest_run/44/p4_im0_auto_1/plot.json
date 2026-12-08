@@ -1,0 +1,119 @@
+{
+  "id": "auto_1",
+  "box": [
+    95,
+    18,
+    708,
+    506
+  ],
+  "x_label_ocr": "0 1000 2000 3000 4000 5000\nEq. full cycles",
+  "y_label_ocr": "Normalized Capacity / % :\nN lee) io} ¢\n°o fo) fo! x.",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 9.032470384729931,
+    "offset": -909.0048643701533,
+    "ticks": 6
+  },
+  "y_fit": {
+    "slope": -0.07168458781361994,
+    "offset": 100.96774193548377,
+    "ticks": 3
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      95,
+      -50.92017782080984
+    ],
+    [
+      708,
+      5485.984168018638
+    ]
+  ],
+  "y_calibration": [
+    [
+      18,
+      99.67741935483862
+    ],
+    [
+      506,
+      64.69534050179209
+    ]
+  ],
+  "exclude": [
+    [
+      341,
+      28,
+      705,
+      335
+    ]
+  ],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        182,
+        36,
+        39
+      ],
+      "segments": 13,
+      "steep_points": 28,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        199,
+        164,
+        67
+      ],
+      "segments": 3,
+      "steep_points": 110,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        144,
+        246,
+        78
+      ],
+      "segments": 18,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        40,
+        18,
+        214
+      ],
+      "segments": 10,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "purple",
+      "rgb": [
+        107,
+        17,
+        108
+      ],
+      "segments": 1,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 1031,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 9.032470384729933,
+    "capacity_per_pixel_at_top": 0.07168458781362119
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "page": 14,
+  "image_index": 0,
+  "image": "p14_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        230,
+        224,
+        507,
+        306
+      ],
+      "x_label_ocr": "20 30",
+      "y_label_ocr": "iL",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        229,
+        264,
+        508,
+        345
+      ],
+      "x_label_ocr": "20 30",
+      "y_label_ocr": "L",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        84,
+        467,
+        636,
+        771
+      ],
+      "x_label_ocr": ": 36 38 40 42 44 46\nDegrees (20)",
+      "y_label_ocr": "Intensity (Counts)\n° = N\n> a =_ a ny ce)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.022551501919856463,
+        "offset": 32.28384450797548,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        811,
+        467,
+        1364,
+        769
+      ],
+      "x_label_ocr": "\"— Unoycled 35°C 25°C 15°C",
+      "y_label_ocr": "Intensity (Counts)\n° = N\n> a =_ a ny ce)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

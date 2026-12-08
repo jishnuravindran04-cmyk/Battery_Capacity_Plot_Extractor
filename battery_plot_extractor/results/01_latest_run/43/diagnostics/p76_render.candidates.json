@@ -1,0 +1,167 @@
+{
+  "page": 76,
+  "image_index": -1,
+  "image": "p76_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        237,
+        222,
+        457,
+        740
+      ],
+      "x_label_ocr": "0 200 400\nStorage Time in Days",
+      "y_label_ocr": "Relative Capacity in %\n> © © © © © © © &S S =\n2 wo ~ a oa N ao oOo oO = rn",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.8223203105001335,
+        "offset": -432.6488677952961,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.019280726441115136,
+        "offset": 106.28444911387832,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          237,
+          -0.7589542067644288
+        ],
+        [
+          457,
+          400.1515141032649
+        ]
+      ],
+      "y_calibration": [
+        [
+          222,
+          102.00412784395077
+        ],
+        [
+          740,
+          92.01671154745313
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        549,
+        222,
+        768,
+        740
+      ],
+      "x_label_ocr": "0 200 400\nStorage Time in Days",
+      "y_label_ocr": "Relative Capacity in %\n> © © © © © © © &S S =\n2 wo ~ a oa N ao oOo oO = rn",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.8348623853211026,
+        "offset": -1008.2568807339462,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.019280726441115136,
+        "offset": 106.28444911387832,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          549,
+          -0.9174311926609562
+        ],
+        [
+          768,
+          400.9174311926606
+        ]
+      ],
+      "y_calibration": [
+        [
+          222,
+          102.00412784395077
+        ],
+        [
+          740,
+          92.01671154745313
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        861,
+        222,
+        1080,
+        740
+      ],
+      "x_label_ocr": "0 200 400\nStorage Time in Days",
+      "y_label_ocr": "Relative Capacity in %\n> © © © © © © © &S S =\n2 wo ~ a oa N ao oOo oO = rn",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.8348495156866989,
+        "offset": -1580.4156467213259,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.019280726441115136,
+        "offset": 106.28444911387832,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          861,
+          -0.6102137150780891
+        ],
+        [
+          1080,
+          401.2218302203089
+        ]
+      ],
+      "y_calibration": [
+        [
+          222,
+          102.00412784395077
+        ],
+        [
+          740,
+          92.01671154745313
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        554,
+        594,
+        696,
+        733
+      ],
+      "x_label_ocr": "nn\n0 200\nStorage Time in",
+      "y_label_ocr": "eo ©\nOo oR",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "page": 25,
+  "image_index": -1,
+  "image": "p25_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        820,
+        420,
+        940,
+        520
+      ],
+      "x_label_ocr": "structural Goon",
+      "y_label_ocr": "Me",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        545,
+        486,
+        778,
+        665
+      ],
+      "x_label_ocr": "acking x",
+      "y_label_ocr": "ath",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

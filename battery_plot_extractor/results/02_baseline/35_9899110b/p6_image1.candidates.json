@@ -1,0 +1,30 @@
+{
+  "page": 6,
+  "image_index": 1,
+  "image": "p6_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        134,
+        16,
+        979,
+        524
+      ],
+      "x_label_ocr": "20 0 20 40 60 80",
+      "y_label_ocr": "WT)\noD OO F DM OO A",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.11869423660234399,
+        "offset": -36.10674450942293,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

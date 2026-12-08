@@ -1,0 +1,76 @@
+{
+  "page": 8,
+  "image_index": 1,
+  "image": "p8_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        724,
+        9,
+        1274,
+        468
+      ],
+      "x_label_ocr": "3 4 5 6 7 8\nRet. Time / min",
+      "y_label_ocr": "Intensity / cps\nab nD wo >\nal & af 2\n: r=} ry ° c\n2 2 2",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.009136532942439431,
+        "offset": -3.6235101482714547,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1333,
+        9,
+        1883,
+        468
+      ],
+      "x_label_ocr": "9 10 1 12\nRet. Time / min",
+      "y_label_ocr": "Intensity / cps\nab nD wo >\nal & af 2\n: r=} ry ° c\n2 2 2",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.005479397216266052,
+        "offset": 1.6895908966945983,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        112,
+        13,
+        664,
+        475
+      ],
+      "x_label_ocr": ": 4 6 8 10 12\nRet. Time / min",
+      "y_label_ocr": "Intensity / cps\nab nN wo +\nal & af z\n> 3 3 3 <",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.01942678254174776,
+        "offset": 0.1049555750337145,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

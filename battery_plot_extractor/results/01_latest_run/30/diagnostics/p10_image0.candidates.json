@@ -1,0 +1,80 @@
+{
+  "page": 10,
+  "image_index": 0,
+  "image": "p10_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        139,
+        15,
+        982,
+        657
+      ],
+      "x_label_ocr": "a\n0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.6\nPoumon mete: £h eX",
+      "y_label_ocr": "WEE Fey 7\n2 bo = > :\nA o a ° G\n\nir ri Bee a Oe a Pe ey Ge ee ed Pe ea eee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.04211915050555351,
+        "offset": -6.503306443933708,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1228,
+        16,
+        2070,
+        657
+      ],
+      "x_label_ocr": "7 errrprrrrrTrrrrrype eee eee eee\n0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.E\nPiacente 2A 6S",
+      "y_label_ocr": "WEE Fey 7\n2 bo = > ;\nA o a ° ¢\n\nir ei Bede SO Pee Wey Oe ee a Be ee ee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.042147822927982206,
+        "offset": -52.396895848192486,
+        "ticks": 4
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        176,
+        836,
+        995,
+        1512
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000\nCycle Number",
+      "y_label_ocr": "eIEL sy cae pipes Mad Lee aan ac tp ones TOY MeL an, At\nad ° = ry N N bad ¢\nr—] a o an c—] a o a\nTipe el Pee Gaerne Ware ee ee ee",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 2.5575391807153247,
+        "offset": -502.9794350302173,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.005394683252799409,
+        "offset": 8.060118362236713,
+        "ticks": 8
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

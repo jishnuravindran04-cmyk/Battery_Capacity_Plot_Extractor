@@ -1,0 +1,107 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        89,
+        85,
+        808,
+        544
+      ],
+      "x_label_ocr": "| i\n0 10 20 30 40 50 60 70 80 90 100\nSOC / %",
+      "y_label_ocr": "Ap/kPa\n: & nN oe ° 7",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.13973533038840003,
+        "offset": -12.66494407327068,
+        "ticks": 11
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        914,
+        85,
+        1633,
+        544
+      ],
+      "x_label_ocr": "i\n0 10 20 30 40 50 60 70 80 90 100\nSOC /%",
+      "y_label_ocr": "Ap/kPa\n: & nN oe ° 7",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1396580272631336,
+        "offset": -127.84727219425763,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        89,
+        662,
+        807,
+        1122
+      ],
+      "x_label_ocr": "| i\n0 10 20 30 40 50 60 70 80 90 100\nSOC / %",
+      "y_label_ocr": "dU/dSOC /V\n> ° 7\n» 2° N i\n1 a a = oO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.13973533038840003,
+        "offset": -12.66494407327068,
+        "ticks": 11
+      },
+      "y_fit": {
+        "slope": -0.0021793221141215703,
+        "offset": 2.699559141862739,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        914,
+        663,
+        1632,
+        1122
+      ],
+      "x_label_ocr": "i\n0 10 20 30 40 50 60 70 80 90 100\nSOC /%",
+      "y_label_ocr": "dU/dSOC /V\n> ° 7\n» 2° N i\n1 a a = ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1396580272631336,
+        "offset": -127.84727219425763,
+        "ticks": 10
+      },
+      "y_fit": {
+        "slope": -0.0021793221141215703,
+        "offset": 2.699559141862739,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

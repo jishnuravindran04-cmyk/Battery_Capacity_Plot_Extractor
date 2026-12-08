@@ -1,0 +1,26 @@
+{
+  "page": 10,
+  "image_index": 11,
+  "image": "p10_image11.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        348,
+        217
+      ],
+      "x_label_ocr": "A “ *&* ge &\na ae\n.~* vem xX",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

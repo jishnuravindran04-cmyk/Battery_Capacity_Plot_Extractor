@@ -1,0 +1,176 @@
+{
+  "page": 11,
+  "image_index": 1,
+  "image": "p11_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        737,
+        2,
+        1020,
+        972
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "Ty | gh\nD>.\na",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        125,
+        12,
+        672,
+        474
+      ],
+      "x_label_ocr": "0 100 200 300 400 500 600 700\nTime (days)",
+      "y_label_ocr": "Cumulative irreversible Capacity loss\nduring storage, relative to initial capacity\n=) c\nro} ° fe\n> a = re",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.2838102656749502,
+        "offset": -159.8331517561642,
+        "ticks": 8
+      },
+      "y_fit": {
+        "slope": -0.00032467532467532484,
+        "offset": 0.15470779220779216,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          125,
+          0.6431314532045747
+        ],
+        [
+          672,
+          702.8873467774023
+        ]
+      ],
+      "y_calibration": [
+        [
+          12,
+          0.15081168831168826
+        ],
+        [
+          474,
+          0.0008116883116881801
+        ]
+      ],
+      "exclude": [
+        [
+          125,
+          22,
+          443,
+          278
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        145,
+        32,
+        435,
+        213
+      ],
+      "x_label_ocr": "A+",
+      "y_label_ocr": "to initial capaci\noS\nSF",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        125,
+        515,
+        672,
+        973
+      ],
+      "x_label_ocr": "0 100 200 300 400 500 600 700\nTime (days)",
+      "y_label_ocr": "Cumulative reversible Capacity loss\nduring storage, relative to initial capacity\ni=) Oo Oo i=) Oo c\nfo} o o fo} ° an u\ni=) Ny BB o ioe) ati Ny +",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.2838102656749502,
+        "offset": -159.8331517561642,
+        "ticks": 8
+      },
+      "y_fit": {
+        "slope": -0.0003272923031518656,
+        "offset": 0.309642306704341,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          125,
+          0.6431314532045747
+        ],
+        [
+          672,
+          702.8873467774023
+        ]
+      ],
+      "y_calibration": [
+        [
+          515,
+          0.14108677058113023
+        ],
+        [
+          973,
+          -0.00881310426242421
+        ]
+      ],
+      "exclude": [
+        [
+          362,
+          515,
+          658,
+          798
+        ]
+      ]
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        427,
+        525,
+        650,
+        733
+      ],
+      "x_label_ocr": "0 0.05 0.1-\nIrreversible loss\n———___, :",
+      "y_label_ocr": ">\n\nReversible loss\n4 ooos\n> ooo ¢c\n> ON KF OD O",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0004818344540660825,
+        "offset": 0.3344811571767207,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

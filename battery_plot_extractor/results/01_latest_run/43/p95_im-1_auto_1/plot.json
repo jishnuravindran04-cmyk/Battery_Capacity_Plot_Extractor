@@ -1,0 +1,115 @@
+{
+  "id": "auto_1",
+  "box": [
+    230,
+    1055,
+    708,
+    1381
+  ],
+  "x_label_ocr": "OURO AARAR OU4ERR UpARAR OneEAR OaAnn oan\ni) 500 1000 1500 2000 2500 3000 3500\nFull Cycle Equivalents in #\nee lg a",
+  "y_label_ocr": "Relative Capacity in %\nee ee ee ee",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 7.337502018966754,
+    "offset": -1698.1010175592419,
+    "ticks": 7
+  },
+  "y_fit": {
+    "slope": -0.07663589378912755,
+    "offset": 185.8829001003188,
+    "ticks": 5
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      230,
+      -10.47555319688854
+    ],
+    [
+      708,
+      3496.85041186922
+    ]
+  ],
+  "y_calibration": [
+    [
+      1055,
+      105.03203215278924
+    ],
+    [
+      1381,
+      80.04873077753366
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [
+    [
+      249,
+      1308,
+      343,
+      1328
+    ],
+    [
+      249,
+      1328,
+      343,
+      1348
+    ],
+    [
+      249,
+      1347,
+      343,
+      1367
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "legend_01",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 1,
+      "points": 5,
+      "label_ocr": "-Cell 064",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    },
+    {
+      "group": "legend_02",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 1,
+      "points": 5,
+      "label_ocr": "=Cell 065",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    },
+    {
+      "group": "legend_03",
+      "rgb": [
+        44,
+        127,
+        129
+      ],
+      "segments": 1,
+      "points": 5,
+      "label_ocr": "=Cell 066",
+      "identity": "experimental marker matched to legend",
+      "marker": "cross"
+    }
+  ],
+  "points": 15,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 7.337502018966753,
+    "capacity_per_pixel_at_top": 0.07663589378913116
+  }
+}

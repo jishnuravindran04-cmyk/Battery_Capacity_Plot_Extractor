@@ -1,0 +1,68 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        95,
+        2,
+        587,
+        272
+      ],
+      "x_label_ocr": "| we",
+      "y_label_ocr": ".CD)\na 8",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        586,
+        59,
+        1016,
+        212
+      ],
+      "x_label_ocr": "WO",
+      "y_label_ocr": "INN\n»aQaQaac\n- SS oS o\n~2 2 8s\nIoOUgg\n.-& 82 4 6\nSs Ss Ss 5",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        97,
+        366,
+        1016,
+        826
+      ],
+      "x_label_ocr": "J\n0 500 1000 1500 2000 2500 3006\nFull Equivalent Cycles (FEC)",
+      "y_label_ocr": "Relative Capacity Degra",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 3.2682600947853433,
+        "offset": -322.89396511760344,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

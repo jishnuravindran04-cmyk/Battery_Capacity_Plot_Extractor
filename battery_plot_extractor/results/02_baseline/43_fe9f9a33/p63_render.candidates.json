@@ -1,0 +1,84 @@
+{
+  "page": 63,
+  "image_index": -1,
+  "image": "p63_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        240,
+        522,
+        1081,
+        1013
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 3000 3500 4000\nFull Cycle Equivalents in #",
+      "y_label_ocr": "Relative Capacity in %\n> & o foc} Oo DS) os o oo i=] Np",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 5.121194413058783,
+        "offset": -1234.6032934480734,
+        "ticks": 9
+      },
+      "y_fit": {
+        "slope": -0.0427014432593485,
+        "offset": 125.31631809205649,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          240,
+          -5.5166343139655964
+        ],
+        [
+          1081,
+          4301.40786706847
+        ]
+      ],
+      "y_calibration": [
+        [
+          522,
+          103.02616471067657
+        ],
+        [
+          1013,
+          82.05975607033646
+        ]
+      ],
+      "exclude": [
+        [
+          240,
+          835,
+          417,
+          1013
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        256,
+        845,
+        409,
+        998
+      ],
+      "x_label_ocr": "a\n) 500 1(",
+      "y_label_ocr": "Rela\nied eo esd\nes o foo}\n\nnp",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.042553191489362374,
+        "offset": 125.17021276595808,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

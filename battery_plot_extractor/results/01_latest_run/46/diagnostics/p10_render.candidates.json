@@ -1,0 +1,82 @@
+{
+  "page": 10,
+  "image_index": -1,
+  "image": "p10_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        323,
+        541,
+        686,
+        871
+      ],
+      "x_label_ocr": "rr rs a rs a a |\n0 100 200 300 400 500 600 700\ntidays",
+      "y_label_ocr": "Cact! Ceot",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.9316799001843221,
+        "offset": -626.1019995618904,
+        "ticks": 8
+      },
+      "y_fit": {
+        "slope": -0.0010602692910553246,
+        "offset": 1.5757079168486794,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          323,
+          -2.169391802354312
+        ],
+        [
+          686,
+          699.0304119645546
+        ]
+      ],
+      "y_calibration": [
+        [
+          541,
+          1.0021022303877487
+        ],
+        [
+          871,
+          0.6522133643394917
+        ]
+      ],
+      "y_unit": "fraction of baseline capacity",
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1040,
+        545,
+        1418,
+        876
+      ],
+      "x_label_ocr": "0 100 200 300 400 500 600 700\ntidays",
+      "y_label_ocr": "Circ! Caor\n> 2S oS ‘SJ\n>On Selo\nAN AeA oD -\n“ONS —",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.8555198847421694,
+        "offset": -1931.5936382760901,
+        "ticks": 8
+      },
+      "y_fit": {
+        "slope": -0.0010602692910553246,
+        "offset": 1.5757079168486794,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

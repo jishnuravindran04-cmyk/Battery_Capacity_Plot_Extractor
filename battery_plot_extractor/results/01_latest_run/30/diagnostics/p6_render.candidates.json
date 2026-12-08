@@ -1,0 +1,77 @@
+{
+  "page": 6,
+  "image_index": -1,
+  "image": "p6_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        215,
+        211,
+        823,
+        793
+      ],
+      "x_label_ocr": "Ec cc a is Te\n0 500 1000 1500 2000\nCycle Number (N)",
+      "y_label_ocr": "Cell Voltage (V)\nN = e = ;",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 3.5026084925312855,
+        "offset": -840.9710236744438,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        221,
+        793,
+        827,
+        1281
+      ],
+      "x_label_ocr": "a a cc ae is\n0 500 1000 1500 2000\nCycle Number (N)",
+      "y_label_ocr": "C/3 Capacity Retention (CR) (%)\n> 8 ag 8 8g 8B",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 3.5026084925312855,
+        "offset": -840.9710236744438,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.11268484523066645,
+        "offset": 194.38959352189102,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          221,
+          -66.89454682502969
+        ],
+        [
+          827,
+          2055.6861996489297
+        ]
+      ],
+      "y_calibration": [
+        [
+          793,
+          105.03051125397252
+        ],
+        [
+          1281,
+          50.04030678140728
+        ]
+      ],
+      "exclude": []
+    }
+  ]
+}

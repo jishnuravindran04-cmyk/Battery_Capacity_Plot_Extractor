@@ -1,0 +1,88 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        144,
+        10,
+        921,
+        933
+      ],
+      "x_label_ocr": "0 200 400 600 800 100\ncor",
+      "y_label_ocr": "= -\nJ © © © © 9S oe © © © © ¢\n1 oO A OD aA S&S 6 NO BK DOD @O €",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.286584798104677,
+        "offset": -187.32596033478492,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.06623711986361455,
+        "offset": 136.8797728583246,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1236,
+        10,
+        2013,
+        1480
+      ],
+      "x_label_ocr": "0 200 400 600 800 1000 1200 1400\ncor",
+      "y_label_ocr": "= = -\nJ ee) o o jo) N nN © © © © GB fee] Qo ice) i<e] ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.9313616956172228,
+        "offset": -2388.3680613979154,
+        "ticks": 8
+      },
+      "y_fit": {
+        "slope": -0.07936507936507929,
+        "offset": 144.16666666666657,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        144,
+        1102,
+        922,
+        1480
+      ],
+      "x_label_ocr": "0 200 400 600 800 100\ncor",
+      "y_label_ocr": "a\n> © © © © ¢\n> NON BR DO & C",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.286584798104677,
+        "offset": -187.32596033478492,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.02650739976285636,
+        "offset": 129.26809538448035,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

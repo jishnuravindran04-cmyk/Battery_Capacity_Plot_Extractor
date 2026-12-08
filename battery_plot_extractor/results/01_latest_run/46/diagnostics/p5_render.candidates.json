@@ -1,0 +1,78 @@
+{
+  "page": 5,
+  "image_index": -1,
+  "image": "p5_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        960,
+        252,
+        1352,
+        581
+      ],
+      "x_label_ocr": "I\n0 100 200 300 400 500\ntidays",
+      "y_label_ocr": "Ract!Reor\n»~ yO wo fk a DN C",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.2787568446429556,
+        "offset": -1229.5216692518986,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        273,
+        269,
+        679,
+        592
+      ],
+      "x_label_ocr": "a a\n0 100 200 300 400 500\ntidays",
+      "y_label_ocr": "Cact! Cror",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.2345589409356814,
+        "offset": -339.2961344732984,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.00185185185185185,
+        "offset": 1.4981481481481467,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          273,
+          -2.261543597857383
+        ],
+        [
+          679,
+          498.96938642202923
+        ]
+      ],
+      "y_calibration": [
+        [
+          269,
+          0.9999999999999991
+        ],
+        [
+          592,
+          0.40185185185185146
+        ]
+      ],
+      "y_unit": "fraction of baseline capacity",
+      "exclude": []
+    }
+  ]
+}

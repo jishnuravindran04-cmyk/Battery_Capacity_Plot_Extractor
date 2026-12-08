@@ -1,0 +1,26 @@
+{
+  "page": 87,
+  "image_index": 41,
+  "image": "p87_image41.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        431,
+        189
+      ],
+      "x_label_ocr": "POW’? CC",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

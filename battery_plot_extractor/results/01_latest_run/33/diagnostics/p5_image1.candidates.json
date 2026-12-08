@@ -1,0 +1,61 @@
+{
+  "page": 5,
+  "image_index": 1,
+  "image": "p5_image1.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        84,
+        32,
+        577,
+        317
+      ],
+      "x_label_ocr": "5 er > Vy ee\nOo 100 200 300 400 500 600 700\nEFC",
+      "y_label_ocr": "% Initial Capacity\nen",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 1.433924478412905,
+        "offset": -126.69959332466854,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.06973487132603262,
+        "offset": 102.27333735338178,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        696,
+        32,
+        1189,
+        317
+      ],
+      "x_label_ocr": "“0 500 1000 1500 2000\nEFC",
+      "y_label_ocr": "% Initial Capacity\nen",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 4.0832536912680055,
+        "offset": -2858.266412879136,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.06973487132603262,
+        "offset": 102.27333735338178,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

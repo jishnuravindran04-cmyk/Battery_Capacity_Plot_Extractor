@@ -1,0 +1,95 @@
+{
+  "page": 4,
+  "image_index": 0,
+  "image": "p4_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1264,
+        13,
+        2084,
+        824
+      ],
+      "x_label_ocr": "‘|(d) Ze |",
+      "y_label_ocr": "HEEL A DIT T ie. ce REL\n\nN N he » > 3\n\n> (—) a o a o e\n> Pa, ae aan ba eA Ta a OOP a a he Se ee ee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.004004803839992613,
+        "offset": 4.557067732989129,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        133,
+        24,
+        947,
+        839
+      ],
+      "x_label_ocr": "Vw\n(c) —=— Cell, —— Pos.-Neg.\n— — Pos. Electrode (PE)",
+      "y_label_ocr": "VCH VOIMAge {Vv}\nN ed » > :\na °o a ° a ° ¢\n> PP na7 ee ee ee ey Ae) et ae ee ee | ee ee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1277,
+        638,
+        2084,
+        1479
+      ],
+      "x_label_ocr": "a a a a i\n0 10 20 30 40 50\nwr fem 2A",
+      "y_label_ocr": "Wwwtt es 5 ke Www Le 7\nNN\n\n4 N bad » > > badd c\n\n> a o a oO a o\n\nPre i ea eee Ct BT iS) a eee ae nee eee | ° }",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.06354380134524894,
+        "offset": -81.8383113284786,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        153,
+        640,
+        947,
+        1484
+      ],
+      "x_label_ocr": "a a a a a a a\n0 20 40 60 80 100\nRoalativoa Canarity /°)",
+      "y_label_ocr": "Wwwtt es 5 ke Www Le 7\nin\n\n° N bad » > > badd <\n\n> a o a oO a o\n\n‘Wr aa eee eee Be Pe) eee ee eee —",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1353435992447764,
+        "offset": -23.220887191424058,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

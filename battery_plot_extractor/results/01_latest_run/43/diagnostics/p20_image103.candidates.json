@@ -1,0 +1,52 @@
+{
+  "page": 20,
+  "image_index": 103,
+  "image": "p20_image103.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        21,
+        214,
+        244
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          28,
+          129,
+          197,
+          244
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        93,
+        139,
+        189,
+        216
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "Jj",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

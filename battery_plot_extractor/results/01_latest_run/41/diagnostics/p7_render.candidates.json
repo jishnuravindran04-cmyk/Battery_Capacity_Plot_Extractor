@@ -1,0 +1,157 @@
+{
+  "page": 7,
+  "image_index": -1,
+  "image": "p7_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        323,
+        212,
+        898,
+        537
+      ],
+      "x_label_ocr": "2 3.4 3.6 3.8 4\nVoltage (V)",
+      "y_label_ocr": ",_ dQ/dV (Ah/V)\n1 So a 3S a\n> oO Oo Oo oOo o c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.9212935456099707,
+        "offset": 347.1301427168332,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1019,
+        214,
+        1588,
+        536
+      ],
+      "x_label_ocr": "3.2 3.4 3.6 3.8 4\nVoltage (V)",
+      "y_label_ocr": ",_ dQ/dV (Ah/V)\n1 oO a 3S &\n> oO Oo Oo oOo o c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0015624999999999992,
+        "offset": 1.6148437500000006,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.9212935456099707,
+        "offset": 347.1301427168332,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        314,
+        647,
+        895,
+        975
+      ],
+      "x_label_ocr": "3.2 3.4 3.6 3.8 4\nVoltage (V)",
+      "y_label_ocr": ",  dQ/dV (Ah/V)\n1 So &w a 3 3g\n> =) Oo oO Oo oO c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.9054629628795324,
+        "offset": 735.1726272482266,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1015,
+        648,
+        1592,
+        975
+      ],
+      "x_label_ocr": "3.2 3.4 3.6 3.8 4\nVoltage (V)",
+      "y_label_ocr": ",  dQ/dV (Ah/V)\n1 So &w a So ¢\n> =) Oo oO Oo oO c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.001562499999999997,
+        "offset": 1.6148437500000046,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.9141206014680451,
+        "offset": 743.0597641801926,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        312,
+        1085,
+        896,
+        1414
+      ],
+      "x_label_ocr": "3.2 3.4 3.6 3.8 4\nVoltage (V)",
+      "y_label_ocr": ", dQ/dV (Ah/V)\n1 oO a Ss ¢\n9» S&S Go S&S & ~&",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.9073161552845425,
+        "offset": 1134.954898801612,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1014,
+        1085,
+        1590,
+        1409
+      ],
+      "x_label_ocr": "a a\n3.2 3.4 3.6 3.8 4\nVoltage (V)",
+      "y_label_ocr": ", dQ/dV (Ah/V)\n| oS dh a Ss ¢\n6 So & 6 &",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.001562499999999997,
+        "offset": 1.6148437500000046,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.9073161552845425,
+        "offset": 1134.954898801612,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

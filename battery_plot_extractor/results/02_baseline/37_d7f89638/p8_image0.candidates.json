@@ -1,0 +1,106 @@
+{
+  "page": 8,
+  "image_index": 0,
+  "image": "p8_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        125,
+        15,
+        1389,
+        728
+      ],
+      "x_label_ocr": "0 0.5 1 1.5 2 2.5 3 3.0 4\nTime (sec) ¥1n4",
+      "y_label_ocr": "Rel. error (%) Voltage (V)\nb&b oC we Ww wn tb",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.003162498297751693,
+        "offset": -0.39123001672110014,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          836,
+          19,
+          1385,
+          215
+        ],
+        [
+          125,
+          266,
+          394,
+          509
+        ],
+        [
+          392,
+          287,
+          669,
+          529
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        901,
+        29,
+        1377,
+        150
+      ],
+      "x_label_ocr": "my (nly j i jal bad al | al | ais | ai | |",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        182,
+        276,
+        386,
+        444
+      ],
+      "x_label_ocr": "0.2204\nAF L, il, | .",
+      "y_label_ocr": "= .\n> eb",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        457,
+        297,
+        661,
+        464
+      ],
+      "x_label_ocr": "| Hessel,",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

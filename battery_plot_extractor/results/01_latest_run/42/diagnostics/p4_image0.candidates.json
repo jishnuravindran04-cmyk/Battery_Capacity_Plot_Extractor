@@ -1,0 +1,144 @@
+{
+  "page": 4,
+  "image_index": 0,
+  "image": "p4_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1077,
+        85,
+        1740,
+        1291
+      ],
+      "x_label_ocr": "| 2 3 4\nF tmO\\)",
+      "y_label_ocr": "“imagy ey “imagy\no esse os ossee\n> N Ss a x = Co Ne 4. a oo -",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0020725388601036273,
+        "offset": 1.1886010362694301,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1255,
+          803,
+          1603,
+          1103
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        119,
+        97,
+        808,
+        636
+      ],
+      "x_label_ocr": "“<- °° °&x-- °° °»&z,x6* °° «= (=> “6 SS USS\n0 1 2 3 a 5 6 7 8\nCycle No-",
+      "y_label_ocr": "SOH,, SOH,\n> & Ss © 2£ 2\n- x so — wal oe an ~ =",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.011555107766540094,
+        "offset": -1.3687919460286917,
+        "ticks": 8
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1320,
+        813,
+        1595,
+        1038
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "o ©\nfo.) oO .\nSS",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        162,
+        823,
+        447,
+        1038
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "o ©\nfo.) oO\ni",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        115,
+        1520,
+        807,
+        2068
+      ],
+      "x_label_ocr": "< °° °&.»« wt «<—- °° °»\\sr °° »&.=f °° &=* °° = 7\n0 1 2 3 a 5 6 7 8\nCycle No-",
+      "y_label_ocr": "SOH\n\n9\n( SF ss FF iS\noe ee eee a ne",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 0.011555098838036614,
+        "offset": -1.3679853602034528,
+        "ticks": 9
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1058,
+        1521,
+        1735,
+        2015
+      ],
+      "x_label_ocr": "000 3000 2000 ~=—«*1000 0\nOR Rar Le re Pe",
+      "y_label_ocr": "Absorbance\nSs fF fF FS 3\n> N + a lo] - tb",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.002463031773716531,
+        "offset": 4.955624478653201,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

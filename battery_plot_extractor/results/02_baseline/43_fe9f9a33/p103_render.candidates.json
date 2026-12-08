@@ -1,0 +1,137 @@
+{
+  "page": 103,
+  "image_index": -1,
+  "image": "p103_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        210,
+        210,
+        429,
+        345
+      ],
+      "x_label_ocr": "0 2 4 6 8\nCathode Capacity in mAh",
+      "y_label_ocr": "ithode Voltage in\n> o F\n_n Oa es",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.03636363636363638,
+        "offset": -7.618181818181825,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        517,
+        211,
+        739,
+        345
+      ],
+      "x_label_ocr": "“0 2 4 6\nAnode Capacity in mAh",
+      "y_label_ocr": "thode Voltage in\n> o F\nnwo a be <",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.03174603174603172,
+        "offset": -16.46031746031744,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        831,
+        211,
+        1050,
+        345
+      ],
+      "x_label_ocr": "0 10 20\nCell Capacity in Ah",
+      "y_label_ocr": "thode Voltage in\n> o F\nnwo a be <",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        210,
+        416,
+        429,
+        551
+      ],
+      "x_label_ocr": "0 2 4 6 8\nCathode Capacity in mAh",
+      "y_label_ocr": "radient in V (Ah)\n° ;\n> & a k",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.03636363636363638,
+        "offset": -7.618181818181825,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        517,
+        416,
+        739,
+        551
+      ],
+      "x_label_ocr": "“0 2 4 6\nAnode Capacity in mAh",
+      "y_label_ocr": "radient in V (Ah)\n° ;\n> & a k",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.03174603174603172,
+        "offset": -16.46031746031744,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        831,
+        417,
+        1050,
+        551
+      ],
+      "x_label_ocr": "0 10 20\nCell Capacity in Ah",
+      "y_label_ocr": "radient in V (Ah)\n° 7\n> & a i",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

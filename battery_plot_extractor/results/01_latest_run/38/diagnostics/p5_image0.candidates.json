@@ -1,0 +1,53 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        157,
+        1313,
+        710,
+        1625
+      ],
+      "x_label_ocr": "1 2 3\ncycle (#)",
+      "y_label_ocr": "‘apacity (mAh cm?)\n_ NON @ OO\nn Oo a Oo a c",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.007987200065326626,
+        "offset": 14.49757321812713,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        928,
+        1313,
+        1488,
+        1618
+      ],
+      "x_label_ocr": "1 2 3\ncycle (#)",
+      "y_label_ocr": "apacity (mAh cm?)\nNON ® Oo 4\nOo a Oo a c",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.007999999999999983,
+        "offset": 14.515999999999964,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

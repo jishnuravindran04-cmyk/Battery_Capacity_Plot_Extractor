@@ -1,0 +1,45 @@
+{
+  "page": 10,
+  "image_index": 0,
+  "image": "p10_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1511,
+        47,
+        1931,
+        517
+      ],
+      "x_label_ocr": "rete lee ets Ceti oe\n18 18.5 19 19:\nscattering angle 20 (dearee)",
+      "y_label_ocr": "I-Net (cps)\n_ _ NO I\nn ° a 5 ¢\n> ro) o ro) ¢\n- eree-ne- arama cflaumrensen opmanmilg' snes n-menen if exsraesss cans",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1513,
+        764,
+        1931,
+        1234
+      ],
+      "x_label_ocr": "rete lee ets Ceti oe\n18 18.5 19 19:\nscattering angle 20 (dearee)",
+      "y_label_ocr": "I-Net (cps)\n—s = Nh N\nn rf) a fo) s\n> -) fo) S ¢\nae eto eae! See ea eee oes |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

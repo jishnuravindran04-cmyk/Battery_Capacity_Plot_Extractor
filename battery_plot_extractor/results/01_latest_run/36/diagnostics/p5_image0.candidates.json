@@ -1,0 +1,367 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        517,
+        3,
+        1672,
+        340
+      ],
+      "x_label_ocr": "a T<30°C,Crrage ste, >\nfy L rARm~ ARK",
+      "y_label_ocr": "or Or Or rm\nSF HNHDDD\n82929990\nQAGG556",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        148,
+        62,
+        500,
+        279
+      ],
+      "x_label_ocr": "|",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        105,
+        353,
+        759,
+        870
+      ],
+      "x_label_ocr": "a a a a A\n0 100 200 300 400 500 600\nTime (days)",
+      "y_label_ocr": "Relative discharge capacity\n> ° ° ° °\n>» FP Nn FS wow LS © c\n1 ~N a @ oa Oo a me C",
+      "relevant": true,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.9970044425700022,
+        "offset": -106.87728580770367,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0007710903138893087,
+        "offset": 1.3229315701940212,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          105,
+          -2.1918193378534454
+        ],
+        [
+          759,
+          649.849086102928
+        ]
+      ],
+      "y_calibration": [
+        [
+          353,
+          1.0507366893910952
+        ],
+        [
+          870,
+          0.6520829971103226
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        797,
+        353,
+        1441,
+        871
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+      "y_label_ocr": "Relative discharge capacity\n> ° ° ° °\n» FP NIN SP wow LF © c\n1 ~N a @ oa Oo a me C",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.6861390449441425,
+        "offset": -3741.11179755253,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0007710903138893087,
+        "offset": 1.3229315701940212,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          797,
+          -6.25897873204849
+        ],
+        [
+          1441,
+          3011.6145662119793
+        ]
+      ],
+      "y_calibration": [
+        [
+          353,
+          1.0507366893910952
+        ],
+        [
+          871,
+          0.6513119067964332
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1481,
+        354,
+        2125,
+        870
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300\nEquivalent full cycles",
+      "y_label_ocr": "Relative discharge capacity\n> ° ° ° 7\n>» FP Nn FS wow LS © fe\n1 ~N a @ oa Oo a me C",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.694189345734768,
+        "offset": -6958.503601228947,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0007710903138893087,
+        "offset": 1.3229315701940212,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          1481,
+          -6.409180195756562
+        ],
+        [
+          2125,
+          3016.6487584574334
+        ]
+      ],
+      "y_calibration": [
+        [
+          354,
+          1.0499655990772059
+        ],
+        [
+          870,
+          0.6520829971103226
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1225,
+        419,
+        1438,
+        1873
+      ],
+      "x_label_ocr": "aN i\nT=45°C, or\n—  DOD<60%",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        105,
+        905,
+        762,
+        1422
+      ],
+      "x_label_ocr": "a a a a A\n0 100 200 300 400 500 600\nTime (days)",
+      "y_label_ocr": "Relative DEIR p04 SOC, 10s\n> Oo = = _ = -\n> © = S&S BB WwW BR",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.9970044425700022,
+        "offset": -106.87728580770367,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0013526386546600041,
+        "offset": 2.7259968538199613,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        1481,
+        905,
+        2124,
+        1419
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300\nEquivalent full cycles",
+      "y_label_ocr": "Relative DEIR p04 SOC, 10s\nOo = = _ = -\n9 © = & BP WwW BR",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.697337670975377,
+        "offset": -6963.952824465237,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.00135304248216016,
+        "offset": 2.7264157123970705,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        798,
+        906,
+        1441,
+        1424
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+      "y_label_ocr": "Relative DEIR p04 SOC, 10s\n> Oo = = _ = -\n> © = & HD Ww BR *%",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.6861390449441425,
+        "offset": -3741.11179755253,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0013526386546600041,
+        "offset": 2.7259968538199613,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        107,
+        1458,
+        762,
+        1975
+      ],
+      "x_label_ocr": "0 100 200 300 400 500 600\nTime (days)",
+      "y_label_ocr": "DCIR 55% soc, 10s /PC!Rso% soc, 0.15\n, h a o N P",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.9970044425700022,
+        "offset": -106.87728580770367,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0009685161886425578,
+        "offset": 3.2140325801341505,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_11",
+      "box": [
+        798,
+        1458,
+        1441,
+        1975
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+      "y_label_ocr": "DCIR 55% soc, 10s /PC!Rso% soc, 0.15\n, h a o N P",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.6861390449441425,
+        "offset": -3741.11179755253,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0009685161886425578,
+        "offset": 3.2140325801341505,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_12",
+      "box": [
+        1481,
+        1460,
+        2124,
+        1976
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300\nEquivalent full cycles",
+      "y_label_ocr": "DCIR 55% soc, 10s /PC!Rso% soc, 0.15\n> h a o N P",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.697337670975377,
+        "offset": -6963.952824465237,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.0009667124367601725,
+        "offset": 3.2110673287643356,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

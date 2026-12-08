@@ -1,0 +1,114 @@
+{
+  "page": 12,
+  "image_index": -1,
+  "image": "p12_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        945,
+        260,
+        1524,
+        443
+      ],
+      "x_label_ocr": "| ee 0dCCC—“‘i‘“‘“‘“‘“‘“ ‘“(‘<‘(‘“(‘“‘(‘“‘“‘“RNRS OEOSOOOQOOOEOS\n2.8 3 32 34 36 28 4 42\nVoltage (V)\n0\n1AM",
+      "y_label_ocr": "Ic (aN)\n28 eet",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        456,
+        264,
+        782,
+        944
+      ],
+      "x_label_ocr": "es\n32:34 3G 38 4\nVoltage (V)",
+      "y_label_ocr": "oe z\nyp Fr\na |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0241900512536507,
+        "offset": 21.019446084398723,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1112,
+        264,
+        1436,
+        702
+      ],
+      "x_label_ocr": "3.2 34 3.6 38 4\nVoltage (V)",
+      "y_label_ocr": "ena mn",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0024279043206749456,
+        "offset": 0.5019940868187694,
+        "ticks": 3
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        289,
+        518,
+        868,
+        704
+      ],
+      "x_label_ocr": "28 3 32 34 36 38 4 42\nVoltage (V)\ny\nv",
+      "y_label_ocr": "IC (%QMNV)\n.g 88 B3",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.02423241119209455,
+        "offset": 20.999724433767376,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        228,
+        1177,
+        1489,
+        2181
+      ],
+      "x_label_ocr": "X-Ray Computed Tomography of the midpoint of 18650 NCA cells cycled at different temperatures. Cells were at 0% SOC by vi",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

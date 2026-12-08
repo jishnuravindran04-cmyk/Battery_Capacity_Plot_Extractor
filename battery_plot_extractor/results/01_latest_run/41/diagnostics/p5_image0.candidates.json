@@ -1,0 +1,84 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "image": "p5_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        115,
+        20,
+        891,
+        436
+      ],
+      "x_label_ocr": "0 2000 4000 6000 800\nEq. full cycles",
+      "y_label_ocr": "C/4 capacity retention (%)\nJ 0 © <\n> oO oO Cc",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 10.298644789559232,
+        "offset": -1186.3991069558301,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.07207199407840906,
+        "offset": 101.57956704859772,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          115,
+          -2.0549561565185286
+        ],
+        [
+          891,
+          7989.693400541444
+        ]
+      ],
+      "y_calibration": [
+        [
+          20,
+          100.13812716702954
+        ],
+        [
+          436,
+          70.15617763041138
+        ]
+      ],
+      "exclude": [
+        [
+          498,
+          247,
+          874,
+          436
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        563,
+        257,
+        866,
+        389
+      ],
+      "x_label_ocr": "0 500 1000\n6000 8C",
+      "y_label_ocr": "> © ¢\n5 oH Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.07575612648977433,
+        "offset": 119.60811508809499,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

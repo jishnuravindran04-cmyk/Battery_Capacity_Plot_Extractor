@@ -1,0 +1,140 @@
+{
+  "page": 11,
+  "image_index": 0,
+  "image": "p11_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        621,
+        104,
+        892,
+        955
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "=—- SS — WY - Zo ~- + ~\n\n87° |e 2 .\n+ 0 + 0\n\na 0 a | > a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1221,
+        104,
+        1508,
+        953
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "=—- SS — WY - Zo ~- + ~\n\n87° |e 2 .\n+ 0 + 0\n\na 0 a | > a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        297,
+        105,
+        583,
+        955
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "=—- SS — WY - Zo ~- + ~\n\n87° |e 2 .\n+ 0 + 0\n\na 0 a | > a",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        898,
+        108,
+        1192,
+        659
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "b b\na a\n3 - 3",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1510,
+        108,
+        1796,
+        364
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "b\nfe)\n=",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1510,
+        382,
+        1809,
+        958
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        896,
+        385,
+        1218,
+        952
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

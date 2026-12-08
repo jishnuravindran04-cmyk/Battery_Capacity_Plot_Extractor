@@ -1,0 +1,168 @@
+{
+  "page": 8,
+  "image_index": 0,
+  "image": "p8_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1601,
+        1,
+        2069,
+        287
+      ],
+      "x_label_ocr": "15°C 25°C 35°C\nTemperature",
+      "y_label_ocr": "Mean 7% Capacity\nfos] o co o\na oO a io",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06523140553892497,
+        "offset": 100.71100317221219,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1111,
+        4,
+        1573,
+        289
+      ],
+      "x_label_ocr": "0-100% 20-80% 40-60%\nSOC Ranae",
+      "y_label_ocr": "Mean 7% Capacity\nfos] o co c\na oO a Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06523140553892497,
+        "offset": 100.71100317221219,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        615,
+        7,
+        1077,
+        291
+      ],
+      "x_label_ocr": "0.5C 1C 2C 3C\nDischarge Rate",
+      "y_label_ocr": "Mean /% Capacity\n0 © o ¢<\na ° a ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06523140553892497,
+        "offset": 100.71100317221219,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        123,
+        10,
+        575,
+        286
+      ],
+      "x_label_ocr": "LFP NCA NMC\nCell Chemistry",
+      "y_label_ocr": "Mean /% Capacity\n0 © o ¢\na ° a ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.06523140553892497,
+        "offset": 100.71100317221219,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1460,
+        407,
+        2067,
+        708
+      ],
+      "x_label_ocr": "15°C 25°C 35°C\nTemperature",
+      "y_label_ocr": "viean % Capacity\noO oO oO Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.1180627670176953,
+        "offset": 148.54728434727446,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        123,
+        410,
+        711,
+        706
+      ],
+      "x_label_ocr": "0.5C 1C 2C 3C\nDischarge Rate",
+      "y_label_ocr": "Wwiean % Capacity\nN for) © ¢\n° o ° ¢",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.1180627670176953,
+        "offset": 148.54728434727446,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        772,
+        413,
+        1371,
+        709
+      ],
+      "x_label_ocr": "0-100% 20-80% 40-60%\nSOC Ranae",
+      "y_label_ocr": "Wwiean % Capacity\nN for) © ¢\n° o ° c",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.1180627670176953,
+        "offset": 148.54728434727446,
+        "ticks": 4
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

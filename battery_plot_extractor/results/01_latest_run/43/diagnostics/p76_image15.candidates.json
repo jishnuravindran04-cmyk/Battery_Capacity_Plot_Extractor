@@ -1,0 +1,45 @@
+{
+  "page": 76,
+  "image_index": 15,
+  "image": "p76_image15.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        262,
+        238
+      ],
+      "x_label_ocr": "way a",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        133,
+        244,
+        223,
+        365
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "C4\n—",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

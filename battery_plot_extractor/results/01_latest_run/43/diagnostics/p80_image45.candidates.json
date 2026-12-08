@@ -1,0 +1,26 @@
+{
+  "page": 80,
+  "image_index": 45,
+  "image": "p80_image45.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        372,
+        408
+      ],
+      "x_label_ocr": "eeereeerere rene renee rErERnneerEnEered",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

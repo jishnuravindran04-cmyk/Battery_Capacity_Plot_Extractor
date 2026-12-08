@@ -1,0 +1,26 @@
+{
+  "page": 115,
+  "image_index": 37,
+  "image": "p115_image37.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        447,
+        182
+      ],
+      "x_label_ocr": "O00? CO",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

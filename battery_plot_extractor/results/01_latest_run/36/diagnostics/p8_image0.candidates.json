@@ -1,0 +1,319 @@
+{
+  "page": 8,
+  "image_index": 0,
+  "image": "p8_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        112,
+        11,
+        760,
+        533
+      ],
+      "x_label_ocr": "0\n0) 100 200 300 400 500 600\nTime (days)",
+      "y_label_ocr": "Loss of Li inventory\nOo o i=)\nPas ° ° iy ¢\n> a _ a Nh oa c¢",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.011189442687657,
+        "offset": -117.40455637799822,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.000573719877237771,
+        "offset": 0.3071418743754256,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        805,
+        11,
+        1449,
+        531
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 3000\nEquivalent full cycles",
+      "y_label_ocr": "Loss of Li inventory\nOo o i=)\nPas ° ° iy ¢\nJ a _ a Nh oa c¢",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.715371525808278,
+        "offset": -3796.70947249007,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.000573719877237771,
+        "offset": 0.3071418743754256,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1484,
+        11,
+        2121,
+        533
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300\nEquivalent full cycles",
+      "y_label_ocr": "Loss of Li inventory\nOo o i=)\nPas ° ° iy ¢\n> a _ a Nh oa c¢",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.735764586122408,
+        "offset": -7042.920189380466,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.000573719877237771,
+        "offset": 0.3071418743754256,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        115,
+        565,
+        760,
+        1088
+      ],
+      "x_label_ocr": "Po\n0) 100 200 300 400 500 600\nTime (days)",
+      "y_label_ocr": "Loss of active material, pos. electrode\noO o Oo c\n° ad oO ° i) — v\n\noO a taal a ND a i) is",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.011189442687657,
+        "offset": -117.40455637799822,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0007101130325204555,
+        "offset": 0.7533809417712978,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        806,
+        567,
+        1446,
+        1090
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 3000\nEquivalent full cycles",
+      "y_label_ocr": "Loss of active material, pos. electrode\noO o Oo c\n° ad oO ° i) — t\n\noO a taal a ND a i) <",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.715371525808278,
+        "offset": -3796.70947249007,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0007101130325204555,
+        "offset": 0.7533809417712978,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        1484,
+        567,
+        2125,
+        1091
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+      "y_label_ocr": "Loss of active material, pos. electrode\noO o Oo c\n° ad oO ° i) — t\n\noO a taal a ND a i) <",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.71027065308358,
+        "offset": -6998.741339358703,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0007101130325204555,
+        "offset": 0.7533809417712978,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        116,
+        1118,
+        760,
+        1643
+      ],
+      "x_label_ocr": "Pn\n0) 100 200 300 400 500 600\nTime (days)",
+      "y_label_ocr": "Relative Ropmie (29)\n= - = =\n> em SO os “~ & F\nJ a © a ~ a = oa K",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.011189442687657,
+        "offset": -117.40455637799822,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0007644056210498011,
+        "offset": 2.0565023505087643,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        806,
+        1123,
+        1447,
+        1648
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 3000\nEquivalent full cycles",
+      "y_label_ocr": "Relative Ropmie (29)\n= - = =\n2 @ S © os “~ &\nve a © a ~ a = oa D",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.715371525808278,
+        "offset": -3796.70947249007,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0007644056210498011,
+        "offset": 2.0565023505087643,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        1483,
+        1123,
+        2124,
+        1648
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+      "y_label_ocr": "Relative Ropmie (29)\n= - = =\n2 @ S © os “~ &\nve a © a ~ a = oa D",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.71027065308358,
+        "offset": -6998.741339358703,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0007644056210498011,
+        "offset": 2.0565023505087643,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        116,
+        1677,
+        761,
+        2190
+      ],
+      "x_label_ocr": "Pn\n0) 100 200 300 400 500 600\nTime (days)",
+      "y_label_ocr": "Relative Rp olartzation (f50)\n. z ;",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.011189442687657,
+        "offset": -117.40455637799822,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_11",
+      "box": [
+        1486,
+        1677,
+        2125,
+        2190
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+      "y_label_ocr": "Relative Rp olartzation (f50)\n. z ;",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.71027065308358,
+        "offset": -6998.741339358703,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_12",
+      "box": [
+        806,
+        1678,
+        1445,
+        2191
+      ],
+      "x_label_ocr": "0 500 1000 1500 2000 2500  300C\nEquivalent full cycles",
+      "y_label_ocr": "Relative Rp olartzation (f50)\n. z ;",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.715371525808278,
+        "offset": -3796.70947249007,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

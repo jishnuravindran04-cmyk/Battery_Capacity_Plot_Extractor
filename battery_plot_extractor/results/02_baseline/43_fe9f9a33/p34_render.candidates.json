@@ -1,0 +1,60 @@
+{
+  "page": 34,
+  "image_index": -1,
+  "image": "p34_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        295,
+        202,
+        995,
+        480
+      ],
+      "x_label_ocr": "0 20 40 60 80 100\nState of Charge in %",
+      "y_label_ocr": "Voltage in V\n> w a\n> o",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1426020786858443,
+        "offset": -41.97474646824721,
+        "ticks": 5
+      },
+      "y_fit": {
+        "slope": -0.0042550879988411715,
+        "offset": 5.057362207575871,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          603,
+          352,
+          988,
+          480
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        668,
+        362,
+        980,
+        465
+      ],
+      "x_label_ocr": "a es\n60 80 10\narge in %",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

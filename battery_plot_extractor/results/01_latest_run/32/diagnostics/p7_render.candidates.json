@@ -1,0 +1,88 @@
+{
+  "page": 7,
+  "image_index": -1,
+  "image": "p7_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        218,
+        171,
+        850,
+        575
+      ],
+      "x_label_ocr": "al\n-20 -10 0 10 20 30 40\n01°C\na",
+      "y_label_ocr": "is)\n\np/kPa LY\n\n9D GOAN BRA DHA ® «\nee ee ee ee ee ee ee er =",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1114421902548676,
+        "offset": -49.573810847673485,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.2475920730118954,
+        "offset": 233.06711234947335,
+        "ticks": 10
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        993,
+        214,
+        1603,
+        693
+      ],
+      "x_label_ocr": "aaa\n\n0 50 100 150 200 250\nt/h\n\nTetaeral mae eennnse nfl) A Asset meplionn nt membiont taerenaents",
+      "y_label_ocr": "p/kPa\n; o o B Ss is\n> ie) [o> oO & foe)",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.42849948238717356,
+        "offset": -436.47715508799274,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.04801093253058994,
+        "offset": 161.41333143075107,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        218,
+        679,
+        850,
+        1082
+      ],
+      "x_label_ocr": "al\n-20 -10 0 10 20 30 40\n01°C\na",
+      "y_label_ocr": "Ap/AT/ kPa-K\"! Ss\n> So ram i\n> foo} = nD +",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.1114421902548676,
+        "offset": -49.573810847673485,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.0019801980198019776,
+        "offset": 2.748514851485145,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

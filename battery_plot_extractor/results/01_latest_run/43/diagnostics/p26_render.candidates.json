@@ -1,0 +1,26 @@
+{
+  "page": 26,
+  "image_index": -1,
+  "image": "p26_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        156,
+        572,
+        1068,
+        887
+      ],
+      "x_label_ocr": "Figure 10: Focused ion beam — scanning electron micrograph of an NMC seconda\nparticle (a) before and (b) after cycling. Picture rearranged from [52] under CC BY.",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

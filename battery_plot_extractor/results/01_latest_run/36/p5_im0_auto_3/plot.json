@@ -1,0 +1,112 @@
+{
+  "id": "auto_3",
+  "box": [
+    105,
+    353,
+    759,
+    870
+  ],
+  "x_label_ocr": "a a a a A\n0 100 200 300 400 500 600\nTime (days)",
+  "y_label_ocr": "Relative discharge capacity\n> ° ° ° °\n>» FP Nn FS wow LS © c\n1 ~N a @ oa Oo a me C",
+  "relevant": true,
+  "x_kind": "time",
+  "x_fit": {
+    "slope": 0.9970044425700022,
+    "offset": -106.87728580770367,
+    "ticks": 6
+  },
+  "y_fit": {
+    "slope": -0.0007710903138893087,
+    "offset": 1.3229315701940212,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      105,
+      -2.1918193378534454
+    ],
+    [
+      759,
+      649.849086102928
+    ]
+  ],
+  "y_calibration": [
+    [
+      353,
+      1.0507366893910952
+    ],
+    [
+      870,
+      0.6520829971103226
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        118,
+        62,
+        38
+      ],
+      "segments": 1,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "orange",
+      "rgb": [
+        202,
+        156,
+        97
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "green",
+      "rgb": [
+        63,
+        167,
+        92
+      ],
+      "segments": 6,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        71,
+        129,
+        173
+      ],
+      "segments": 3,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "pink",
+      "rgb": [
+        90,
+        17,
+        34
+      ],
+      "segments": 0,
+      "steep_points": 0,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 864,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 0.9970044425700022,
+    "capacity_per_pixel_at_top": 0.0007710903138893332
+  }
+}

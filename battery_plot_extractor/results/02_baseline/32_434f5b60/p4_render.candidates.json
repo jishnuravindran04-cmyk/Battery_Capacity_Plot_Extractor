@@ -1,0 +1,80 @@
+{
+  "page": 4,
+  "image_index": -1,
+  "image": "p4_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        299,
+        386,
+        666,
+        673
+      ],
+      "x_label_ocr": "a,\n0 10 20 30 40 50\nt/h\n\nTemperature profile",
+      "y_label_ocr": "UI\ncell\nN 2 t\na wo oa is re",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.16778240086481128,
+        "offset": -53.62274859102197,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        300,
+        797,
+        666,
+        1084
+      ],
+      "x_label_ocr": "a,\n0 10 20 30 40 50\nt/h\n\nTemperature profile",
+      "y_label_ocr": "UL /V\ncell\nN Sd $\na oO a os o",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.16778240086481128,
+        "offset": -53.62274859102197,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        301,
+        1191,
+        679,
+        1478
+      ],
+      "x_label_ocr": "0 10 20 30 40 50\nt/h\n12 times",
+      "y_label_ocr": "T_,/°C\n\nset\nbob a Nnewara\nSsosae SSS BB",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 0.14477745643825496,
+        "offset": -43.75722702013459,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.27877228129799897,
+        "offset": 387.5117451530556,
+        "ticks": 7
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

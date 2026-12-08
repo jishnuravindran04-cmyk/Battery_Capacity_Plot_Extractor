@@ -1,0 +1,96 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        35,
+        4,
+        1760,
+        909
+      ],
+      "x_label_ocr": "VVasHleu Vy VOW VISsOIVEeC Ill Wall ee\nLi1s F\ne)| (f) (q) Li 1s",
+      "y_label_ocr": "> a “Sr s",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          591,
+          14,
+          1742,
+          774
+        ],
+        [
+          1091,
+          378,
+          1750,
+          909
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        656,
+        24,
+        1734,
+        709
+      ],
+      "x_label_ocr": "u BaCOs| ea",
+      "y_label_ocr": "ae\n| ee ie «",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1156,
+        388,
+        1742,
+        877
+      ],
+      "x_label_ocr": "Test pH\n- re ft a=:",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        315,
+        1169,
+        558,
+        1347
+      ],
+      "x_label_ocr": "n plating",
+      "y_label_ocr": "gy",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

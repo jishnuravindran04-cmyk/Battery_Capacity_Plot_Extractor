@@ -1,0 +1,304 @@
+{
+  "page": 9,
+  "image_index": 0,
+  "image": "p9_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        1028,
+        4,
+        2090,
+        2147
+      ],
+      "x_label_ocr": "OF. os Ae ON ae ES at ALS eel Pee tee Oe a om Oe | eed",
+      "y_label_ocr": "= ee ae eke <0",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1449,
+          17,
+          2087,
+          276
+        ],
+        [
+          1224,
+          99,
+          2082,
+          940
+        ],
+        [
+          1265,
+          144,
+          1664,
+          361
+        ],
+        [
+          1464,
+          205,
+          1750,
+          1303
+        ],
+        [
+          1093,
+          312,
+          1628,
+          1440
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1514,
+        27,
+        2079,
+        211
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        4,
+        29,
+        1025,
+        2170
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          98,
+          155,
+          516,
+          1308
+        ],
+        [
+          69,
+          171,
+          1018,
+          868
+        ],
+        [
+          426,
+          577,
+          723,
+          1478
+        ],
+        [
+          277,
+          739,
+          586,
+          1563
+        ],
+        [
+          30,
+          1135,
+          1017,
+          1712
+        ]
+      ]
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        1289,
+        109,
+        2074,
+        875
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "ae YY WEA we we ee er Ss —\n; Py 4 Roca © Ne Bhi e\no | fe sa ay ERE ame ft",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1289,
+          144,
+          1664,
+          361
+        ]
+      ]
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        1330,
+        154,
+        1656,
+        296
+      ],
+      "x_label_ocr": "Pes |. ; Bane",
+      "y_label_ocr": "“is,",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        163,
+        165,
+        508,
+        1243
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "ad i ROM A Bint ey tleee .Sa Bera Ss \\\nee OES «ae oe - rat eT) 4!\n\neS oy gee (Bape Pe KE een ER\n\n. ees: _s 2, —%, SO ie",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_7",
+      "box": [
+        134,
+        181,
+        1010,
+        803
+      ],
+      "x_label_ocr": "a a\niew - detail e * ‘ - ba, i e",
+      "y_label_ocr": "fe hata . * he Yee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_8",
+      "box": [
+        1529,
+        215,
+        1742,
+        1238
+      ],
+      "x_label_ocr": "“\n;\n: j\na",
+      "y_label_ocr": "ge) Ne Sinner",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_9",
+      "box": [
+        1158,
+        322,
+        1620,
+        1375
+      ],
+      "x_label_ocr": "e >",
+      "y_label_ocr": "~ 4 Pee coda. ee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_10",
+      "box": [
+        491,
+        587,
+        715,
+        1413
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_11",
+      "box": [
+        342,
+        749,
+        578,
+        1498
+      ],
+      "x_label_ocr": "Ww 4\na ea",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_12",
+      "box": [
+        95,
+        1145,
+        1009,
+        1647
+      ],
+      "x_label_ocr": "Re He Fk OP",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

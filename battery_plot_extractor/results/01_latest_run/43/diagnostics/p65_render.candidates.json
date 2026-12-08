@@ -1,0 +1,157 @@
+{
+  "page": 65,
+  "image_index": -1,
+  "image": "p65_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        237,
+        527,
+        453,
+        1069
+      ],
+      "x_label_ocr": "0 1000 2000\null Cycle Equivalents in:",
+      "y_label_ocr": "Relative Capacity in %\n3 @ 2 2 8 §",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 12.047609831623765,
+        "offset": -2865.2748209792903,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.04579651585957332,
+        "offset": 129.04774537613355,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          237,
+          -9.991290884458067
+        ],
+        [
+          453,
+          2592.2924327462756
+        ]
+      ],
+      "y_calibration": [
+        [
+          527,
+          104.91298151813841
+        ],
+        [
+          1069,
+          80.09126992224967
+        ]
+      ],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        541,
+        527,
+        757,
+        1069
+      ],
+      "x_label_ocr": "0 1000 2000\null Cycle Equivalents in:",
+      "y_label_ocr": "Relative Capacity in %\n3 @ 2 2 8 §",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 12.08455537841818,
+        "offset": -6544.79074125908,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.04579651585957332,
+        "offset": 129.04774537613355,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          541,
+          -7.046281534844638
+        ],
+        [
+          757,
+          2603.217680203482
+        ]
+      ],
+      "y_calibration": [
+        [
+          527,
+          104.91298151813841
+        ],
+        [
+          1069,
+          80.09126992224967
+        ]
+      ],
+      "secondary_y_axis": {
+        "fit": {
+          "slope": -0.004608294930875586,
+          "offset": 12.930875576036879,
+          "ticks": 3
+        },
+        "primary_hue": 1,
+        "secondary_hue": null
+      },
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        844,
+        527,
+        1060,
+        1069
+      ],
+      "x_label_ocr": "0 1000 2000\null Cycle Equivalents in:",
+      "y_label_ocr": "Relative Capacity in %\n3 @ 2 2 8 §",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 12.047609831623765,
+        "offset": -10178.173988774914,
+        "ticks": 3
+      },
+      "y_fit": {
+        "slope": -0.04579651585957332,
+        "offset": 129.04774537613355,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          844,
+          -9.991290884456248
+        ],
+        [
+          1060,
+          2592.292432746277
+        ]
+      ],
+      "y_calibration": [
+        [
+          527,
+          104.91298151813841
+        ],
+        [
+          1069,
+          80.09126992224967
+        ]
+      ],
+      "exclude": []
+    }
+  ]
+}

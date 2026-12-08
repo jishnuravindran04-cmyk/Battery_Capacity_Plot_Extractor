@@ -1,0 +1,34 @@
+{
+  "page": 7,
+  "image_index": 4,
+  "image": "p7_image4.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        102,
+        13,
+        903,
+        466
+      ],
+      "x_label_ocr": "3.2 3.4 3.6 3.8 4\nVoltage (V)",
+      "y_label_ocr": ",  dQ/dV (Ah/V)\n1 oO a o gd\n>» © FG 0 6 6 -€",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.011235955056179784,
+        "offset": 30.842696629213474,
+        "ticks": 4
+      },
+      "y_fit": {
+        "slope": -0.6578947368421049,
+        "offset": 159.53947368421044,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

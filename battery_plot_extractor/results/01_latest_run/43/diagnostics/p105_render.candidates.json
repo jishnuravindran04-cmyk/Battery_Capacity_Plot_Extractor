@@ -1,0 +1,80 @@
+{
+  "page": 105,
+  "image_index": -1,
+  "image": "p105_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        223,
+        370,
+        555,
+        586
+      ],
+      "x_label_ocr": "0 5 10 15 20\nCapacity in Ah\nOry -",
+      "y_label_ocr": "Voltage in V\n2 ~ =\n> a o",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.0636929238378678,
+        "offset": -14.216049643157334,
+        "ticks": 5
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        628,
+        372,
+        959,
+        588
+      ],
+      "x_label_ocr": "0 20 40 60 80 100\nSOC in %",
+      "y_label_ocr": "Voltage in V\n2 ~ =\n> a o",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.30191209910946654,
+        "offset": -189.49177261858432,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        628,
+        669,
+        958,
+        883
+      ],
+      "x_label_ocr": "0 20 40 60 80 100\nSOC in %",
+      "y_label_ocr": "| xX\nGradient in V (Ah)!\n> > = NN ¢\nbh & & &",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": {
+        "slope": 0.30191209910946654,
+        "offset": -189.49177261858432,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.011692574189725111,
+        "offset": 10.828725441035687,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "page": 119,
+  "image_index": 35,
+  "image": "p119_image35.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        632,
+        98
+      ],
+      "x_label_ocr": "JOOo? DOD",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        304,
+        99,
+        511,
+        197
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "SET\nO\n=",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

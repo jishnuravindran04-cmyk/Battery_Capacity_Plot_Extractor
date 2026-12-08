@@ -1,0 +1,126 @@
+{
+  "page": 8,
+  "image_index": -1,
+  "image": "p8_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        477,
+        181,
+        1388,
+        695
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "Rel. error (%) Voltage (V)\n\\ » $",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 3.955888482045764,
+        "offset": -1912.9388356692643,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.005714223518655587,
+        "offset": 5.543792720623451,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        482,
+        1593,
+        1392,
+        1859
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "Voltage (V)\nWw WwW\nn %& HR",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 3.955888482045764,
+        "offset": -1912.9388356692643,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        482,
+        1593,
+        1392,
+        1850
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "Voltage (V)\nWw WwW\nn %& HR",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 3.955888482045764,
+        "offset": -1912.9388356692643,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        482,
+        1850,
+        1393,
+        2106
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "Rel. error (%)\nRB we So w&",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 3.955888482045764,
+        "offset": -1912.9388356692643,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        482,
+        1859,
+        1393,
+        2106
+      ],
+      "x_label_ocr": "500 1000 1500 2000 2500 3000 3500\nTime (sec)",
+      "y_label_ocr": "Rel. error (%)\nRB we So w&",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 3.955888482045764,
+        "offset": -1912.9388356692643,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

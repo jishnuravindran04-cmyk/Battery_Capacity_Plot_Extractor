@@ -1,0 +1,94 @@
+{
+  "id": "auto_1",
+  "box": [
+    137,
+    3,
+    971,
+    349
+  ],
+  "x_label_ocr": "0) 200 400 600 800 1000\nCycle No. / 1",
+  "y_label_ocr": "Capacity / Ah\n= N N\na io) a",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 1.442887559767103,
+    "offset": -247.89671847928173,
+    "ticks": 6
+  },
+  "y_fit": {
+    "slope": -0.004347716503679809,
+    "offset": 2.612303407601572,
+    "ticks": 3
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      137,
+      -50.221122791188634
+    ],
+    [
+      971,
+      1153.147102054575
+    ]
+  ],
+  "y_calibration": [
+    [
+      3,
+      2.5992602580905326
+    ],
+    [
+      349,
+      1.0949503478173184
+    ]
+  ],
+  "y_unit": "Ah",
+  "exclude": [],
+  "legend_exclude": [
+    [
+      780,
+      29,
+      948,
+      77
+    ],
+    [
+      779,
+      74,
+      948,
+      122
+    ]
+  ],
+  "palette_source": "two aligned legend swatches",
+  "extracted_groups": [
+    {
+      "group": "red",
+      "rgb": [
+        203,
+        24,
+        27
+      ],
+      "segments": 1,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "blue",
+      "rgb": [
+        39,
+        1,
+        247
+      ],
+      "segments": 8,
+      "steep_points": 91,
+      "identity": "colour family only"
+    }
+  ],
+  "points": 603,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.442887559767101,
+    "capacity_per_pixel_at_top": 0.0043477165036795995
+  }
+}

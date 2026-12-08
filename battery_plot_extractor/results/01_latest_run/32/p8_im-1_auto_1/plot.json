@@ -1,0 +1,80 @@
+{
+  "id": "auto_1",
+  "box": [
+    219,
+    171,
+    850,
+    575
+  ],
+  "x_label_ocr": "a\n0 200 400 600 800 1000 1200\nCharge throughput in equivalent full cycles\nI—e— Cell A: 25°C —©—Cell B: 25°C —©—Cell C: 10°C —°—Cell D: 10°C.",
+  "y_label_ocr": "ie)\nC/Ah\n\niN) ry o @ ©\n» © w Sw > wr w\n> an oa 2a nb a ® ao",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 2.1435306983485285,
+    "offset": -521.9852112498583,
+    "ticks": 7
+  },
+  "y_fit": {
+    "slope": -0.01115743572275011,
+    "offset": 35.44277838734744,
+    "ticks": 10
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      219,
+      -52.55198831153052
+    ],
+    [
+      850,
+      1300.0158823463908
+    ]
+  ],
+  "y_calibration": [
+    [
+      171,
+      33.53485687875717
+    ],
+    [
+      575,
+      29.027252846766125
+    ]
+  ],
+  "y_unit": "Ah",
+  "exclude": [],
+  "legend_exclude": [],
+  "extracted_groups": [
+    {
+      "group": "blue",
+      "rgb": [
+        107,
+        164,
+        214
+      ],
+      "segments": 12,
+      "steep_points": 0,
+      "identity": "colour family only"
+    },
+    {
+      "group": "grayscale",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "segments": 7,
+      "steep_points": 0,
+      "identity": "dark gray or black traces; individual curves unresolved"
+    }
+  ],
+  "points": 470,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 2.1435306983485276,
+    "capacity_per_pixel_at_top": 0.011157435722751075
+  }
+}

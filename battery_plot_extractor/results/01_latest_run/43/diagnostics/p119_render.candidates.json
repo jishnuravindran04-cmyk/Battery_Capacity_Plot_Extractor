@@ -1,0 +1,80 @@
+{
+  "page": 119,
+  "image_index": -1,
+  "image": "p119_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        233,
+        237,
+        360,
+        364
+      ],
+      "x_label_ocr": "} 500",
+      "y_label_ocr": "1 Capacity los:\n1 So a\nyO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.10601458080194404,
+        "offset": 43.726913730255134,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        220,
+        492,
+        1071,
+        680
+      ],
+      "x_label_ocr": "‘0 = 500——(its«éd000ds—“ ss«si1S00s—sss2000's'—(s«2500-—s(«3000S—Ct~SCt«810\nFull Cycle Equivalents in #",
+      "y_label_ocr": "SEI increase in %\n= = A\n> a oO a Cc",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.119456712067645,
+        "offset": -910.1019201677852,
+        "ticks": 7
+      },
+      "y_fit": {
+        "slope": -0.10638297872340448,
+        "offset": 72.44680851063842,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        220,
+        762,
+        1071,
+        949
+      ],
+      "x_label_ocr": "‘0 = 500——(its«éd000ds—“ ss«si1S00s—sss2000's'—(s«2500-—s(«3000S—Ct~SCt«810\nFull Cycle Equivalents in #",
+      "y_label_ocr": "NMC @ Anode in %",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 4.119456712067645,
+        "offset": -910.1019201677852,
+        "ticks": 7
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "page": 6,
+  "image_index": 0,
+  "image": "p6_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        8,
+        51,
+        1457,
+        1596
+      ],
+      "x_label_ocr": "on cp Set, Coe SS Se A as MER an Sea\nSo ae. Gia eh Sam” “Shem peib ell me cae",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          657,
+          58,
+          1408,
+          1506
+        ],
+        [
+          280,
+          247,
+          1449,
+          1208
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        722,
+        68,
+        1400,
+        1441
+      ],
+      "x_label_ocr": "Rn? nk eve Oe ee re J",
+      "y_label_ocr": "Yok SEY eek a ie Oe Wea bel Dh Ae BR ls\nTERS - ewe Corn Bo Pee sc eee",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        345,
+        257,
+        1441,
+        1143
+      ],
+      "x_label_ocr": "a 49 ©, 0U/ SUT orn, =\nasey Clea SAN OM AG a) 37) Bee",
+      "y_label_ocr": "Pee: Oa.\n\nPe ¥ SEO ih os Fi58 SiS Ogee\n3 4 \" iv ol = = as , BN ee AS se, Bae\neases con A A DY ety SO",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

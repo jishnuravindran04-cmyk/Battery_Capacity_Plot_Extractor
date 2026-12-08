@@ -1,0 +1,124 @@
+{
+  "page": 4,
+  "image_index": 0,
+  "image": "p4_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        137,
+        3,
+        971,
+        349
+      ],
+      "x_label_ocr": "0) 200 400 600 800 1000\nCycle No. / 1",
+      "y_label_ocr": "Capacity / Ah\n= N N\na io) a",
+      "relevant": true,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.442887559767103,
+        "offset": -247.89671847928173,
+        "ticks": 6
+      },
+      "y_fit": {
+        "slope": -0.004347716503679809,
+        "offset": 2.612303407601572,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "x_calibration": [
+        [
+          137,
+          -50.221122791188634
+        ],
+        [
+          971,
+          1153.147102054575
+        ]
+      ],
+      "y_calibration": [
+        [
+          3,
+          2.5992602580905326
+        ],
+        [
+          349,
+          1.0949503478173184
+        ]
+      ],
+      "y_unit": "Ah",
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        137,
+        349,
+        971,
+        697
+      ],
+      "x_label_ocr": "0) 200 400 600 800 1000\nCycle No. / 1",
+      "y_label_ocr": "wef\noO = =\n© ° °\n© So oO\no oO oS",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.442887559767103,
+        "offset": -247.89671847928173,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        137,
+        697,
+        971,
+        1045
+      ],
+      "x_label_ocr": "0) 200 400 600 800 1000\nCycle No. / 1",
+      "y_label_ocr": "R/Q\ngSeesee\noO [=] t=) = =\nN ao © oO =",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.442887559767103,
+        "offset": -247.89671847928173,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        137,
+        1045,
+        971,
+        1392
+      ],
+      "x_label_ocr": "0) 200 400 600 800 1000\nCycle No. / 1",
+      "y_label_ocr": "Voltage /V\nre w\n& oa",
+      "relevant": false,
+      "x_kind": "cycles",
+      "x_fit": {
+        "slope": 1.442887559767103,
+        "offset": -247.89671847928173,
+        "ticks": 6
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

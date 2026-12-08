@@ -1,0 +1,142 @@
+{
+  "page": 14,
+  "image_index": 0,
+  "image": "p14_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        328,
+        226,
+        1856,
+        3422
+      ],
+      "x_label_ocr": "r) BRnN)N) ANNNnN AR",
+      "y_label_ocr": "— —_- IW 1 and aud +r\n>) O1 © O1 © O1 © O1 Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          417,
+          249,
+          1839,
+          1237
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        2453,
+        226,
+        3977,
+        3422
+      ],
+      "x_label_ocr": "r) ~~ aay a) ANNNN ARN",
+      "y_label_ocr": "— —_- IW 1 and aud +r\n>) O1 © O1 © O1 © O1 Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          2538,
+          249,
+          3960,
+          1237
+        ]
+      ]
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        4574,
+        226,
+        6101,
+        3422
+      ],
+      "x_label_ocr": "r\\ RN)0) ANNNN AR",
+      "y_label_ocr": "— —_- IW 1 and aud +r\n>) O1 © O1 © O1 © O1 Cc",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          4663,
+          249,
+          6084,
+          1233
+        ]
+      ]
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        482,
+        259,
+        1831,
+        1172
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        2603,
+        259,
+        3952,
+        1172
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_6",
+      "box": [
+        4728,
+        259,
+        6076,
+        1168
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

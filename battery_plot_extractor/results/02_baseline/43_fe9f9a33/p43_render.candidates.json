@@ -1,0 +1,102 @@
+{
+  "page": 43,
+  "image_index": -1,
+  "image": "p43_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        141,
+        886,
+        1107,
+        1011
+      ],
+      "x_label_ocr": "Cathodes with layered oxides are never fully delithiated due to stability issues. The\nutilization of the cathode at a given end of charge voltage is an important factor,",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        141,
+        928,
+        1107,
+        1053
+      ],
+      "x_label_ocr": "Cathodes with layered oxides are never fully delithiated due to stability issues. The\nutilization of the cathode at a given end of charge voltage is an important factor,",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        141,
+        970,
+        1107,
+        1095
+      ],
+      "x_label_ocr": "Cathodes with layered oxides are never fully delithiated due to stability issues. The\nutilization of the cathode at a given end of charge voltage is an important factor,",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        141,
+        1011,
+        1107,
+        1136
+      ],
+      "x_label_ocr": "Cathodes with layered oxides are never fully delithiated due to stability issues. The\nutilization of the cathode at a given end of charge voltage is an important factor,",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        141,
+        1053,
+        1107,
+        1178
+      ],
+      "x_label_ocr": "Cathodes with layered oxides are never fully delithiated due to stability issues. The\nutilization of the cathode at a given end of charge voltage is an important factor,",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

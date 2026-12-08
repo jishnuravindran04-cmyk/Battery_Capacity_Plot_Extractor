@@ -1,0 +1,172 @@
+{
+  "id": "auto_1",
+  "box": [
+    101,
+    21,
+    988,
+    692
+  ],
+  "x_label_ocr": "1000 2000 3000 4000 5000 6000 7000 800\nEq. full cycles",
+  "y_label_ocr": "C/4 capacity retention (%)\nJ N 0 fox) oO oO c\n> oa oO oa oO a Cc",
+  "relevant": true,
+  "x_kind": "cycles",
+  "x_fit": {
+    "slope": 9.014299505143397,
+    "offset": -899.0020098618231,
+    "ticks": 8
+  },
+  "y_fit": {
+    "slope": -0.0446143799150933,
+    "offset": 100.99956778930867,
+    "ticks": 6
+  },
+  "status": "needs_review",
+  "calibration_source": "OCR; must be reviewed",
+  "curves": [],
+  "x_calibration": [
+    [
+      101,
+      11.442240157659967
+    ],
+    [
+      988,
+      8007.1259012198525
+    ]
+  ],
+  "y_calibration": [
+    [
+      21,
+      100.0626658110917
+    ],
+    [
+      692,
+      70.12641688806411
+    ]
+  ],
+  "exclude": [],
+  "legend_exclude": [
+    [
+      721,
+      27,
+      985,
+      66
+    ],
+    [
+      720,
+      66,
+      985,
+      105
+    ],
+    [
+      720,
+      104,
+      985,
+      143
+    ],
+    [
+      720,
+      141,
+      985,
+      180
+    ],
+    [
+      721,
+      179,
+      985,
+      217
+    ],
+    [
+      721,
+      217,
+      985,
+      255
+    ]
+  ],
+  "extracted_groups": [
+    {
+      "group": "legend_01",
+      "rgb": [
+        250,
+        2,
+        0
+      ],
+      "segments": 1,
+      "points": 21,
+      "label_ocr": "Cell A01 1C",
+      "identity": "legend marker and line style",
+      "line_style": "solid"
+    },
+    {
+      "group": "legend_02",
+      "rgb": [
+        0,
+        2,
+        249
+      ],
+      "segments": 1,
+      "points": 13,
+      "label_ocr": "Cell BO1 1C",
+      "identity": "legend marker and line style",
+      "line_style": "solid"
+    },
+    {
+      "group": "legend_03",
+      "rgb": [
+        4,
+        253,
+        0
+      ],
+      "segments": 1,
+      "points": 17,
+      "label_ocr": "Cell CO1 1C",
+      "identity": "legend marker and line style",
+      "line_style": "solid"
+    },
+    {
+      "group": "legend_04",
+      "rgb": [
+        253,
+        2,
+        0
+      ],
+      "segments": 1,
+      "points": 7,
+      "label_ocr": "Cell A03 3C",
+      "identity": "legend marker and line style",
+      "line_style": "dashed"
+    },
+    {
+      "group": "legend_05",
+      "rgb": [
+        1,
+        1,
+        246
+      ],
+      "segments": 1,
+      "points": 5,
+      "label_ocr": "Cell BO3 3C",
+      "identity": "legend marker and line style",
+      "line_style": "dashed"
+    },
+    {
+      "group": "legend_06",
+      "rgb": [
+        3,
+        253,
+        2
+      ],
+      "segments": 1,
+      "points": 5,
+      "label_ocr": "‘Cell CO3 3C",
+      "identity": "legend marker and line style",
+      "line_style": "dashed"
+    }
+  ],
+  "points": 68,
+  "duplicate_samples_removed": 0,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 9.014299505143395,
+    "capacity_per_pixel_at_top": 0.044614379915088875
+  }
+}

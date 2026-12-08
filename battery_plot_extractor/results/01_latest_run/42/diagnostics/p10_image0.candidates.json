@@ -1,0 +1,127 @@
+{
+  "page": 10,
+  "image_index": 0,
+  "image": "p10_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        199,
+        18,
+        1744,
+        1231
+      ],
+      "x_label_ocr": "0) 2 - 6 8 10 12 14 16",
+      "y_label_ocr": "ae ee ee — PS ie er\na w > be > dart Nou\nAWurhkhUu wvAwubhu SGuouwe\nies “i EE Brrr ee lng ee, ee a, EE Ee ee, 3",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          1099,
+          89,
+          1741,
+          324
+        ],
+        [
+          1098,
+          536,
+          1741,
+          770
+        ],
+        [
+          574,
+          690,
+          1740,
+          844
+        ],
+        [
+          325,
+          987,
+          1741,
+          1141
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        1164,
+        99,
+        1733,
+        259
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        1163,
+        546,
+        1733,
+        705
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        639,
+        700,
+        1732,
+        779
+      ],
+      "x_label_ocr": "6 8 10 12 14 If",
+      "y_label_ocr": "ty |\n — AL\n0\nQ |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        390,
+        997,
+        1733,
+        1076
+      ],
+      "x_label_ocr": "EXp@-30°C [ovssssrhrorrtesseedeesnsee Geese Poot eee ecesseene",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

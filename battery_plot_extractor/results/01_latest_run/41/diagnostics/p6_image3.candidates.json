@@ -1,0 +1,30 @@
+{
+  "page": 6,
+  "image_index": 3,
+  "image": "p6_image3.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        128,
+        18,
+        935,
+        457
+      ],
+      "x_label_ocr": "a hl nail 1\n100 90 80 70\nC/4 capacity retention (%)",
+      "y_label_ocr": "Normalized DCiR (%)\ns 2 8 B BE\n> oO oO oO oO c\na F | 7 | |",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.11368856424740083,
+        "offset": 152.18155761542218,
+        "ticks": 5
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

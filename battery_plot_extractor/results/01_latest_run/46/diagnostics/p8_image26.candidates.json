@@ -1,0 +1,26 @@
+{
+  "page": 8,
+  "image_index": 26,
+  "image": "p8_image26.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        503,
+        168
+      ],
+      "x_label_ocr": "” TAY _ a",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

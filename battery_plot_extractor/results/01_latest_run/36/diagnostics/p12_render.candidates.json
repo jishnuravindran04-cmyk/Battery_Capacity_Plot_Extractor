@@ -1,0 +1,110 @@
+{
+  "page": 12,
+  "image_index": -1,
+  "image": "p12_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        299,
+        175,
+        680,
+        522
+      ],
+      "x_label_ocr": "Pristine Cell 18 Cell 13\n's of the measured capacities of (a) Gr and (b",
+      "y_label_ocr": "Gr|Li capacity (mAh-cm’?)\n> N Nv n\n> N foo} «",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0008658008658008678,
+        "offset": 3.054112554112556,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        299,
+        666,
+        680,
+        1013
+      ],
+      "x_label_ocr": "Pristine Cell 18 Cell 13\n's of the measured capacities of (a) Gr and (b",
+      "y_label_ocr": "MC|Li capacity (mAh-cm~\n> ie) Nh i) N\n. n oN n N ©\n> & [o>] foe} _ a ix",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": {
+        "slope": -0.0002883016956129414,
+        "offset": 2.712653927140893,
+        "ticks": 6
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        948,
+        1632,
+        1524,
+        1854
+      ],
+      "x_label_ocr": "Yy electrodes contact\nY (Ra Rp T) | (RaW)\nype i——",
+      "y_label_ocr": "ao >\n\nav > 3\n\n7 a\n\n, \\\nwn XN",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        607,
+        1649,
+        986,
+        1854
+      ],
+      "x_label_ocr": "Burse pouch Electrode ary-\nout (LAMp,)\n(Ro %, Rp 4)",
+      "y_label_ocr": "VN Oe\ns le\no 63\nvw\n.\n\n2",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_5",
+      "box": [
+        607,
+        1747,
+        1511,
+        2110
+      ],
+      "x_label_ocr": "Electrocnemically opservanle preceding cell Jalure\n1 mechanisms influence thermodynamic diagnostics, kinetic diagnostics, and failure for these con",
+      "y_label_ocr": "3\n9\na\n=7\na\npat",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "page": 106,
+  "image_index": 94,
+  "image": "p106_image94.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        0,
+        0,
+        447,
+        133
+      ],
+      "x_label_ocr": "(YS I(",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        29,
+        170,
+        91,
+        244
+      ],
+      "x_label_ocr": "Ce",
+      "y_label_ocr": "me\n—_—",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

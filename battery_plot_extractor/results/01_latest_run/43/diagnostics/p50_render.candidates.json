@@ -1,0 +1,77 @@
+{
+  "page": 50,
+  "image_index": -1,
+  "image": "p50_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        141,
+        1451,
+        1120,
+        1653
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": [
+        [
+          337,
+          1519,
+          547,
+          1653
+        ],
+        [
+          624,
+          1519,
+          834,
+          1653
+        ]
+      ]
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        402,
+        1529,
+        539,
+        1641
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "ro)\nS",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        689,
+        1529,
+        826,
+        1641
+      ],
+      "x_label_ocr": "",
+      "y_label_ocr": "ro)\nS",
+      "relevant": false,
+      "x_kind": null,
+      "x_fit": null,
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

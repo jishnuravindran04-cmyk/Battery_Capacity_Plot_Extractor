@@ -1,0 +1,84 @@
+{
+  "page": 7,
+  "image_index": 0,
+  "image": "p7_image0.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        117,
+        43,
+        1363,
+        280
+      ],
+      "x_label_ocr": "0 2000 4000 6000 8000 10000 12000 14000 16000 1800\ntime (cs)",
+      "y_label_ocr": "nm NB\noO oO Oo Cc",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 14.42564412515058,
+        "offset": -1678.0043586287968,
+        "ticks": 9
+      },
+      "y_fit": {
+        "slope": -0.2977137294936016,
+        "offset": 54.715541732943954,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        117,
+        404,
+        1363,
+        641
+      ],
+      "x_label_ocr": "0 2000 4000 6000 8000 10000 12000 14000 16000 1800\ntime (cs)",
+      "y_label_ocr": "Current (A)\no 8",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 14.42564412515058,
+        "offset": -1678.0043586287968,
+        "ticks": 9
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        117,
+        766,
+        1363,
+        1001
+      ],
+      "x_label_ocr": "0 2000 4000 6000 8000 10000 12000 14000 16000 1800\ntime (cs)",
+      "y_label_ocr": "cn a ¢\n5S co 8 &",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 14.42564412515058,
+        "offset": -1678.0043586287968,
+        "ticks": 9
+      },
+      "y_fit": {
+        "slope": -0.6714586594013868,
+        "offset": 615.1522617046352,
+        "ticks": 3
+      },
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}

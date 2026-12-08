@@ -1,0 +1,99 @@
+{
+  "page": 16,
+  "image_index": -1,
+  "image": "p16_render.png",
+  "candidates": [
+    {
+      "id": "auto_1",
+      "box": [
+        354,
+        264,
+        1467,
+        520
+      ],
+      "x_label_ocr": "I\n) 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "Cell voltage [V]\nSed\n> a e",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.796454282649166,
+        "offset": -636.5425323228169,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_2",
+      "box": [
+        354,
+        619,
+        1467,
+        872
+      ],
+      "x_label_ocr": "I\n) 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "|Voltage deviation] [%]\n) = rp i) ES o",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.796454282649166,
+        "offset": -636.5425323228169,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_3",
+      "box": [
+        354,
+        1347,
+        1467,
+        1603
+      ],
+      "x_label_ocr": "I\n) 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "Cell voltage [V]\n2\n> a zn",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.796454282649166,
+        "offset": -636.5425323228169,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    },
+    {
+      "id": "auto_4",
+      "box": [
+        354,
+        1702,
+        1467,
+        1958
+      ],
+      "x_label_ocr": "I\n) 200 400 600 800 1000 1200 1400 1600 1800 2000\nTime [s]",
+      "y_label_ocr": "|Voltage deviation] [%]\n> =— OO oO BF CG",
+      "relevant": false,
+      "x_kind": "time",
+      "x_fit": {
+        "slope": 1.796454282649166,
+        "offset": -636.5425323228169,
+        "ticks": 10
+      },
+      "y_fit": null,
+      "status": "needs_review",
+      "calibration_source": "OCR; must be reviewed",
+      "curves": [],
+      "exclude": []
+    }
+  ]
+}
