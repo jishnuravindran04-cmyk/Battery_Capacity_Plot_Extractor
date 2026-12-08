@@ -6,8 +6,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Excluded exploratory check runs (large intermediate outputs)
+# Excluded exploratory check runs and draft report outputs
 battery_plot_extractor/results/03_earlier_checks/
+output/
 
 # Local tooling / environment directories
 .agents/

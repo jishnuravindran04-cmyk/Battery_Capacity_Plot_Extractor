@@ -16,7 +16,6 @@ MSc CSDA mini-project at **Kerala University of Digital Sciences, Innovation and
   - [`example_profiles.json`](battery_plot_extractor/example_profiles.json) & [`example_results/`](battery_plot_extractor/example_results/) — Manually calibrated reference examples
   - [`Reference Papers/`](battery_plot_extractor/Reference%20Papers/) — 18 battery ageing PDFs used for evaluation
   - [`results/`](battery_plot_extractor/results/) — Batch evaluation outputs (`01_latest_run` and `02_baseline`)
-- [`output/pdf/`](output/pdf/) — Mini-project report PDF ([`Battery_Capacity_Plot_Extractor_Report.pdf`](output/pdf/Battery_Capacity_Plot_Extractor_Report.pdf)), Overleaf archive, and LaTeX source ([`overleaf/`](output/pdf/overleaf/))
 
 ## Quick start
 
