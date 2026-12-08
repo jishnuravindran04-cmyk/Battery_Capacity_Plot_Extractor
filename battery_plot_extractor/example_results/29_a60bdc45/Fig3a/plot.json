@@ -1,0 +1,39 @@
+{
+  "page": 3,
+  "figure": "3(a)",
+  "x_unit": "cycle number",
+  "capacity_unit": "percent relative to C/10 capacity",
+  "selection": "manual after automatic OCR failed to recognize the y-axis label",
+  "method": "marker template matching with color channels, manually read axis ticks and series guides",
+  "x_calibration": [
+    [
+      142,
+      0
+    ],
+    [
+      970,
+      200
+    ]
+  ],
+  "y_calibration": [
+    [
+      16,
+      90
+    ],
+    [
+      607,
+      65
+    ]
+  ],
+  "curve_markers": {
+    "0.75 M": "black circles",
+    "1.00 M": "blue squares",
+    "1.25 M": "green diamonds",
+    "1.50 M": "red pluses",
+    "1.75 M": "purple crosses",
+    "2.00 M": "brown stars"
+  },
+  "points": 385,
+  "status": "needs_review",
+  "scope": "Marker-center estimates; no error bars digitized. Low-scoring matches are omitted."
+}

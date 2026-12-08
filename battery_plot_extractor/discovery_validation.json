@@ -1,0 +1,256 @@
+[
+  {
+    "paper": "36.pdf",
+    "mode": "OCR discovery on native embedded figure, profiles disabled",
+    "selected": [
+      {
+        "id": "auto_3",
+        "box": [
+          105,
+          353,
+          759,
+          870
+        ],
+        "x_label_ocr": "a a a a A\n0 100 200 300 400 500 600\nTime (days)",
+        "y_label_ocr": "Relative discharge capacity\n> ° ° ° °\n>» FP Nn FS wow LS © c\n1 ~N a @ oa Oo a me C",
+        "relevant": true,
+        "x_kind": "time",
+        "x_fit": {
+          "slope": 0.9970044425700021,
+          "offset": -106.87728580770347,
+          "ticks": 6
+        },
+        "y_fit": {
+          "slope": -0.0007710903138893096,
+          "offset": 1.3229315701940216,
+          "ticks": 6
+        },
+        "status": "needs_review",
+        "calibration_source": "OCR; must be reviewed",
+        "curves": [],
+        "x_calibration": [
+          [
+            105,
+            -2.1918193378532465
+          ],
+          [
+            759,
+            649.849086102928
+          ]
+        ],
+        "y_calibration": [
+          [
+            353,
+            1.0507366893910954
+          ],
+          [
+            870,
+            0.6520829971103222
+          ]
+        ],
+        "exclude": []
+      },
+      {
+        "id": "auto_4",
+        "box": [
+          797,
+          353,
+          1441,
+          871
+        ],
+        "x_label_ocr": "0 500 1000 1500 2000 2500 300(\nEquivalent full cycles",
+        "y_label_ocr": "Relative discharge capacity\n> ° ° ° °\n» FP NIN SP wow LF © c\n1 ~N a @ oa Oo a me C",
+        "relevant": true,
+        "x_kind": "cycles",
+        "x_fit": {
+          "slope": 4.686139044944139,
+          "offset": -3741.1117975525276,
+          "ticks": 7
+        },
+        "y_fit": {
+          "slope": -0.0007710903138893096,
+          "offset": 1.3229315701940216,
+          "ticks": 6
+        },
+        "status": "needs_review",
+        "calibration_source": "OCR; must be reviewed",
+        "curves": [],
+        "x_calibration": [
+          [
+            797,
+            -6.258978732048945
+          ],
+          [
+            1441,
+            3011.614566211976
+          ]
+        ],
+        "y_calibration": [
+          [
+            353,
+            1.0507366893910954
+          ],
+          [
+            871,
+            0.6513119067964329
+          ]
+        ],
+        "exclude": []
+      },
+      {
+        "id": "auto_5",
+        "box": [
+          1481,
+          354,
+          2125,
+          870
+        ],
+        "x_label_ocr": "0 500 1000 1500 2000 2500 300\nEquivalent full cycles",
+        "y_label_ocr": "Relative discharge capacity\n> ° ° ° 7\n>» FP Nn FS wow LS © fe\n1 ~N a @ oa Oo a me C",
+        "relevant": true,
+        "x_kind": "cycles",
+        "x_fit": {
+          "slope": 4.69418934573477,
+          "offset": -6958.503601228951,
+          "ticks": 6
+        },
+        "y_fit": {
+          "slope": -0.0007710903138893096,
+          "offset": 1.3229315701940216,
+          "ticks": 6
+        },
+        "status": "needs_review",
+        "calibration_source": "OCR; must be reviewed",
+        "curves": [],
+        "x_calibration": [
+          [
+            1481,
+            -6.409180195756562
+          ],
+          [
+            2125,
+            3016.648758457435
+          ]
+        ],
+        "y_calibration": [
+          [
+            354,
+            1.049965599077206
+          ],
+          [
+            870,
+            0.6520829971103222
+          ]
+        ],
+        "exclude": []
+      }
+    ]
+  },
+  {
+    "paper": "44.pdf",
+    "mode": "OCR discovery on native embedded figure, profiles disabled",
+    "selected": [
+      {
+        "id": "auto_1",
+        "box": [
+          95,
+          18,
+          708,
+          506
+        ],
+        "x_label_ocr": "0 1000 2000 3000 4000 5000\nEq. full cycles",
+        "y_label_ocr": "Normalized Capacity / % :\nN lee) io} ¢\n°o fo) fo! x.",
+        "relevant": true,
+        "x_kind": "cycles",
+        "x_fit": {
+          "slope": 9.03247038472993,
+          "offset": -909.0048643701532,
+          "ticks": 6
+        },
+        "y_fit": {
+          "slope": -0.07168458781362005,
+          "offset": 100.96774193548387,
+          "ticks": 3
+        },
+        "status": "needs_review",
+        "calibration_source": "OCR; must be reviewed",
+        "curves": [],
+        "x_calibration": [
+          [
+            95,
+            -50.92017782080984
+          ],
+          [
+            708,
+            5485.984168018637
+          ]
+        ],
+        "y_calibration": [
+          [
+            18,
+            99.6774193548387
+          ],
+          [
+            506,
+            64.69534050179212
+          ]
+        ],
+        "exclude": [
+          [
+            341,
+            28,
+            705,
+            335
+          ]
+        ]
+      },
+      {
+        "id": "auto_2",
+        "box": [
+          406,
+          38,
+          697,
+          270
+        ],
+        "x_label_ocr": "0 100 200 300 400)\nCycle time (days)",
+        "y_label_ocr": "f\nNormalized Capacity / %\n> as 2 gs &§",
+        "relevant": true,
+        "x_kind": "cycles",
+        "x_fit": {
+          "slope": 1.3744351905789003,
+          "offset": -559.1463702630789,
+          "ticks": 3
+        },
+        "y_fit": {
+          "slope": -0.17463652343675523,
+          "offset": 106.89505412588314,
+          "ticks": 4
+        },
+        "status": "needs_review",
+        "calibration_source": "OCR; must be reviewed",
+        "curves": [],
+        "x_calibration": [
+          [
+            406,
+            -1.1256828880453895
+          ],
+          [
+            697,
+            398.83495757041464
+          ]
+        ],
+        "y_calibration": [
+          [
+            38,
+            100.25886623528643
+          ],
+          [
+            270,
+            59.743192797959225
+          ]
+        ],
+        "exclude": []
+      }
+    ]
+  }
+]

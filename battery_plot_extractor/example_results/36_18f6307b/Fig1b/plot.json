@@ -1,0 +1,286 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "y_calibration": [
+    [
+      354,
+      1.05
+    ],
+    [
+      872,
+      0.65
+    ]
+  ],
+  "y_label": "Relative discharge capacity",
+  "y_unit": "fraction of initial capacity",
+  "status": "needs_review",
+  "calibration_source": "manually inspected example; native embedded-image pixels",
+  "id": "Fig1b",
+  "box": [
+    797,
+    354,
+    1440,
+    872
+  ],
+  "x_calibration": [
+    [
+      797,
+      0
+    ],
+    [
+      1439,
+      3000
+    ]
+  ],
+  "x_kind": "cycles",
+  "x_unit": "equivalent full cycles",
+  "expected_cell_curves": 14,
+  "curves": [
+    {
+      "id": "cell_07",
+      "swatch": [
+        540,
+        31
+      ]
+    },
+    {
+      "id": "cell_08",
+      "swatch": [
+        540,
+        78
+      ]
+    },
+    {
+      "id": "cell_09",
+      "swatch": [
+        540,
+        125
+      ]
+    },
+    {
+      "id": "cell_10",
+      "swatch": [
+        540,
+        172
+      ]
+    },
+    {
+      "id": "cell_11",
+      "swatch": [
+        540,
+        220
+      ]
+    },
+    {
+      "id": "cell_12",
+      "swatch": [
+        540,
+        267
+      ]
+    },
+    {
+      "id": "cell_13",
+      "swatch": [
+        540,
+        314
+      ]
+    },
+    {
+      "id": "cell_14",
+      "swatch": [
+        1130,
+        31
+      ]
+    },
+    {
+      "id": "cell_15",
+      "swatch": [
+        1130,
+        78
+      ]
+    },
+    {
+      "id": "cell_16",
+      "swatch": [
+        1130,
+        125
+      ]
+    },
+    {
+      "id": "cell_17",
+      "swatch": [
+        1130,
+        172
+      ]
+    },
+    {
+      "id": "cell_18",
+      "swatch": [
+        1130,
+        220
+      ]
+    },
+    {
+      "id": "cell_19",
+      "swatch": [
+        1130,
+        267
+      ]
+    },
+    {
+      "id": "cell_20",
+      "swatch": [
+        1130,
+        314
+      ]
+    }
+  ],
+  "extracted_groups": [
+    {
+      "group": "cell_07",
+      "rgb": [
+        251,
+        188,
+        187
+      ],
+      "segments": 42,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_08",
+      "rgb": [
+        251,
+        171,
+        184
+      ],
+      "segments": 23,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_09",
+      "rgb": [
+        250,
+        156,
+        179
+      ],
+      "segments": 21,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_10",
+      "rgb": [
+        250,
+        129,
+        170
+      ],
+      "segments": 19,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_11",
+      "rgb": [
+        247,
+        104,
+        162
+      ],
+      "segments": 21,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_12",
+      "rgb": [
+        240,
+        77,
+        155
+      ],
+      "segments": 18,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_13",
+      "rgb": [
+        226,
+        55,
+        151
+      ],
+      "segments": 16,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_14",
+      "rgb": [
+        205,
+        29,
+        140
+      ],
+      "segments": 19,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_15",
+      "rgb": [
+        184,
+        3,
+        127
+      ],
+      "segments": 7,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_16",
+      "rgb": [
+        163,
+        0,
+        123
+      ],
+      "segments": 10,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_17",
+      "rgb": [
+        140,
+        0,
+        119
+      ],
+      "segments": 5,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_18",
+      "rgb": [
+        116,
+        1,
+        119
+      ],
+      "segments": 9,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_19",
+      "rgb": [
+        90,
+        1,
+        112
+      ],
+      "segments": 7,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_20",
+      "rgb": [
+        70,
+        1,
+        104
+      ],
+      "segments": 3,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    }
+  ],
+  "points": 6417,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 4.672897196261682,
+    "capacity_per_pixel_at_top": 0.0007722007722008595
+  }
+}

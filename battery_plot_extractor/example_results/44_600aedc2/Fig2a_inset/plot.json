@@ -1,0 +1,130 @@
+{
+  "page": 4,
+  "image_index": 0,
+  "y_label": "Normalised capacity",
+  "y_unit": "percent",
+  "expected_cell_curves": 8,
+  "calibration_source": "manually inspected example; native embedded-image pixels",
+  "status": "needs_review",
+  "curves": [
+    {
+      "id": "1C",
+      "rgb": [
+        38,
+        11,
+        216
+      ],
+      "identity": "1C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    },
+    {
+      "id": "2C",
+      "rgb": [
+        142,
+        246,
+        69
+      ],
+      "identity": "2C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    },
+    {
+      "id": "3C",
+      "rgb": [
+        182,
+        31,
+        37
+      ],
+      "identity": "3C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    },
+    {
+      "id": "4C",
+      "rgb": [
+        197,
+        160,
+        60
+      ],
+      "identity": "4C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    }
+  ],
+  "id": "Fig2a_inset",
+  "box": [
+    407,
+    39,
+    697,
+    270
+  ],
+  "x_calibration": [
+    [
+      407,
+      0
+    ],
+    [
+      697,
+      400
+    ]
+  ],
+  "y_calibration": [
+    [
+      39,
+      100
+    ],
+    [
+      270,
+      60
+    ]
+  ],
+  "x_kind": "time",
+  "x_unit": "days",
+  "step_pixels": 1,
+  "min_segment_points": 5,
+  "min_segment_span": 8,
+  "max_gap_pixels": 10,
+  "max_jump_pixels": 28,
+  "colour_tolerance": 65,
+  "extracted_groups": [
+    {
+      "group": "1C",
+      "rgb": [
+        38,
+        11,
+        216
+      ],
+      "segments": 6,
+      "identity": "1C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    },
+    {
+      "group": "2C",
+      "rgb": [
+        142,
+        246,
+        69
+      ],
+      "segments": 3,
+      "identity": "2C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    },
+    {
+      "group": "3C",
+      "rgb": [
+        182,
+        31,
+        37
+      ],
+      "segments": 7,
+      "identity": "3C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    },
+    {
+      "group": "4C",
+      "rgb": [
+        197,
+        160,
+        60
+      ],
+      "segments": 4,
+      "identity": "4C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+    }
+  ],
+  "points": 952,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 1.3793103448275863,
+    "capacity_per_pixel_at_top": 0.17316017316016996
+  }
+}

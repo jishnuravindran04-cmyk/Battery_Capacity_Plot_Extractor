@@ -1,0 +1,21 @@
+# Virtual environments and Python cache
+.venv/
+battery_plot_extractor/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Excluded exploratory check runs (large intermediate outputs)
+battery_plot_extractor/results/03_earlier_checks/
+
+# Local tooling / environment directories
+.agents/
+.aws/
+.codex/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~

@@ -1,0 +1,368 @@
+[
+  {
+    "pdf": "upload/36.pdf",
+    "sha256": "18f6307bf059b24d9f3d2672f96c7cd4bc5aab679442268c2c09e919c318d73a",
+    "selected_plots": 3,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "plot": "Fig1a",
+        "selection": "exact-PDF calibrated profile",
+        "status": "provisional",
+        "points": 3895,
+        "groups": [
+          {
+            "group": "cell_01",
+            "rgb": [
+              158,
+              216,
+              153
+            ],
+            "segments": 20,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_02",
+            "rgb": [
+              114,
+              195,
+              115
+            ],
+            "segments": 11,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_03",
+            "rgb": [
+              58,
+              169,
+              88
+            ],
+            "segments": 8,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_04",
+            "rgb": [
+              32,
+              138,
+              67
+            ],
+            "segments": 12,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_05",
+            "rgb": [
+              0,
+              101,
+              33
+            ],
+            "segments": 3,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_06",
+            "rgb": [
+              8,
+              71,
+              28
+            ],
+            "segments": 1,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          }
+        ]
+      },
+      {
+        "plot": "Fig1b",
+        "selection": "exact-PDF calibrated profile",
+        "status": "provisional",
+        "points": 6417,
+        "groups": [
+          {
+            "group": "cell_07",
+            "rgb": [
+              251,
+              188,
+              187
+            ],
+            "segments": 42,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_08",
+            "rgb": [
+              251,
+              171,
+              184
+            ],
+            "segments": 23,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_09",
+            "rgb": [
+              250,
+              156,
+              179
+            ],
+            "segments": 21,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_10",
+            "rgb": [
+              250,
+              129,
+              170
+            ],
+            "segments": 19,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_11",
+            "rgb": [
+              247,
+              104,
+              162
+            ],
+            "segments": 21,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_12",
+            "rgb": [
+              240,
+              77,
+              155
+            ],
+            "segments": 18,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_13",
+            "rgb": [
+              226,
+              55,
+              151
+            ],
+            "segments": 16,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_14",
+            "rgb": [
+              205,
+              29,
+              140
+            ],
+            "segments": 19,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_15",
+            "rgb": [
+              184,
+              3,
+              127
+            ],
+            "segments": 7,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_16",
+            "rgb": [
+              163,
+              0,
+              123
+            ],
+            "segments": 10,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_17",
+            "rgb": [
+              140,
+              0,
+              119
+            ],
+            "segments": 5,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_18",
+            "rgb": [
+              116,
+              1,
+              119
+            ],
+            "segments": 9,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_19",
+            "rgb": [
+              90,
+              1,
+              112
+            ],
+            "segments": 7,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_20",
+            "rgb": [
+              70,
+              1,
+              104
+            ],
+            "segments": 3,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          }
+        ]
+      },
+      {
+        "plot": "Fig1c",
+        "selection": "exact-PDF calibrated profile",
+        "status": "provisional",
+        "points": 463,
+        "groups": [
+          {
+            "group": "cell_21",
+            "rgb": [
+              254,
+              214,
+              136
+            ],
+            "segments": 8,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_22",
+            "rgb": [
+              254,
+              149,
+              33
+            ],
+            "segments": 2,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          },
+          {
+            "group": "cell_23",
+            "rgb": [
+              204,
+              75,
+              1
+            ],
+            "segments": 3,
+            "identity": "legend colour; overlaps and annotations may contaminate"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pdf": "upload/44.pdf",
+    "sha256": "600aedc2f34af4b25a4e73d019e00f176bd6114442be504927087e340508fed0",
+    "selected_plots": 2,
+    "status": "candidates_found",
+    "plots": [
+      {
+        "plot": "Fig2a_main",
+        "selection": "exact-PDF calibrated profile",
+        "status": "provisional",
+        "points": 1172,
+        "groups": [
+          {
+            "group": "1C",
+            "rgb": [
+              38,
+              11,
+              216
+            ],
+            "segments": 14,
+            "identity": "1C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          },
+          {
+            "group": "2C",
+            "rgb": [
+              142,
+              246,
+              69
+            ],
+            "segments": 21,
+            "identity": "2C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          },
+          {
+            "group": "3C",
+            "rgb": [
+              182,
+              31,
+              37
+            ],
+            "segments": 21,
+            "identity": "3C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          },
+          {
+            "group": "4C",
+            "rgb": [
+              197,
+              160,
+              60
+            ],
+            "segments": 12,
+            "identity": "4C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          }
+        ]
+      },
+      {
+        "plot": "Fig2a_inset",
+        "selection": "exact-PDF calibrated profile",
+        "status": "provisional",
+        "points": 952,
+        "groups": [
+          {
+            "group": "1C",
+            "rgb": [
+              38,
+              11,
+              216
+            ],
+            "segments": 6,
+            "identity": "1C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          },
+          {
+            "group": "2C",
+            "rgb": [
+              142,
+              246,
+              69
+            ],
+            "segments": 3,
+            "identity": "2C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          },
+          {
+            "group": "3C",
+            "rgb": [
+              182,
+              31,
+              37
+            ],
+            "segments": 7,
+            "identity": "3C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          },
+          {
+            "group": "4C",
+            "rgb": [
+              197,
+              160,
+              60
+            ],
+            "segments": 4,
+            "identity": "4C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+          }
+        ]
+      }
+    ]
+  }
+]

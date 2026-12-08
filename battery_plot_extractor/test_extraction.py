@@ -1,0 +1,188 @@
+import csv,json,tempfile,unittest
+from pathlib import Path
+from unittest.mock import patch
+import numpy as np
+from PIL import Image,ImageDraw
+from extract import capacity_square_template,colour_palette,convert,crossed_marker_scores,deduplicate_trace_rows,digitise,fit_axis,frames,is_capacity_label,link_ridges,match_isolated_measurements,numbers,short_colour_legend,steep_trace_samples
+
+class NumericalTests(unittest.TestCase):
+ def test_measurement_symbols_omit_matching_fit_lines(self):
+  im=Image.new('RGB',(300,170),'white')
+  draw=ImageDraw.Draw(im)
+  boxes=[(10,y,100,y+16) for y in (10,28,46,64)]
+  draw.line((17,18,36,18),fill='blue')
+  draw.ellipse((23,32,29,38),fill='blue')
+  draw.line((17,54,36,54),fill='red')
+  draw.rectangle((23,68,29,74),fill='red')
+  draw.line((112,42,283,42),fill='blue')
+  draw.line((112,105,283,105),fill='red')
+  for x in (130,190,250):
+   draw.ellipse((x-3,57,x+3,63),fill='blue')
+   draw.rectangle((x-3,122,x+3,128),fill='red')
+  with patch('extract.ocr',side_effect=['Blue measured','Red measured']):
+   series=match_isolated_measurements(im,{'box':[0,0,299,169],'legend_exclude':boxes})
+  self.assertEqual([len(s[3]) for s in series],[3,3])
+  self.assertEqual({y for s in series for _,y in s[3]},{60,125})
+
+ def test_abbreviated_capacity_axis_requires_charge_units(self):
+  self.assertTrue(is_capacity_label('C / Ah'))
+  self.assertTrue(is_capacity_label('C [mAh]'))
+  for label in ('C','C / °C','p / kPa','R / Ohm'):
+   self.assertFalse(is_capacity_label(label))
+
+ def test_short_legend_uses_aligned_swatches_over_other_ink(self):
+  im=Image.new('RGB',(220,110),'white')
+  draw=ImageDraw.Draw(im)
+  draw.rectangle((76,20,83,27),fill='red')
+  draw.ellipse((76,51,83,58),fill='blue')
+  draw.rectangle((46,17,68,63),fill='green')
+  with patch('extract.legend_regions',return_value=[(45,10,195,39),(45,40,195,72)]):
+   masks,palette=short_colour_legend(im,(0,0,220,110))
+  self.assertEqual([rgb for _,rgb in palette],[[255,0,0],[0,0,255]])
+  self.assertTrue(all(left>68 for left,_,_,_ in masks))
+
+ def test_capacity_axis_marker_requires_square_swatch(self):
+  tokens={'text':['Discharge','Capacity'],'conf':[95,95],
+          'left':[130,215],'top':[40,40],'width':[80,70],'height':[22,22],
+          'block_num':[1,1],'par_num':[1,1],'line_num':[1,1]}
+  with patch('extract.pytesseract.image_to_data',return_value=tokens):
+   for expected in (True,False):
+    im=Image.new('RGB',(300,100),'white')
+    draw=ImageDraw.Draw(im)
+    draw.line((50,50,75,50),fill='black')
+    draw.line((85,50,115,50),fill='black')
+    if expected:
+     draw.rectangle((75,45,85,55),outline='black')
+    else:
+     draw.polygon([(80,43),(74,55),(86,55)],outline='black')
+    self.assertEqual(capacity_square_template(np.array(im)) is not None,expected)
+
+ def test_crossing_keeps_directions_and_flags_uncertainty(self):
+  active={0:{'x':8,'y':18,'velocity':2},1:{'x':8,'y':22,'velocity':-2}}
+  links,ambiguous=link_ridges(active,[18,22],10,8,2)
+  self.assertEqual(links,{0:1,1:0})
+  self.assertEqual(ambiguous,{0,1})
+  links,_=link_ridges(active,[33],10,8,2)
+  self.assertEqual(links,{})
+
+ def test_deduplicate_same_ridge_without_collapsing_distinct_curves(self):
+  common={'curve_group':'grayscale','pixel_x':12,'ambiguous_link':False}
+  rows=[dict(common,pixel_y=10.,segment=0),dict(common,pixel_y=10.5,segment=1),
+        dict(common,pixel_y=15.,segment=1),dict(common,curve_group='red',pixel_y=10.,segment=0)]
+  result=deduplicate_trace_rows(rows)
+  self.assertEqual([row['pixel_y'] for row in result],[10.,15.,10.])
+  self.assertTrue(result[0]['ambiguous_link'])
+
+ def test_steep_tracing_recovers_ink_and_skips_vertical_bar(self):
+  im=Image.new('L',(110,100),0)
+  draw=ImageDraw.Draw(im)
+  draw.line((20,15,33,82),fill=1,width=2)
+  draw.line((80,15,80,82),fill=1)
+  mask=np.array(im)
+  tracks=steep_trace_samples(mask,np.zeros_like(mask))
+  self.assertGreater(sum(len(track) for track in tracks),20)
+  self.assertTrue(all(x<40 and mask[y,x] for track in tracks for x,y in track))
+  self.assertEqual(steep_trace_samples(mask,mask),[])
+
+ def test_cross_marker_rejects_fit_line_and_error_bar(self):
+  im=Image.new('L',(110,85),0)
+  draw=ImageDraw.Draw(im)
+  draw.line((20,20,36,36),fill=1)
+  draw.line((20,36,36,20),fill=1)
+  draw.line((78,12,78,46),fill=1,width=2)
+  draw.line((70,12,86,12),fill=1)
+  draw.line((70,46,86,46),fill=1)
+  draw.line((10,57,95,76),fill=1,width=2)
+  scores=crossed_marker_scores(np.array(im),5)
+  self.assertGreater(scores[28,28],.99)
+  self.assertLess(scores[:,55:].max(),.99)
+  self.assertLess(scores[55:].max(),.99)
+
+ def test_extract_monochrome_curve_while_excluding_grid(self):
+  im=Image.new('RGB',(300,200),'white')
+  draw=ImageDraw.Draw(im)
+  draw.line((10,145,285,145),fill='black',width=2)
+  draw.line((30,40,260,120),fill='black',width=3)
+  plot={'box':[10,10,285,185],'x_calibration':[[10,0],[285,100]],
+        'y_calibration':[[10,100],[185,0]]}
+  with tempfile.TemporaryDirectory() as td:
+   out=Path(td)
+   digitise(im,plot,out)
+   with (out/'data.csv').open() as stream:
+    rows=list(csv.DictReader(stream))
+   self.assertGreater(len(rows),100)
+   self.assertEqual({row['curve_group'] for row in rows},{'grayscale'})
+   self.assertTrue(all(float(row['pixel_y'])<125 for row in rows))
+
+ def test_merge_red_hue_wrap_only_for_similar_colours(self):
+  im=Image.new('RGB',(100,80),'white')
+  draw=ImageDraw.Draw(im)
+  draw.line((5,20,95,20),fill=(240,6,4),width=3)
+  draw.line((5,40,95,40),fill=(222,24,32),width=3)
+  plot={'box':[0,0,100,80]}
+  self.assertEqual([group['id'] for group in colour_palette(im,plot)],['red'])
+  draw.line((5,60,95,60),fill=(230,25,110),width=9)
+  self.assertEqual([group['id'] for group in colour_palette(im,plot)],['red','pink'])
+
+ def test_decimal_comma_ticks(self):
+  tokens={'text':['0,95','0,875','1,000','-0,8','1.2'],
+          'conf':[95]*5,'left':[0]*5,'top':[0]*5,'width':[10]*5,'height':[10]*5}
+  with patch('extract.pytesseract.image_to_data',return_value=tokens):
+   self.assertEqual([value for _,_,value in numbers(Image.new('RGB',(20,20)))],
+                    [.95,.875,-.8,1.2])
+
+ def test_dual_axis_exports_only_identified_capacity_curves(self):
+  im=Image.new('RGB',(240,180),'white')
+  draw=ImageDraw.Draw(im)
+  draw.line((20,50,215,85),fill='blue',width=3)
+  draw.line((20,100,215,130),fill='red',width=3)
+  plot={'box':[10,10,225,160],'x_calibration':[[10,0],[225,100]],
+        'y_calibration':[[10,21],[160,19]],
+        'curves':[{'id':'blue','rgb':[0,0,255]},{'id':'red','rgb':[255,0,0]}],
+        'secondary_y_axis':{'primary_hue':120,'secondary_hue':0}}
+  with tempfile.TemporaryDirectory() as td:
+   out=Path(td)
+   digitise(im,plot,out/'identified')
+   with (out/'identified'/'data.csv').open() as stream:
+    self.assertEqual({row['curve_group'] for row in csv.DictReader(stream)},{'blue'})
+   plot['secondary_y_axis']['primary_hue']=None
+   self.assertEqual(digitise(im,plot,out/'ambiguous')['status'],'needs_review')
+   self.assertFalse((out/'ambiguous'/'data.csv').exists())
+
+ def test_light_frame_with_gap_and_internal_gridline(self):
+  im=Image.new('RGB',(500,350),'white')
+  draw=ImageDraw.Draw(im)
+  for line in [(70,40,440,40),(70,300,440,300),(70,40,70,170),
+               (70,185,70,300),(440,40,440,300),(70,150,440,150)]:
+   draw.line(line,fill=(231,231,231),width=2)
+  boxes=frames(im)
+  self.assertEqual(len(boxes),1)
+  self.assertTrue(all(abs(a-b)<=2 for a,b in zip(boxes[0],[70,40,440,300])))
+
+ def test_calibration(self):
+  self.assertAlmostEqual(convert(50,[[0,0],[100,1000]]),500)
+  self.assertAlmostEqual(convert(25,[[0,1],[100,100]],'log'),10**.5)
+  self.assertAlmostEqual(convert(50,[[0,100],[100,60]]),80)
+ def test_ocr_requires_consistency(self):
+  self.assertIsNone(fit_axis([(1,2),(3,4)]))
+  fit=fit_axis([(0,0),(100,1000),(200,2000),(300,99999)])
+  self.assertAlmostEqual(fit['slope'],10)
+ def test_raster_curves_and_inset_exclusion(self):
+  im=Image.new('RGB',(450,300),'white');d=ImageDraw.Draw(im)
+  d.line((20,50,420,150),fill=(255,0,0),width=3)
+  d.line((20,190,420,210),fill=(0,0,255),width=3)
+  p={'id':'synthetic','box':[20,20,420,260],'x_calibration':[[20,0],[420,1000]],
+     'y_calibration':[[20,100],[260,40]],'curves':[{'id':'red','rgb':[255,0,0]},{'id':'blue','rgb':[0,0,255]}],
+     'exclude':[[180,20,260,260]]}
+  with tempfile.TemporaryDirectory() as td:
+   digitise(im,p,Path(td))
+   with open(Path(td)/'data.csv') as f:rows=list(csv.DictReader(f))
+   self.assertGreater(len(rows),200)
+   self.assertEqual(set(r['curve_group'] for r in rows),{'red','blue'})
+   for r in rows:
+    px=float(r['pixel_x']);self.assertFalse(180<=px<=260)
+    true_y=50+(px-20)*.25 if r['curve_group']=='red' else 190+(px-20)*.05
+    truth=100-(true_y-20)*.25
+    self.assertLess(abs(float(r['capacity'])-truth),.4)
+
+if __name__=='__main__':unittest.main()

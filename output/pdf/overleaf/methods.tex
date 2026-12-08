@@ -1,0 +1,69 @@
+\reportsection{Reading a published figure}
+\subsection{When a page contains several kinds of graph}
+The axis title determines which question a graph can answer. On page 5 of Wittman et al.\ \cite{wittman}, a capacity-retention plot uses equivalent full cycles (EFC) on the horizontal axis. A different plot on the same page gives incremental capacity in Ah/V against voltage. The second graph describes how charge varies over a voltage interval. It cannot supply a capacity-versus-ageing trajectory.
+
+\showfig{caption-crop.png}{Detail of the page-render diagnostic for Paper 33. The red frame selected by the detector has a horizontal axis labelled Voltage (V). Source graphic from Wittman et al.\ \cite{wittman}.}
+
+The diagnostic files explain the outcome for this paper. In an embedded image, OCR read EFC and Initial Capacity on one panel, yet the panel was unselected. In the page rendering, the horizontal text strip for a different panel contained both Voltage (V) and part of the caption below it, including the word \emph{cycled}. The detector assigned that panel a cycles label. Its vertical tick fit failed, so the run produced no numerical export.
+
+\plainheading{Implication for review}
+Supplying vertical ticks for the selected frame would calibrate the wrong quantity. Review starts one step earlier, by identifying the intended panel on the source page. This example suggests a specific improvement to discovery. Recognising the abbreviated label EFC and giving text immediately adjoining the axis greater weight than a caption could recover the relevant panel.
+
+\clearpage\subsection{Calibrating an axis from printed ticks}
+The tick reader returns a value and the centre of its text box. A displaced centre, a missed minus sign or a misread decimal separator can move a tick away from the line implied by its neighbours. The implementation examines pairs of ticks and counts how many other readings agree with each proposed mapping.
+
+\begin{center}
+\captionof{table}{Tick-consistency fixture from the test suite. The last reading is a deliberately introduced OCR error.}
+\begin{tabularx}{\linewidth}{@{}rrY@{}}\toprule
+Pixel position & Read value & Interpretation\\\midrule
+0 & 0 & Origin of the constructed scale\\
+100 & 1,000 & First interval establishes 10 units/pixel\\
+200 & 2,000 & Third reading supports the same slope\\
+300 & 99,999 & Inconsistent with the predicted 3,000\\\bottomrule
+\end{tabularx}
+\end{center}
+Pairs must be at least 15 pixels apart and carry different values. For a proposed pair, the residual tolerance is 2.5\% of its value span with a small numerical floor. At least three readings must agree. The program refits a straight line to the best-supported subset. In the fixture this recovers the slope of 10. With only the first two ticks available, the automatic routine returns no fit.
+
+\plainheading{Resolution in the temperature-ageing example}
+The graphical abstract in Paper 34 yields 1.385 cycles per horizontal pixel and 0.004392 Ah per vertical pixel. Holding the calibration fixed, a one-row shift changes capacity by about 4.39 mAh. This helps interpret the scale of a tracing discrepancy. Uncertainty in the tick fit, line thickness and choice of series would have to be assessed separately to obtain a measurement uncertainty.
+
+The saved calibration gives fitted values at the edges of the frame. Those values can extend beyond the labelled ticks. The left edge maps to about $-52.43$ cycles while the first sampled red point maps to 0.21 cycles. A frame edge alone cannot identify the experimental origin.
+
+\clearpage\subsection{Linking curve fragments through a crossing}
+At a sampled column, a colour mask may contain more than one band of ink. The centre of each band is a possible continuation of a trace. Sorting by height works until two traces cross. In a crossing fixture, two active fragments have opposite vertical velocities. The program uses that recent motion to choose a continuation and marks the competing assignments for review.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=.7cm,font=\small\sffamily]
+\draw[->,gray] (0,0) -- (8.6,0) node[right]{column};
+\draw[dotted,gray] (3,0) -- (3,4.3);\draw[dotted,gray] (7,0) -- (7,4.3);
+\draw[pine,thick] (1,3.6)--(3,3)--(7,1.4);
+\draw[orange!80!black,thick,dashed] (1,.8)--(3,1.4)--(7,3);
+\foreach \x/\y in {3/3,7/1.4}{\fill[pine] (\x,\y) circle (2.5pt);}
+\foreach \x/\y in {3/1.4,7/3}{\fill[orange!80!black] (\x,\y) circle (2.5pt);}
+\node[below] at (3,0){$x=8$};\node[below] at (7,0){$x=10$};
+\end{tikzpicture}
+\captionof{figure}{Schematic of the crossing fixture. The two styles distinguish proposed paths. The linker receives two ridge positions at the new column.}
+\end{center}
+At column 8, the active image rows are 18 and 22. Their recorded velocities are $+2$ and $-2$ rows per column. Two columns later, their predicted rows are 22 and 18. The test verifies that the linker reverses their order and flags both assignments. A separate trial supplies only a distant ridge at row 33. Neither track receives that point.
+
+\plainheading{What a segment number preserves}
+A segment number connects rows that the algorithm treated as one local path. After an occlusion or long gap, the same cell can reappear as a new segment. Conversely, a link at a crossing can switch identities. A replot should group by both series and segment and leave breaks visible until the source supports a connection.
+
+\clearpage\subsection{Auditing an exported coordinate}
+The first three red rows from the graphical abstract in Paper 34 provide a compact audit trail. Each combines a location in the source image with a coordinate derived from the fitted scales. The table rounds the values for display. The CSV retains full numerical precision.
+
+\begin{center}
+\captionof{table}{Consecutive records from the first red segment in the automatic export. Image rows increase downwards.}
+\begin{tabularx}{\linewidth}{@{}rrrrY@{}}\toprule
+Pixel $x$ & Pixel $y$ & Cycles & Capacity (Ah) & Link ambiguity\\\midrule
+92 & 86.5 & 0.214 & 2.25772 & False\\
+94 & 86.5 & 2.985 & 2.25772 & False\\
+96 & 85.0 & 5.755 & 2.26431 & False\\\bottomrule
+\end{tabularx}
+\end{center}
+Two adjacent samples have exactly the same capacity because they have the same ridge centre. A shift up by 1.5 image rows at the third column produces an increase of about 6.59 mAh. It would take the source measurements to determine whether the cell itself showed an increase over these cycles. A thin printed line can move between adjacent raster rows even when the underlying change is gradual.
+
+\plainheading{Following the evidence in the files}
+Start with the PDF identifier and page in the batch report. The panel directory contains the CSV, its marked image and a JSON record of the fit. Compare the point to the cyan mark on the overlay, then locate it in the full source image if another curve or annotation is close by. The overlay is a crop. The CSV coordinates refer to the original image.
+
+All three records have one ridge at their column, no flagged linking ambiguity and a status of \fname{needs_review}. These fields answer separate questions. The ridge count describes the visible mask, the flag records a local assignment decision and the status records whether the export still requires scientific review. The shared status is appropriate even where the coordinate conversion is reproducible.

@@ -1,0 +1,99 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "y_calibration": [
+    [
+      354,
+      1.05
+    ],
+    [
+      872,
+      0.65
+    ]
+  ],
+  "y_label": "Relative discharge capacity",
+  "y_unit": "fraction of initial capacity",
+  "status": "needs_review",
+  "calibration_source": "manually inspected example; native embedded-image pixels",
+  "id": "Fig1c",
+  "box": [
+    1481,
+    355,
+    2123,
+    872
+  ],
+  "x_calibration": [
+    [
+      1481,
+      0
+    ],
+    [
+      2123,
+      3000
+    ]
+  ],
+  "x_kind": "cycles",
+  "x_unit": "equivalent full cycles",
+  "expected_cell_curves": 3,
+  "curves": [
+    {
+      "id": "cell_21",
+      "swatch": [
+        1720,
+        137
+      ]
+    },
+    {
+      "id": "cell_22",
+      "swatch": [
+        1720,
+        172
+      ]
+    },
+    {
+      "id": "cell_23",
+      "swatch": [
+        1720,
+        207
+      ]
+    }
+  ],
+  "extracted_groups": [
+    {
+      "group": "cell_21",
+      "rgb": [
+        254,
+        214,
+        136
+      ],
+      "segments": 8,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_22",
+      "rgb": [
+        254,
+        149,
+        33
+      ],
+      "segments": 2,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_23",
+      "rgb": [
+        204,
+        75,
+        1
+      ],
+      "segments": 3,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    }
+  ],
+  "points": 463,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 4.672897196261682,
+    "capacity_per_pixel_at_top": 0.0007722007722006374
+  }
+}

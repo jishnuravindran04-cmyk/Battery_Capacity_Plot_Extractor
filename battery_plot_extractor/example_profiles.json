@@ -1,0 +1,457 @@
+{
+  "18f6307bf059b24d9f3d2672f96c7cd4bc5aab679442268c2c09e919c318d73a": [
+    {
+      "page": 5,
+      "image_index": 0,
+      "y_calibration": [
+        [
+          354,
+          1.05
+        ],
+        [
+          872,
+          0.65
+        ]
+      ],
+      "y_label": "Relative discharge capacity",
+      "y_unit": "fraction of initial capacity",
+      "status": "needs_review",
+      "calibration_source": "manually inspected example; native embedded-image pixels",
+      "id": "Fig1a",
+      "box": [
+        105,
+        354,
+        758,
+        872
+      ],
+      "x_calibration": [
+        [
+          107,
+          0
+        ],
+        [
+          709,
+          600
+        ]
+      ],
+      "x_kind": "time",
+      "x_unit": "days",
+      "expected_cell_curves": 6,
+      "curves": [
+        {
+          "id": "cell_01",
+          "swatch": [
+            175,
+            85
+          ]
+        },
+        {
+          "id": "cell_02",
+          "swatch": [
+            175,
+            120
+          ]
+        },
+        {
+          "id": "cell_03",
+          "swatch": [
+            175,
+            155
+          ]
+        },
+        {
+          "id": "cell_04",
+          "swatch": [
+            175,
+            190
+          ]
+        },
+        {
+          "id": "cell_05",
+          "swatch": [
+            175,
+            225
+          ]
+        },
+        {
+          "id": "cell_06",
+          "swatch": [
+            175,
+            260
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_index": 0,
+      "y_calibration": [
+        [
+          354,
+          1.05
+        ],
+        [
+          872,
+          0.65
+        ]
+      ],
+      "y_label": "Relative discharge capacity",
+      "y_unit": "fraction of initial capacity",
+      "status": "needs_review",
+      "calibration_source": "manually inspected example; native embedded-image pixels",
+      "id": "Fig1b",
+      "box": [
+        797,
+        354,
+        1440,
+        872
+      ],
+      "x_calibration": [
+        [
+          797,
+          0
+        ],
+        [
+          1439,
+          3000
+        ]
+      ],
+      "x_kind": "cycles",
+      "x_unit": "equivalent full cycles",
+      "expected_cell_curves": 14,
+      "curves": [
+        {
+          "id": "cell_07",
+          "swatch": [
+            540,
+            31
+          ]
+        },
+        {
+          "id": "cell_08",
+          "swatch": [
+            540,
+            78
+          ]
+        },
+        {
+          "id": "cell_09",
+          "swatch": [
+            540,
+            125
+          ]
+        },
+        {
+          "id": "cell_10",
+          "swatch": [
+            540,
+            172
+          ]
+        },
+        {
+          "id": "cell_11",
+          "swatch": [
+            540,
+            220
+          ]
+        },
+        {
+          "id": "cell_12",
+          "swatch": [
+            540,
+            267
+          ]
+        },
+        {
+          "id": "cell_13",
+          "swatch": [
+            540,
+            314
+          ]
+        },
+        {
+          "id": "cell_14",
+          "swatch": [
+            1130,
+            31
+          ]
+        },
+        {
+          "id": "cell_15",
+          "swatch": [
+            1130,
+            78
+          ]
+        },
+        {
+          "id": "cell_16",
+          "swatch": [
+            1130,
+            125
+          ]
+        },
+        {
+          "id": "cell_17",
+          "swatch": [
+            1130,
+            172
+          ]
+        },
+        {
+          "id": "cell_18",
+          "swatch": [
+            1130,
+            220
+          ]
+        },
+        {
+          "id": "cell_19",
+          "swatch": [
+            1130,
+            267
+          ]
+        },
+        {
+          "id": "cell_20",
+          "swatch": [
+            1130,
+            314
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_index": 0,
+      "y_calibration": [
+        [
+          354,
+          1.05
+        ],
+        [
+          872,
+          0.65
+        ]
+      ],
+      "y_label": "Relative discharge capacity",
+      "y_unit": "fraction of initial capacity",
+      "status": "needs_review",
+      "calibration_source": "manually inspected example; native embedded-image pixels",
+      "id": "Fig1c",
+      "box": [
+        1481,
+        355,
+        2123,
+        872
+      ],
+      "x_calibration": [
+        [
+          1481,
+          0
+        ],
+        [
+          2123,
+          3000
+        ]
+      ],
+      "x_kind": "cycles",
+      "x_unit": "equivalent full cycles",
+      "expected_cell_curves": 3,
+      "curves": [
+        {
+          "id": "cell_21",
+          "swatch": [
+            1720,
+            137
+          ]
+        },
+        {
+          "id": "cell_22",
+          "swatch": [
+            1720,
+            172
+          ]
+        },
+        {
+          "id": "cell_23",
+          "swatch": [
+            1720,
+            207
+          ]
+        }
+      ]
+    }
+  ],
+  "600aedc2f34af4b25a4e73d019e00f176bd6114442be504927087e340508fed0": [
+    {
+      "page": 4,
+      "image_index": 0,
+      "y_label": "Normalised capacity",
+      "y_unit": "percent",
+      "expected_cell_curves": 8,
+      "calibration_source": "manually inspected example; native embedded-image pixels",
+      "status": "needs_review",
+      "curves": [
+        {
+          "id": "1C",
+          "rgb": [
+            38,
+            11,
+            216
+          ],
+          "identity": "1C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        },
+        {
+          "id": "2C",
+          "rgb": [
+            142,
+            246,
+            69
+          ],
+          "identity": "2C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        },
+        {
+          "id": "3C",
+          "rgb": [
+            182,
+            31,
+            37
+          ],
+          "identity": "3C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        },
+        {
+          "id": "4C",
+          "rgb": [
+            197,
+            160,
+            60
+          ],
+          "identity": "4C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        }
+      ],
+      "id": "Fig2a_main",
+      "box": [
+        95,
+        18,
+        708,
+        507
+      ],
+      "x_calibration": [
+        [
+          104,
+          0
+        ],
+        [
+          654,
+          5000
+        ]
+      ],
+      "y_calibration": [
+        [
+          18,
+          100
+        ],
+        [
+          432,
+          70
+        ]
+      ],
+      "x_kind": "cycles",
+      "x_unit": "equivalent full cycles",
+      "exclude": [
+        [
+          350,
+          30,
+          705,
+          325
+        ]
+      ],
+      "colour_tolerance": 65,
+      "min_segment_points": 5,
+      "min_segment_span": 8,
+      "max_jump_pixels": 28
+    },
+    {
+      "page": 4,
+      "image_index": 0,
+      "y_label": "Normalised capacity",
+      "y_unit": "percent",
+      "expected_cell_curves": 8,
+      "calibration_source": "manually inspected example; native embedded-image pixels",
+      "status": "needs_review",
+      "curves": [
+        {
+          "id": "1C",
+          "rgb": [
+            38,
+            11,
+            216
+          ],
+          "identity": "1C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        },
+        {
+          "id": "2C",
+          "rgb": [
+            142,
+            246,
+            69
+          ],
+          "identity": "2C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        },
+        {
+          "id": "3C",
+          "rgb": [
+            182,
+            31,
+            37
+          ],
+          "identity": "3C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        },
+        {
+          "id": "4C",
+          "rgb": [
+            197,
+            160,
+            60
+          ],
+          "identity": "4C charging rate; TWO cell curves share this colour; segments are NOT cell IDs"
+        }
+      ],
+      "id": "Fig2a_inset",
+      "box": [
+        407,
+        39,
+        697,
+        270
+      ],
+      "x_calibration": [
+        [
+          407,
+          0
+        ],
+        [
+          697,
+          400
+        ]
+      ],
+      "y_calibration": [
+        [
+          39,
+          100
+        ],
+        [
+          270,
+          60
+        ]
+      ],
+      "x_kind": "time",
+      "x_unit": "days",
+      "step_pixels": 1,
+      "min_segment_points": 5,
+      "min_segment_span": 8,
+      "max_gap_pixels": 10,
+      "max_jump_pixels": 28,
+      "colour_tolerance": 65
+    }
+  ]
+}

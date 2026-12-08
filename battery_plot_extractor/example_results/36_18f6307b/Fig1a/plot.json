@@ -1,0 +1,150 @@
+{
+  "page": 5,
+  "image_index": 0,
+  "y_calibration": [
+    [
+      354,
+      1.05
+    ],
+    [
+      872,
+      0.65
+    ]
+  ],
+  "y_label": "Relative discharge capacity",
+  "y_unit": "fraction of initial capacity",
+  "status": "needs_review",
+  "calibration_source": "manually inspected example; native embedded-image pixels",
+  "id": "Fig1a",
+  "box": [
+    105,
+    354,
+    758,
+    872
+  ],
+  "x_calibration": [
+    [
+      107,
+      0
+    ],
+    [
+      709,
+      600
+    ]
+  ],
+  "x_kind": "time",
+  "x_unit": "days",
+  "expected_cell_curves": 6,
+  "curves": [
+    {
+      "id": "cell_01",
+      "swatch": [
+        175,
+        85
+      ]
+    },
+    {
+      "id": "cell_02",
+      "swatch": [
+        175,
+        120
+      ]
+    },
+    {
+      "id": "cell_03",
+      "swatch": [
+        175,
+        155
+      ]
+    },
+    {
+      "id": "cell_04",
+      "swatch": [
+        175,
+        190
+      ]
+    },
+    {
+      "id": "cell_05",
+      "swatch": [
+        175,
+        225
+      ]
+    },
+    {
+      "id": "cell_06",
+      "swatch": [
+        175,
+        260
+      ]
+    }
+  ],
+  "extracted_groups": [
+    {
+      "group": "cell_01",
+      "rgb": [
+        158,
+        216,
+        153
+      ],
+      "segments": 20,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_02",
+      "rgb": [
+        114,
+        195,
+        115
+      ],
+      "segments": 11,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_03",
+      "rgb": [
+        58,
+        169,
+        88
+      ],
+      "segments": 8,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_04",
+      "rgb": [
+        32,
+        138,
+        67
+      ],
+      "segments": 12,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_05",
+      "rgb": [
+        0,
+        101,
+        33
+      ],
+      "segments": 3,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    },
+    {
+      "group": "cell_06",
+      "rgb": [
+        8,
+        71,
+        28
+      ],
+      "segments": 1,
+      "identity": "legend colour; overlaps and annotations may contaminate"
+    }
+  ],
+  "points": 3895,
+  "digitisation_status": "provisional; verify overlay and curve identities",
+  "resolution": {
+    "x_per_pixel_at_left": 0.9966777408637874,
+    "capacity_per_pixel_at_top": 0.0007722007722008595
+  }
+}
