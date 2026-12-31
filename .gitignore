@@ -1,22 +1,69 @@
-# Virtual environments and Python cache
+# Local environments, caches and tooling
 .venv/
-battery_plot_extractor/.venv/
+venv/
+.env
+.env.*
 __pycache__/
-**/__pycache__/
 *.py[cod]
 *$py.class
-
-# Excluded exploratory check runs and draft report outputs
-battery_plot_extractor/results/03_earlier_checks/
-output/
-
-# Local tooling / environment directories
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
 .agents/
 .aws/
 .codex/
 
-# OS / editor clutter
+# Locally obtained papers and private research archives
+Reference Papers/
+*.pdf
+!/examples/synthetic/*.pdf
+validation_*/
+.Battery_Capacity_Plot_Extractor-backup-*/
+.Battery_Capacity_Plot_Extractor-validation-*/
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+*.tgz
+
+# Extraction, evaluation and calibration outputs
+results/
+example_results/
+output/
+evaluation/
+/battery_plot_extractor/discovery/
+/battery_plot_extractor/reviewed/
+/battery_plot_extractor/my_profiles.json
+/battery_plot_extractor/combined/
+/battery_plot_extractor/ocr/
+# Custom output locations contain a directory per PDF with an eight-digit hash suffix.
+*_[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]/
+report.json
+summary.json
+evaluation.json
+evaluation.txt
+paper_report.json
+*.candidates.json
+*_candidates.png
+p[0-9]*_render.png
+p[0-9]*_image[0-9]*.png
+
+# Academic submissions, templates and institutional assets
+/Final_Compact_Report/
+/Final_Presentation*/
+/Revised_Presentation/
+/Presentation/
+/Zip_SoCSE_ProjectI___Mini_Project__template__*
+/DUK Logo*.png
+/Pasted image.png
+*.pptx
+
+# OS, editor and temporary files
 .DS_Store
 Thumbs.db
 *.swp
 *~
+.~lock.*
+*.tmp
+*.log
