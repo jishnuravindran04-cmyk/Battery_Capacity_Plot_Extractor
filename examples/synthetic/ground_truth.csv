@@ -1,0 +1,21 @@
+series,cycle,capacity_ah
+Series A,50,3.027175
+Series A,150,2.999575
+Series A,250,2.969375
+Series A,350,2.936575
+Series A,450,2.901175
+Series A,550,2.863175
+Series A,650,2.822575
+Series A,750,2.779375
+Series A,850,2.733575
+Series A,950,2.685175
+Series B,50,2.8485
+Series B,150,2.8025
+Series B,250,2.7525
+Series B,350,2.6985
+Series B,450,2.6405
+Series B,550,2.5785
+Series B,650,2.5125
+Series B,750,2.4425
+Series B,850,2.3685
+Series B,950,2.2905

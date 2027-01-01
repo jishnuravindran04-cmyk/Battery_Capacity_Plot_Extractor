@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.10', '3.14']
+    env:
+      OMP_THREAD_LIMIT: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    defaults:
+      run:
+        shell: bash
+        working-directory: battery_plot_extractor
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install Tesseract and English data
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng
+          tesseract --version
+          tesseract --list-langs
+      - name: Install Python dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Run unit tests
+        run: python -W error -m unittest discover -s . -p 'test_*.py' -v
+      - name: Check synthetic OCR extraction
+        run: |
+          work=$(mktemp -d)
+          demo=../examples/synthetic
+          python extract.py "$demo/capacity_cycles.pdf" -o "$work/extraction" --ignore-profiles --extract-auto
+          python "$demo/compare.py" "$demo/ground_truth.csv" "$work"/extraction/*/*/data.csv --strict

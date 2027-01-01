@@ -1,11 +1,101 @@
 import csv,json,tempfile,unittest
+from types import SimpleNamespace
+import pymupdf
 from pathlib import Path
 from unittest.mock import patch
 import numpy as np
 from PIL import Image,ImageDraw
+from extract import classify_x_axis, discover, process_paper, profiled_markers, same_panel, sha256, summarize_run
 from extract import capacity_square_template,colour_palette,convert,crossed_marker_scores,deduplicate_trace_rows,digitise,fit_axis,frames,is_capacity_label,link_ridges,match_isolated_measurements,numbers,short_colour_legend,steep_trace_samples
 
 class NumericalTests(unittest.TestCase):
+ def test_x_axis_quantity_and_units(self):
+  labels = {
+   '5 17 29 41 53)\nCycle time (days)': ('time', 'days'),
+   'Cycle time\n[hours]': ('time', 'hours'),
+   'Ageing Time in d': ('time', 'days'),
+   'Cycling time': ('time', None),
+   '3 18 33\ntidays': ('time', 'days'),
+   'Eq. full cycles': ('cycles', 'equivalent full cycles'),
+   '6 12 18 24\nEq. full cycles': ('cycles', 'equivalent full cycles'),
+   'Cycle Number (N)\nStored for 10 days': ('cycles', None),
+   'EFC': ('cycles', 'equivalent full cycles'),
+   'Voltage (V)\nCells cycled at 25 C': (None, None),
+   'Voltage (V)': (None, None),
+  }
+  for label, expected in labels.items():
+   with self.subTest(label=label):
+    self.assertEqual(classify_x_axis(label), expected)
+
+ def test_stacked_panels_use_their_own_x_ticks(self):
+  image = Image.new('RGB',(250,340),'white')
+  boxes = [[50,10,220,90],[50,180,220,260]]
+  # Encode the source row in the crop so the OCR stubs can distinguish it.
+  ImageDraw.Draw(image).line((0,90,249,90), fill='red')
+  def label(crop,psm):
+   if crop.height == 120 or crop.width < 105:
+    return 'Capacity'
+   return 'Cycle Number' if crop.getpixel((0,0)) == (255,0,0) else 'Time (days)'
+  def ticks(crop,psm=11):
+   if crop.mode=='L' or psm==6:
+    return []
+   if crop.width<100:
+    return [(20,10,100),(20,30,90),(20,50,80)]
+   scale = 100 if crop.getpixel((0,0)) == (255,0,0) else 1
+   return [(20,10,0),(70,10,scale),(120,10,2*scale)]
+  with patch('extract.frames',return_value=boxes), patch('extract.ocr',side_effect=label), patch('extract.numbers',side_effect=ticks):
+   top,bottom = discover(image)
+  self.assertEqual((top['x_kind'],bottom['x_kind']),('cycles','time'))
+  self.assertAlmostEqual(top['x_fit']['slope']/bottom['x_fit']['slope'],100)
+
+ def test_profile_marker_grid_requires_visible_unmasked_ink(self):
+  image=Image.new('RGB',(170,85),'white')
+  draw=ImageDraw.Draw(image)
+  for x,y in [(10,10),(35,45),(60,50),(110,55)]:
+   draw.ellipse((x-4,y-4,x+4,y+4),fill='blue')
+  plot={'box':[25,20,140,70],'exclude':[[52,40,67,60]],
+        'x_calibration':[[35,0],[135,4]],'measurement_grid':[0,4,1],
+        'curves':[{'id':'cell','rgb':[0,0,255],'marker_template':[10,10,5]}]}
+  matches=profiled_markers(image,plot)
+  self.assertEqual(matches[0][3],[(35,45),(110,55)])
+
+ def test_profile_matching_preserves_inset(self):
+  self.assertTrue(same_panel([10,10,200,200],[11,10,201,199]))
+  self.assertFalse(same_panel([10,10,200,200],[55,80,105,140]))
+
+ def test_stacked_frames_have_separate_vertical_extents(self):
+  image=Image.new('RGB',(400,600),'white')
+  draw=ImageDraw.Draw(image)
+  for top in (15,205,395):
+   draw.rectangle((60,top,350,top+150),outline=(230,230,230),width=2)
+  boxes=frames(image)
+  self.assertEqual(len(boxes),3)
+  self.assertTrue(all(148<=b-t<=152 for _,t,_,b in boxes))
+
+ def test_render_profile_and_discovered_panel_share_a_page(self):
+  with tempfile.TemporaryDirectory() as td:
+   root=Path(td)
+   pdf=root/'paper.pdf'
+   with pymupdf.open() as doc:
+    page=doc.new_page(width=120,height=80)
+    page.draw_line((10,15),(100,25),color=(1,0,0),width=2)
+    page.draw_line((10,46),(100,56),color=(1,0,0),width=2)
+    doc.save(pdf)
+   plot={'id':'reviewed','page':1,'image_index':-1,'box':[20,25,330,100],
+         'x_calibration':[[30,0],[300,100]],'y_calibration':[[30,1],[90,0]],
+         'curves':[{'id':'red','rgb':[255,0,0]}]}
+   other=dict(plot,id='auto_2',box=[20,115,330,200],relevant=True,
+              y_calibration=[[120,1],[195,0]])
+   candidates=[dict(plot,id='auto_1',relevant=True),other]
+   with patch('extract.discover',return_value=candidates):
+    report=process_paper(pdf,args=SimpleNamespace(ignore_profiles=False,extract_auto=True),
+                         out=root,profiles={sha256(pdf):[plot]})
+   summary=summarize_run([report])
+   self.assertEqual((summary['profile_exports'],summary['ocr_exports']),(1,1))
+   self.assertEqual(summary['selected_without_export'],0)
+   for item in report['plots']:
+    self.assertTrue((root/('paper_'+sha256(pdf)[:8])/item['directory']/'data.csv').is_file())
+
  def test_measurement_symbols_omit_matching_fit_lines(self):
   im=Image.new('RGB',(300,170),'white')
   draw=ImageDraw.Draw(im)
@@ -165,6 +255,7 @@ class NumericalTests(unittest.TestCase):
   self.assertAlmostEqual(convert(50,[[0,100],[100,60]]),80)
  def test_ocr_requires_consistency(self):
   self.assertIsNone(fit_axis([(1,2),(3,4)]))
+  self.assertIsNone(fit_axis([(0,0),(0,0),(100,1000)]))
   fit=fit_axis([(0,0),(100,1000),(200,2000),(300,99999)])
   self.assertAlmostEqual(fit['slope'],10)
  def test_raster_curves_and_inset_exclusion(self):

@@ -1,4 +1,5 @@
 import io
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -96,6 +97,20 @@ class DiscoveryTests(unittest.TestCase):
                 report=process_paper(pdf,args=SimpleNamespace(ignore_profiles=True,extract_auto=False),
                                      out=root,profiles={})
             self.assertEqual([p["plot"] for p in report["plots"]], ["native","vector"])
+
+    def test_empty_defaults_and_explicit_profile_file(self):
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "local.json"
+            mapping = {"a" * 64: [{"id": "synthetic"}]}
+            path.write_text(json.dumps(mapping))
+            for file, expected in ((None, {}), (path, mapping)):
+                args = SimpleNamespace(input="paper.pdf", output=td, ignore_profiles=False,
+                                       profiles=file, jobs=1)
+                with self.subTest(file=file), patch("builtins.print"), patch(
+                    "extract.process_paper", return_value={"pdf": "paper.pdf", "status": "ok"}
+                ) as proc:
+                    run(args)
+                    self.assertEqual(proc.call_args.kwargs["profiles"], expected)
 
     def test_ignore_profiles_does_not_open_explicit_file(self):
         with tempfile.TemporaryDirectory() as td:
