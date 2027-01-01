@@ -76,6 +76,12 @@ All rows are marked `needs_review`. A CSV can mix marker centres and dense curve
 - [Source publications and verified PDF hashes](docs/references.md)
 - [Third-party notices and embedded font license](THIRD_PARTY_NOTICES.md)
 
+## License
+
+The project-owned software is licensed under the GNU Affero General Public License, version 3 only (`AGPL-3.0-only`). See the [full license text](LICENSE).
+
+Third-party materials and dependencies retain their own license terms. See the [third-party notices](THIRD_PARTY_NOTICES.md) and the [DejaVu font notice](examples/synthetic/LICENSE_DEJAVU) for the fonts embedded in the synthetic PDF.
+
 ## Academic attribution
 
 MSc Computer Science mini-project with specialisation in Data Analytics at Kerala University of Digital Sciences, Innovation and Technology (Digital University Kerala).
